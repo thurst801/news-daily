@@ -1,6 +1,274 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "stories": [
+    {
+      "id": "2026-12-01-1-congress-faces-approaching-funding-deadl",
+      "date": "2026-12-01",
+      "topic": "Economy",
+      "headline": "Congress Faces Approaching Funding Deadline Amid Policy Disputes Over Hemp Regulation",
+      "points": [
+        "Congress has less than two weeks to pass funding legislation to prevent a federal government shutdown.",
+        "Democrats warn that a funding lapse would disrupt legislative focus on household costs of living.",
+        "Senate Republicans face internal disagreements over proposed restrictions on intoxicating hemp products."
+      ],
+      "summary": "Congress returns to Washington facing a deadline of less than two weeks to avert a federal government shutdown. Lawmakers must navigate policy disputes, including an internal Republican debate over whether to crack down on intoxicating hemp products. Democrats argue that a shutdown would derail preparations to address consumer affordability and cost-of-living concerns. Meanwhile, some Republican lawmakers caution that strict bans on hemp could harm agricultural producers and veterans.",
+      "sides": {
+        "d": {
+          "take": "Democrats emphasize that Congress must keep the government open so lawmakers can concentrate on lowering living costs for Americans.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans are debating how to address intoxicating hemp products in the funding bill while balancing concerns from agricultural and veteran constituencies.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/newsletters/healthcare/6249886-gop-hemp-fight-looms/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Federal government funding is scheduled to expire in less than two weeks, creating a tight window for congressional action. A similar legislative fight over hemp-derived products nearly derailed the previous federal funding package. Lawmakers are confronting these policy disagreements as party control of Congress prepares to transition in January.",
+        "agree": [
+          "Congress has less than two weeks before government funding expires.",
+          "Debates surrounding intoxicating hemp products have emerged as a significant factor in government funding discussions."
+        ],
+        "caseD": [
+          {
+            "claim": "A government shutdown must be prevented to prioritize economic affordability.",
+            "why": "Democrats argue that funding lapses disrupt congressional efforts to assist families with high living expenses.",
+            "evidence": [
+              "Representative Glenn Ivey stated that another government shutdown would be a major distraction from addressing the cost of living (a8).",
+              "Democrats are preparing to focus on affordability initiatives as they take control of Congress in January (a8)."
+            ],
+            "rebuttal": "Republicans argue that appropriations bills must resolve critical regulatory issues, including the oversight of intoxicating hemp products (a38)."
+          },
+          {
+            "claim": "Spending packages should not be stalled by contentious regulatory riders.",
+            "why": "Adding controversial product bans to essential spending bills creates unnecessary shutdown risks.",
+            "evidence": [
+              "Disputes over intoxicating hemp products nearly derailed the prior government funding bill (a38).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Supporters of hemp restrictions contend that products sold without sufficient oversight pose immediate consumer risks that Congress must address (a51)."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Congress needs to establish clearer rules for intoxicating hemp products.",
+            "why": "Republicans argue that legislative action is needed to decide how the federal government handles unregulated THC items.",
+            "evidence": [
+              "Senate Republicans are working to decide how to handle intoxicating hemp items before funding expires (a38).",
+              "Trump allies are debating whether to pursue crackdowns that would remove THC gummies and beverages from store shelves (a51)."
+            ],
+            "rebuttal": "Democrats maintain that complex regulatory disputes should not jeopardize broader spending deadlines and economic stability (a8)."
+          },
+          {
+            "claim": "Hemp regulations must not inadvertently harm farmers or medical users.",
+            "why": "Some Republican lawmakers argue that overly broad prohibitions would negatively impact agricultural economies and patients.",
+            "evidence": [
+              "Senator Tim Sheehy warned that Montana farmers could suffer financial harm under proposed hemp restrictions (a51).",
+              "Senator Sheehy warned that military veterans relying on CBD products for PTSD could lose access (a51)."
+            ],
+            "rebuttal": "Supporters of strict restrictions argue that widespread access to potent hemp-derived THC items requires firm federal limits regardless of sector objections (a51)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-2-house-committees-examine-nvidia-ties-to-",
+      "date": "2026-12-01",
+      "topic": "Technology",
+      "headline": "House Committees Examine Nvidia Ties to China and Executive Conduct",
+      "points": [
+        "Nvidia CEO Jensen Huang is appearing before congressional panels in closed-door sessions.",
+        "House Republicans excluded the Intelligence Committee from the briefing, drawing criticism from Democrats.",
+        "Lawmakers are probing potential national security issues involving export controls and an alleged Chinese operative."
+      ],
+      "summary": "Nvidia CEO Jensen Huang is scheduled for closed-door congressional briefings on Capitol Hill regarding national security and foreign intelligence matters. House Republican leaders assigned the briefing to the Foreign Affairs and China Select committees, excluding members of the House Intelligence Committee. Democrats criticized the committee exclusions and raised questions regarding business ties and conflicts of interest. Meanwhile, reports highlight ongoing scrutiny over Chinese state-backed attempts to circumvent semiconductor export controls.",
+      "sides": {
+        "d": {
+          "take": "Democrats protest the exclusion of the Intelligence Committee from the briefing and question potential conflicts of interest surrounding AI partnerships.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans are leading inquiries into potential national security threats, Huang's personal contacts, and Chinese evasion of technology export controls.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/11/30/house-intelligence-leadership-wont-join-jensen-huang-interview/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/11/30/us-news/chinese-state-owned-bank-bought-over-270m-in-computer-equipment-from-licensed-nvidia-chip-buyer-in-possible-evasion-of-export-controls/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Jensen Huang was reinstated as head of Nvidia, the prominent producer of chips used in artificial intelligence development. The United States government has maintained strict export controls to limit the transfer of advanced semiconductor technology to China. Congressional interest intensified following reports regarding Huang's past relationship with an alleged Chinese intelligence operative.",
+        "agree": [
+          "Jensen Huang is appearing before congressional panels for a closed-door briefing on Capitol Hill.",
+          "U.S. officials are examining semiconductor export controls and technological interactions involving China."
+        ],
+        "caseD": [
+          {
+            "claim": "House Intelligence Committee members should participate in the Huang national security briefing.",
+            "why": "Democrats argue that intelligence oversight panels have direct jurisdiction over espionage and foreign counterintelligence threats.",
+            "evidence": [
+              "House Democrats formally protested the decision by Republicans to exclude the Intelligence Committee from the briefing (a45).",
+              "Representative Jim Himes sought to attend the closed-door briefing alongside other committee members (a45)."
+            ],
+            "rebuttal": "Republican leadership maintained that the Foreign Affairs and China Select committees were the appropriate venues to conduct the inquiry (a45)."
+          },
+          {
+            "claim": "Commercial ties between political families and Nvidia partners raise conflict-of-interest questions.",
+            "why": "Democrats argue that large-scale investments in AI infrastructure partner firms require transparency.",
+            "evidence": [
+              "The Trump family holds investments in data center and AI companies that maintain partnerships with Nvidia (a16).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Supporters did not cite specific evidence in the coverage reviewed, and business advocates view these investments as routine commercial activity in the AI sector (a16)."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Congress must examine counterintelligence risks involving tech executives.",
+            "why": "Republicans argue that reported contacts between senior technology leaders and foreign intelligence figures require congressional scrutiny.",
+            "evidence": [
+              "Lawmakers scheduled an appearance with Jensen Huang to address his relationship with an alleged Chinese spy (a18, a39).",
+              "House leaders directed the inquiry through the China Select and Foreign Affairs panels to assess geopolitical threats (a45)."
+            ],
+            "rebuttal": "Democrats argue that leaving out the Intelligence Committee weakens the thoroughness of the inquiry into counterintelligence risks (a45)."
+          },
+          {
+            "claim": "Federal authorities must prevent Chinese entities from evading semiconductor export controls.",
+            "why": "Republicans and defense analysts argue that third-party purchases undermine U.S. restrictions on high-level computing power.",
+            "evidence": [
+              "A Chinese state-owned bank bought more than $270 million in computer equipment from a licensed buyer of Nvidia chips (a62).",
+              "A fellow at the Foundation for Defense of Democracies assessed the transaction as an effort to evade export controls (a62)."
+            ],
+            "rebuttal": "Supporters did not cite specific evidence in the coverage reviewed of direct wrongdoing by the chipmaker regarding third-party transactions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-3-house-lawmakers-split-over-proposals-to-",
+      "date": "2026-12-01",
+      "topic": "Courts & Law",
+      "headline": "House Lawmakers Split Over Proposals to Restrict Congressional Stock Trading",
+      "points": [
+        "House Republicans advanced legislation aimed at restricting congressional stock trading.",
+        "Speaker-designate Hakeem Jeffries announced opposition, calling the measure cosmetic.",
+        "High volumes of stock trades by sitting lawmakers continue to attract public scrutiny."
+      ],
+      "summary": "House lawmakers are divided over legislative efforts to restrict stock trading by members of Congress. Republicans championed a measure to limit trading and removed a contentious voter identification provision to advance the legislation. However, Democratic Speaker-designate Hakeem Jeffries stated he will vote against the bill, describing it as cosmetic. The debate takes place alongside heightened attention regarding the volume of stock transactions reported by lawmakers.",
+      "sides": {
+        "d": {
+          "take": "Democratic leadership opposes the Republican stock trading bill, arguing that the legislation is merely cosmetic and lacks meaningful enforcement.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/11/30/ro-khanna-disclosed-more-stock-trades-than-any-other-congress-member/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/campaign/6249639-khanna-nvidia-stock-scrutiny-2028-bid/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/11/30/us-news/hakeem-jeffries-to-vote-against-congressional-stock-trading-ban-even-after-gop-rips-out-voter-id/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans argue that their bill offers real limits on congressional stock trading after making procedural concessions to move it forward.",
+          "src": [
+            [
+              "New York Post",
+              "https://nypost.com/2026/11/30/us-news/hakeem-jeffries-to-vote-against-congressional-stock-trading-ban-even-after-gop-rips-out-voter-id/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Proposals to bar or restrict members of Congress from trading individual stocks have circulated for several years to address ethics and conflict-of-interest concerns. Public attention has grown as disclosures show lawmakers frequently buying and selling equities in industries overseen by their committees. The issue has reached a legislative vote as congressional leadership prepares to turn over in January.",
+        "agree": [
+          "A bill aimed at restricting congressional stock trading was introduced and considered in the House.",
+          "Voter identification requirements were removed from the stock trading bill prior to the vote."
+        ],
+        "caseD": [
+          {
+            "claim": "The proposed Republican stock trading ban does not provide real ethics reform.",
+            "why": "Democratic leaders maintain that the legislation is superficial and fails to establish effective restrictions.",
+            "evidence": [
+              "Speaker-designate Hakeem Jeffries defended his decision to vote against the measure, calling it cosmetic (a63).",
+              "Jeffries maintained his opposition even after Republicans removed voter ID language from the bill (a63)."
+            ],
+            "rebuttal": "Republicans argue that Democrats are opposing the bill to avoid submitting to statutory limits on their trading activities (a63)."
+          },
+          {
+            "claim": "Lawmakers are complying with existing transparency and disclosure requirements.",
+            "why": "Defenders of current practices argue that public reporting satisfies statutory oversight while members weigh future campaigns.",
+            "evidence": [
+              "Representative Ro Khanna disclosed more stock transactions than any other sitting member of Congress (a19).",
+              "Khanna's allies maintained an effort to support a potential 2028 presidential campaign despite scrutiny over his disclosures (a36)."
+            ],
+            "rebuttal": "Critics argue that high trading volumes by lawmakers undermine public confidence regardless of formal disclosure (a36)."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Congress should enact statutory limits on members trading individual stocks.",
+            "why": "Republicans argue that passing a formal restriction is an important step toward curbing perceived conflicts of interest.",
+            "evidence": [
+              "House Republicans championed a specific bill intended to limit congressional stock trading (a63).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats contend that the specific provisions in the Republican proposal are inadequate and fail to prevent abuses (a63)."
+          },
+          {
+            "claim": "Bill sponsors demonstrated compromise by removing contentious policy additions.",
+            "why": "Republicans argue that stripping out unrelated measures showed a genuine willingness to pass bipartisan trading reform.",
+            "evidence": [
+              "House Republicans removed the voter identification requirement from the stock trading bill (a63).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats argue that removing the voter ID requirement did not cure what they describe as the cosmetic nature of the underlying proposal (a63)."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-11-28-1-political-parties-assess-strategy-and-go",
       "date": "2026-11-28",
