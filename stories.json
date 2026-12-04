@@ -1,6 +1,285 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "stories": [
+    {
+      "id": "2026-12-04-1-congress-investigates-nvidia-and-commerc",
+      "date": "2026-12-04",
+      "topic": "Technology",
+      "headline": "Congress Investigates Nvidia and Commerce Department Over Chip Smuggling to China",
+      "points": [
+        "Lawmakers questioned Nvidia CEO Jensen Huang regarding artificial intelligence chips reaching China.",
+        "Democratic senators accused Commerce Secretary Howard Lutnick of ignoring smuggling warnings.",
+        "President Donald Trump defended Huang's industry importance while noting lawmakers should assess his future.",
+        "Senate committees are pursuing additional hearings and subpoenas of Nvidia board members."
+      ],
+      "summary": "Congressional committees are ramping up oversight into how advanced Nvidia artificial intelligence chips were reportedly smuggled into China. Lawmakers pressed Nvidia CEO Jensen Huang on supply chain defenses after questioning earlier assurances regarding export controls. Democratic Senator Chris Van Hollen alleged that Commerce Secretary Howard Lutnick failed to act after receiving warnings about illicit chip transfers. President Donald Trump praised Huang and emphasized domestic manufacturing while noting that Congress would play a major role in determining subsequent actions.",
+      "sides": {
+        "d": {
+          "take": "Democrats argue that federal export controls were neglected by Commerce officials and that Nvidia leadership must be held accountable for supply chain diversions to China.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans, led by President Trump, have emphasized protecting domestic chip manufacturing and corporate leaders, though some GOP senators support congressional inquiries into regulatory failures.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/04/trump-says-jensen-huangs-future-should-largely-be-determined-by-lawmakers/"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/04/us-news/trump-heard-nothing-criminal-in-jensen-huangs-senate-testimony-urges-lawmakers-to-let-nvidia-ceo-get-back-to-work/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Advanced semiconductors have become a focal point of technological and strategic rivalry between the United States and China. Federal export regulations restrict the transfer of cutting-edge computing hardware to foreign adversaries. Following reports that advanced hardware was diverted into Chinese markets, congressional committees initiated bipartisan oversight into corporate supply chains and administrative enforcement.",
+        "agree": [
+          "Advanced computing chips are strategically critical assets subject to federal export regulations.",
+          "Reports indicate that restricted Nvidia chips were smuggled into China despite existing trade controls."
+        ],
+        "caseD": [
+          {
+            "claim": "The Commerce Department failed to act on known warnings of illegal chip transfers.",
+            "why": "Democratic lawmakers argue that executive regulators disregarded intelligence regarding export violations, undermining national security.",
+            "evidence": [
+              "Sen. Chris Van Hollen stated that Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and did nothing about it.",
+              "The Senate Banking Committee issued a subpoena for Lutnick to compel his appearance at a Dec. 17 hearing on the matter."
+            ],
+            "rebuttal": "Republicans maintain that the administration strongly backs American microchip dominance and that tracking global supply chains involves complex logistics rather than negligence."
+          },
+          {
+            "claim": "Nvidia executives have provided evasive answers regarding corporate oversight.",
+            "why": "Oversight members contend that corporate leaders cannot deflect accountability onto external distributors when national security hardware is diverted.",
+            "evidence": [
+              "Jensen Huang blamed a complicated supply chain for chip smuggling after lawmakers questioned his earlier assurances.",
+              "Senators called for subpoenas of Nvidia's board after expressing dissatisfaction with Huang's testimony."
+            ],
+            "rebuttal": "President Trump stated that he heard nothing criminal during Huang's hearing and warned that weakening key tech leaders harms American competitiveness."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "American leadership in semiconductor manufacturing must be preserved and supported.",
+            "why": "Supporters argue that excessive regulatory attacks on domestic chip pioneers risk damaging critical industrial capacity in competition with global rivals.",
+            "evidence": [
+              "President Trump called microchips the most powerful weapon in the world and argued that Nvidia CEO Jensen Huang must be protected.",
+              "President Trump attended a groundbreaking ceremony for a multibillion-dollar expansion of TSMC's chip manufacturing campus in Arizona."
+            ],
+            "rebuttal": "Democrats assert that national security requires strict enforcement of trade restrictions regardless of a company's domestic prominence."
+          },
+          {
+            "claim": "Congressional inquiry is the appropriate venue to review export control facts without premature penalties.",
+            "why": "Conservative leaders maintain that lawmakers should gather evidence rather than jump to unilateral executive conclusions.",
+            "evidence": [
+              "President Trump stated that Jensen Huang's future should largely be determined by lawmakers following the Senate hearing.",
+              "Republican Sen. Tim Sheehy pushed to join committee proceedings investigating the administration's role in the Nvidia matter."
+            ],
+            "rebuttal": "Democrats argue that administrative enforcement has been too slow to address clear evidence of corporate diversion."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-04-2-former-national-security-adviser-john-bo",
+      "date": "2026-12-04",
+      "topic": "Courts & Law",
+      "headline": "Former National Security Adviser John Bolton Sentenced in Classified Documents Case",
+      "points": [
+        "John Bolton was sentenced to six months in prison and a $2.25 million fine for mishandling classified material.",
+        "Bolton pleaded guilty to retaining diary notes from high-level briefings while writing a book.",
+        "President Donald Trump welcomed the sentence and criticized Bolton's conduct in office.",
+        "Critics described the case as an example of federal prosecution targeting a prominent political opponent."
+      ],
+      "summary": "Former National Security Adviser John Bolton received a six-month prison sentence and a $2.25 million fine after pleading guilty to mishandling classified records. Bolton, who served under Donald Trump before becoming a vocal critic of the president, admitted to retaining and sharing diary notes covering sensitive meetings. President Trump celebrated the court's decision, stating that Bolton did not serve the country well and deserved the punishment. Commentators noted the proceeding represents a rare successful prosecution of an outspoken administration adversary.",
+      "sides": {
+        "d": {
+          "take": "Democrats and administration critics view Bolton's sentencing as the culmination of a politically motivated effort to penalize a former adviser who publicly opposed the president.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans and President Trump argue that Bolton committed serious legal improprieties regarding classified records and received appropriate judicial punishment.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/04/us-news/trump-celebrates-prison-term-for-sleazebag-john-bolton-he-did-not-serve-our-country-well/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "John Bolton was national security adviser during Donald Trump's first administration before resigning and publishing a critical tell-all memoir. The Department of Justice subsequently investigated Bolton regarding whether the book and his personal records contained classified intelligence. Bolton ultimately reached a plea agreement regarding the retention of classified information.",
+        "agree": [
+          "John Bolton admitted to mishandling classified government documents.",
+          "A federal judge sentenced Bolton to six months in prison along with a $2.25 million fine."
+        ],
+        "caseD": [
+          {
+            "claim": "The legal action against Bolton reflects political retribution against an administration critic.",
+            "why": "Critics argue that the prosecution was pursued aggressively because Bolton openly challenged Donald Trump after leaving office.",
+            "evidence": [
+              "Bolton served as national security adviser before becoming a staunch and prominent critic of the president.",
+              "Reports noted Bolton's conviction was one of the administration's only legal wins in prosecuting perceived political foes."
+            ],
+            "rebuttal": "Republicans contend that the legal system followed standard rules after Bolton formally pleaded guilty to mishandling sensitive records."
+          },
+          {
+            "claim": "Incarceration is disproportionate given the personal nature of the materials involved.",
+            "why": "Bolton's defense argued that personal diary notes shared with family did not merit prison time.",
+            "evidence": [
+              "Bolton requested probation instead of serving time in prison during sentencing proceedings.",
+              "The prosecution centered on diary entries covering high-level briefings and meetings shared with family members."
+            ],
+            "rebuttal": "Prosecutors argued that unauthorized retention of high-level intelligence requires deterrent penalties, having initially sought a five-year sentence."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Handling classified information carelessly violates national security standards and demands prison time.",
+            "why": "Administration officials emphasize that national security officials must face strict accountability when breaking secrecy laws.",
+            "evidence": [
+              "Bolton pleaded guilty to retaining classified records while writing a book.",
+              "President Trump stated that Bolton's six-month sentence and $2.25 million fine represented what should happen for his improprieties."
+            ],
+            "rebuttal": "Critics argue that similar document handling disputes involving political allies rarely receive the same punitive treatment."
+          },
+          {
+            "claim": "Bolton abused his official position and failed his oath to the country.",
+            "why": "Supporters of the administration argue that Bolton prioritized commercial book profits over his official responsibilities.",
+            "evidence": [
+              "President Trump publicly declared that Bolton did not serve our country well.",
+              "The court imposed a $2.25 million fine and ordered the forfeiture of proceeds related to the records."
+            ],
+            "rebuttal": "Bolton's defenders maintain his notes were standard recollections and that charges were leveraged to retaliate against his public disclosures."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-04-3-federal-transportation-department-blocks",
+      "date": "2026-12-04",
+      "topic": "Other",
+      "headline": "Federal Transportation Department Blocks Removal of John Wayne Airport Name",
+      "points": [
+        "Orange County officials voted to remove John Wayne's name from the county airport over past racist remarks.",
+        "Transportation Secretary Sean Duffy instructed the FAA to keep Wayne's name locked in federal navigation systems.",
+        "Republican leaders defended Wayne's legacy against what they described as cancel culture.",
+        "Supporters of the renaming argued that public facilities should not honor individuals with a history of intolerance."
+      ],
+      "summary": "A jurisdictional dispute emerged after the federal government moved to stop local authorities from renaming John Wayne Airport in California. The Orange County Board of Supervisors had approved a measure to remove the actor's name due to historical racist comments. In response, Transportation Secretary Sean Duffy directed the Federal Aviation Administration to maintain the existing name on all aviation charts. Conservative officials rallied around Wayne's legacy, while proponents of the change maintained that local communities should decide facility names.",
+      "sides": {
+        "d": {
+          "take": "Local representatives and progressive advocates backed removing Wayne's name to address past derogatory statements and align the airport with inclusive civic standards.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican officials, including Transportation Secretary Sean Duffy, intervened to preserve the airport's name, framing the renaming vote as partisan cancel culture.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/orange-county-supervisor-janet-nguyen-defends-john-wayne-after-airport-renaming-vote"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The Orange County airport was renamed in honor of actor John Wayne in 1979 following his death. Wayne's public record came under renewed community scrutiny over derogatory comments he made about Black and Native American communities in a 1971 interview. The dispute escalated when federal aviation regulators intervened to override the local municipal decision.",
+        "agree": [
+          "Orange County local authorities voted to remove John Wayne's name from the municipal airport.",
+          "The federal Department of Transportation ordered the FAA to retain the name on official flight charts."
+        ],
+        "caseD": [
+          {
+            "claim": "Public infrastructure should not honor individuals who expressed explicitly racist views.",
+            "why": "Proponents argue that municipal facilities should welcome all travelers and reflect contemporary community values.",
+            "evidence": [
+              "Orange County voted to remove Wayne's name specifically over his documented past racist comments.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Conservatives counter that judging historical cultural figures entirely by old statements erases their broader contributions."
+          },
+          {
+            "claim": "Local governing bodies have the legitimate authority to name municipal properties without federal overreach.",
+            "why": "Advocates contend that federal agencies should respect decisions made by locally elected county supervisors.",
+            "evidence": [
+              "Orange County supervisors formally voted to rename the county-owned facility.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Federal officials assert that the Department of Transportation regulates national aviation databases and will not accommodate politicized changes."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Renaming the airport represents an ideological effort to erase American cultural figures.",
+            "why": "Opponents of the change argue that activist-driven campaigns unfairly target historical figures through modern political litmus tests.",
+            "evidence": [
+              "Transportation Secretary Sean Duffy stated the administration would never bow down to the radical left's cancel culture.",
+              "Secretary Duffy directed the FAA to lock in John Wayne Airport's name on federal aviation charts."
+            ],
+            "rebuttal": "Critics contend that removing an actor's name is a routine local naming decision rather than ideological erasure."
+          },
+          {
+            "claim": "John Wayne's name carries meaningful positive heritage for local residents and veterans.",
+            "why": "Supporters emphasize Wayne's enduring cultural resonance among military and immigrant communities in Southern California.",
+            "evidence": [
+              "Orange County Supervisor Janet Nguyen stated the airport name carries deep weight for Vietnamese Americans and military families.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Opponents argue that personal admiration does not outweigh the harm caused by commemorating someone who expressed racial prejudice."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-01-1-congress-faces-approaching-funding-deadl",
       "date": "2026-12-01",
