@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "stories": [
+    {
+      "id": "2026-12-05-1-u-s-military-executes-fort-hood-shooter-",
+      "date": "2026-12-05",
+      "topic": "Courts & Law",
+      "headline": "U.S. Military Executes Fort Hood Shooter Nidal Hasan by Firing Squad",
+      "points": [
+        "Former Army psychiatrist Nidal Hasan was executed by firing squad at Fort Hood, Texas, for the 2009 mass shooting that killed 13 people.",
+        "The event marked the U.S. military's first execution since 1961 and its first execution by firing squad since 1945.",
+        "The Supreme Court declined emergency requests from defense lawyers to stay the execution shortly before it was carried out."
+      ],
+      "summary": "The U.S. military carried out the execution of former Army Maj. Nidal Hasan by firing squad at Fort Hood on Saturday. Hasan was convicted of killing 13 people and injuring dozens more during a 2009 mass shooting at the Texas base. The execution was authorized by President Donald Trump and took place after the Supreme Court rejected final motions to halt it. The action ended a 65-year period in which the American military had not carried out a death sentence.",
+      "sides": {
+        "d": {
+          "take": "Democratic officials did not issue formal statements in the reviewed coverage, while defense and civil liberties lawyers sought emergency court intervention to stay the execution.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican leadership supported enforcing the death penalty for the attack, with President Trump formally authorizing Hasan's execution.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/05/us-news/inside-the-pentagons-specially-built-death-chamber-where-fort-hood-terrorist-nidal-hasan-will-be-executed/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "In November 2009, Army psychiatrist Nidal Hasan opened fire at Fort Hood in Texas, killing 13 people and wounding over 30 others. He was convicted by a military court and sentenced to death, a penalty that requires the approval of the president under the military justice code. The U.S. military had not carried out any execution since 1961, and had not conducted an execution by firing squad since World War II.",
+        "agree": [
+          "Hasan killed 13 people and wounded more than 30 at Fort Hood in 2009.",
+          "President Trump approved Hasan's death sentence on October 2.",
+          "The Supreme Court rejected Hasan's emergency motions to delay the execution."
+        ],
+        "caseD": [
+          {
+            "claim": "Hasan's execution should have been paused for further judicial consideration.",
+            "why": "Defense counsel argued that procedural aspects of military capital punishment required deeper appellate review.",
+            "evidence": [
+              "Hasan's defense attorneys from the ACLU filed an expedited motion with the Supreme Court hours before the scheduled execution (a35).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "The Supreme Court denied the request for a stay and allowed the military to proceed as scheduled (a11, a35)."
+          },
+          {
+            "claim": "The revival of military executions raises constitutional and procedural concerns.",
+            "why": "Legal representatives noted that military capital proceedings are extraordinarily rare and involve unique jurisdictional challenges.",
+            "evidence": [
+              "Hasan's legal defense team included attorneys with experience representing detainees at Guantanamo Bay (a10).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Military officials noted that Hasan was convicted after full legal proceedings and that his appeals had been adjudicated over a span of 17 years (a25, a41)."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Carrying out the death sentence was the necessary legal consequence for the mass shooting.",
+            "why": "Officials maintained that Hasan committed a premeditated attack against American military personnel that warranted the ultimate punishment.",
+            "evidence": [
+              "Hasan fatally shot 13 people and injured dozens more at the Texas base in 2009 (a9, a19, a34).",
+              "President Trump signed the execution approval order on October 2 (a41)."
+            ],
+            "rebuttal": "Civil liberties advocates filed last-minute legal petitions seeking to delay the punishment (a35)."
+          },
+          {
+            "claim": "Presidential authority and military justice verdicts must be enforced without endless delays.",
+            "why": "The commander-in-chief holds the statutory authority to approve military death penalties once judicial appeals are exhausted.",
+            "evidence": [
+              "The Supreme Court repeatedly denied requests to halt or postpone the firing squad execution (a34, a35).",
+              "The execution concluded nearly seventeen years of proceedings following the 2009 attack (a25, a41)."
+            ],
+            "rebuttal": "Opponents pointed out that the military had refrained from executing any prisoner for 65 years prior to this decision (a41)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-05-2-house-and-senate-committees-question-nvi",
+      "date": "2026-12-05",
+      "topic": "Technology",
+      "headline": "House and Senate Committees Question Nvidia CEO Over Chip Exports and China",
+      "points": [
+        "Congress released transcripts from nearly 12 hours of closed-door testimony by Nvidia CEO Jensen Huang.",
+        "Lawmakers interrogated Huang regarding semiconductor smuggling into China and export control compliance.",
+        "Records showed Huang replied that he did not recall or did not know more than 250 times during private questioning."
+      ],
+      "summary": "Congressional committees released transcripts from nearly 12 hours of closed-door testimony by Nvidia CEO Jensen Huang ahead of open hearings in Washington. Lawmakers questioned the tech executive over the illicit diversion of advanced artificial intelligence semiconductors into China. The released records revealed that Huang responded 'I do not recall' or 'I do not know' more than 250 times to committee inquiries. The questioning reflects increased congressional oversight into whether American tech companies are adequately safeguarding sensitive technologies.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers led rigorous committee oversight examining tech supply chains, national security compliance, and corporate accountability.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican lawmakers sharply criticized Huang's evasive responses and pressed for stricter enforcement against technology transfers to China.",
+          "src": [
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/grilling-tech-powerhouse-draws-political-theater-scrutiny-expert-claims-nothing-will-happen"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/05/us-news/nvidia-ceo-jensen-huang-was-asked-if-he-had-a-memory-disorder-during-congressional-hearing-where-he-responded-i-dont-know-or-i-do-not-recall-260-times/"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/huang-s-rough-day"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "As geopolitical competition surrounding artificial intelligence grows, Congress has scrutinized the distribution of advanced American semiconductors. U.S. export controls aim to restrict high-performance chips from aiding foreign military developments, leading to intense oversight of manufacturers like Nvidia whose products remain in high global demand.",
+        "agree": [
+          "Jensen Huang sat for nearly 12 hours of closed-door testimony before House committee leaders.",
+          "Huang said 'I do not recall' 138 times and 'I do not know' 122 times during the closed-door session.",
+          "Nvidia chips have been smuggled into China."
+        ],
+        "caseD": [
+          {
+            "claim": "Congress must maintain strict oversight over artificial intelligence hardware and export compliance.",
+            "why": "Lawmakers require transparent information from industry leaders to ensure commercial hardware does not undermine national security.",
+            "evidence": [
+              "House lawmakers published a 253-page transcript documenting Huang's lengthy private deposition (a6).",
+              "The Senate Banking Committee scheduled a dedicated hearing examining Nvidia alongside broader legislative priorities (a4)."
+            ],
+            "rebuttal": "Some commentators and industry observers questioned whether such hearings deliver concrete policy results or primarily serve as political theater (a56)."
+          },
+          {
+            "claim": "Technology executives must provide complete answers regarding supply chain monitoring.",
+            "why": "Frequent professions of ignorance by corporate leadership impede the government's ability to evaluate export control loopholes.",
+            "evidence": [
+              "Huang responded 'I do not recall' 138 times to committee inquiries during his interview (a6, a27).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Supporters of tech firms note that global distributor networks make comprehensive tracking of unauthorized resale difficult."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Nvidia's leadership demonstrated unacceptable evasiveness regarding foreign technology diversion.",
+            "why": "Lawmakers argued that executives should have active awareness of how their advanced chips are moving into adversarial markets.",
+            "evidence": [
+              "Huang acknowledged during congressional inquiries that Nvidia chips are being smuggled into China (a56).",
+              "Huang stated he did not know or recall facts roughly 260 times before the House Foreign Affairs and China Select committees (a60)."
+            ],
+            "rebuttal": "Defenders argued that repetitive questioning across a twelve-hour hearing inevitably leads to standard legal phrasing (a6, a56)."
+          },
+          {
+            "claim": "American tech corporations must face stricter scrutiny over potential vulnerabilities to Chinese espionage.",
+            "why": "Allowing cutting-edge computing power to reach foreign competitors directly threatens national security interests.",
+            "evidence": [
+              "Sen. John Kennedy publicly questioned Huang's claim that he never suspected an associate of espionage connections (a56).",
+              "House committees focused their questioning on corporate connections and illicit trade with the Chinese Communist Party (a60)."
+            ],
+            "rebuttal": "Free-market proponents argued that excessive government intervention and regulatory burdens harm domestic capitalism and tech innovation (a65, a71)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-05-3-u-s-air-force-fighter-jet-goes-down-near",
+      "date": "2026-12-05",
+      "topic": "Foreign Policy",
+      "headline": "U.S. Air Force Fighter Jet Goes Down Near Strait of Hormuz",
+      "points": [
+        "A U.S. Air Force F-16 went down near the Strait of Hormuz amid ongoing military tensions with Iran.",
+        "The pilot was safely rescued by an uncrewed drone boat and reported to be in good physical condition.",
+        "The military is investigating whether an Iranian surface-to-air missile brought down the warplane."
+      ],
+      "summary": "A U.S. Air Force F-16 fighter jet crashed on Friday near the Strait of Hormuz amidst reciprocal strikes between American and Iranian forces. The pilot was successfully rescued by an automated drone boat and was reported to be unharmed. Defense officials opened an investigation into whether the aircraft was targeted by an Iranian surface-to-air missile. A confirmed hostile strike could trigger American military retaliation and widen the conflict.",
+      "sides": {
+        "d": {
+          "take": "Democratic perspectives emphasized the safe recovery of the pilot while cautioning against escalations in regional hostilities.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "The Trump administration highlighted the successful rescue of the pilot and warned of potential retaliation if Iran attacked the jet.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The United States military has remained engaged in a low-grade conflict with Iran involving periodic strikes from both sides in the Middle East. Strategic waterways such as the Strait of Hormuz serve as frequent locations of tension, where military movements intersect with international trade routes.",
+        "agree": [
+          "A U.S. Air Force F-16 aircraft crashed near the Strait of Hormuz.",
+          "The pilot was rescued by an uncrewed drone boat and survived in good condition.",
+          "The U.S. military launched an inquiry into the cause of the incident."
+        ],
+        "caseD": [
+          {
+            "claim": "Unchecked military confrontations in the Strait of Hormuz risk broader regional escalation.",
+            "why": "Repeated military engagements create incentives for conflicting parties to expand operations unilaterally.",
+            "evidence": [
+              "The U.S. military is currently engaged in a low-grade conflict with Iran involving strikes on both sides (a24).",
+              "Economic analysts warned that parties to the conflict face structural incentives to escalate (a39)."
+            ],
+            "rebuttal": "Military officials argue that failing to respond forcefully to attacks on U.S. aircraft invites further hostility (a46)."
+          },
+          {
+            "claim": "The military should establish conclusive facts before taking retaliatory actions.",
+            "why": "Prematurely attributing mechanical failure or pilot error to adversary action could lead to an avoidable wider conflict.",
+            "evidence": [
+              "President Trump publicly noted that 'nobody knows exactly what happened to the plane' (a31).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Early military intelligence and reports suggested that an Iranian missile may have downed the aircraft (a46)."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Hostile attacks on American military aircraft demand decisive deterrence and potential retaliation.",
+            "why": "Allowing adversary forces to target U.S. jets without a response endangers American personnel throughout the region.",
+            "evidence": [
+              "Officials indicated an Iranian surface-to-air missile strike could prompt direct American retaliation (a46).",
+              "Military investigators are specifically reviewing evidence regarding Iranian missile involvement (a46)."
+            ],
+            "rebuttal": "Critics warn that retaliatory strikes could pull the nation deeper into an open war with Iran (a39)."
+          },
+          {
+            "claim": "U.S. defense technology and rescue operations successfully protected American personnel.",
+            "why": "The swift automated rescue prevented the pilot from being captured or lost at sea in hostile waters.",
+            "evidence": [
+              "An uncrewed drone boat successfully rescued the downed pilot (a46).",
+              "President Trump confirmed the pilot was recovered in 'great shape' (a31)."
+            ],
+            "rebuttal": "Skeptics caution that surviving an aircraft loss does not mitigate the operational danger of operating in contested airspace."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-05-4-president-trump-appoints-mike-waltz-as-w",
+      "date": "2026-12-05",
+      "topic": "Other",
+      "headline": "President Trump Appoints Mike Waltz as White House Press Secretary",
+      "points": [
+        "President Trump announced that U.S. Ambassador to the UN Mike Waltz will serve as the next White House press secretary.",
+        "The position had been vacant since October following the departure of Katie Zacharia after five days in office.",
+        "Waltz previously served as National Security Advisor before stepping down following a communication controversy."
+      ],
+      "summary": "President Donald Trump announced that United States Ambassador to the United Nations Mike Waltz will become the next White House press secretary. The position has been unfilled since former press secretary Katie Zacharia departed after five days in October. Waltz previously served as Trump's National Security Advisor before shifting roles after mistakenly adding a reporter to an encrypted chat. The appointment represents Trump's third press secretary selection of his current presidential term.",
+      "sides": {
+        "d": {
+          "take": "Critics pointed to rapid personnel turnover in the administration and noted Waltz's previous departure from national security duties.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        "r": {
+          "take": "President Trump and administration advisers praised Waltz's communications skills and television presence as he returns to the White House inner circle.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/04/us-news/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary-after-teasing-major-shakeup/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The White House press secretary serves as the primary spokesperson for the executive branch, delivering briefings and managing daily media relations. President Trump has placed significant personal emphasis on television performance for the role, which has seen repeated staff transitions across his terms.",
+        "agree": [
+          "Mike Waltz was chosen by President Trump to become White House press secretary.",
+          "The press secretary position had been vacant since Katie Zacharia left after five days in October.",
+          "Waltz previously held the positions of National Security Advisor and U.S. Ambassador to the UN."
+        ],
+        "caseD": [
+          {
+            "claim": "High turnover in key communications roles reflects ongoing administrative instability.",
+            "why": "Appointing three press secretaries in one term indicates persistent dysfunction in senior messaging strategy.",
+            "evidence": [
+              "Waltz is the administration's third press secretary during this term (a45).",
+              "Former press secretary Katie Zacharia resigned after only five days in the role (a28, a33, a45)."
+            ],
+            "rebuttal": "Trump advisers contend that leadership adjustments ensure the administration is represented by its most effective advocates (a43)."
+          },
+          {
+            "claim": "Past operational missteps raise concerns about Waltz's suitability for prominent executive positions.",
+            "why": "His previous removal from the national security post stemmed from basic communication errors involving sensitive media channels.",
+            "evidence": [
+              "Waltz left his National Security Advisor role after mistakenly adding a journalist to a private Signal chat (a28, a29).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Allies argue Waltz retained the president's full confidence and continued to serve in major diplomatic capacities (a43, a45)."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Waltz possesses the messaging ability and public profile necessary for the spokesperson role.",
+            "why": "The administration requires an articulate representative who can effectively convey policy directly to the public.",
+            "evidence": [
+              "Advisers noted Waltz demonstrates an ability to deliver cogent messages and a strong camera presence (a43).",
+              "President Trump publicly praised Waltz as a 'distinguished' public servant when announcing the decision (a45)."
+            ],
+            "rebuttal": "Critics assert that media presence does not compensate for frequent organizational changes within the press office (a28, a45)."
+          },
+          {
+            "claim": "Moving Waltz to the White House podium elevates his influence within the administration.",
+            "why": "The press secretary position provides direct daily access to the president and central involvement in setting administration priorities.",
+            "evidence": [
+              "A close Trump adviser described the transition from the United Nations to press secretary as a promotion into Trump's inner circle (a43).",
+              "Waltz has accumulated extensive executive experience as a former National Security Advisor and UN Ambassador (a29, a33)."
+            ],
+            "rebuttal": "Skeptics view transferring an ambassador to a spokesperson role as an unusual shift prompted by immediate staffing needs (a28, a33)."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-04-1-congress-investigates-nvidia-and-commerc",
       "date": "2026-12-04",
