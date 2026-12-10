@@ -1,6 +1,285 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "stories": [
+    {
+      "id": "2026-12-10-1-house-and-senate-pursue-divergent-plans-",
+      "date": "2026-12-10",
+      "topic": "Economy",
+      "headline": "House and Senate Pursue Divergent Plans to Avert Government Shutdown",
+      "points": [
+        "The House passed a short-term continuing resolution to fund the government through March 19",
+        "Senate Democrats blocked a cloture vote on a broader funding package introduced by Republican leadership",
+        "Senate leaders sought to package government funding with defense authorization and agricultural measures",
+        "Congress faces a Friday deadline to avoid a federal funding lapse"
+      ],
+      "summary": "House and Senate lawmakers are pursuing conflicting legislative paths with two days remaining before federal funding lapses. The House approved a short-term stopgap bill to keep federal agencies open through March 19, while fully funding select military and farm programs through September. In the Senate, Democrats blocked a procedural shell bill advanced by Senate Majority Leader John Thune to assemble a broader spending package. Lawmakers remain under pressure to resolve the dispute before the Friday deadline to prevent a partial government shutdown.",
+      "sides": {
+        "d": {
+          "take": "Senate Democrats voted to block the Senate Republican leadership's procedural funding bill, halting consideration of the broader spending package.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline"
+            ]
+          ]
+        },
+        "r": {
+          "take": "House Republicans passed a targeted continuing resolution to keep agencies open into March, while Senate Republican leaders pushed to advance a comprehensive year-end funding package.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Congress faces an imminent Friday deadline to pass funding legislation to prevent federal agency operations from lapsing. Disagreements over whether to enact a targeted short-term extension or a broad omnibus package have divided leadership across both chambers.",
+        "agree": [
+          "Federal government funding is scheduled to expire on Friday without congressional action.",
+          "The House approved a short-term funding measure through March 19 by a vote of 344 to 74."
+        ],
+        "caseD": [
+          {
+            "claim": "The Senate majority's broad funding vehicle should not advance without consensus.",
+            "why": "Senate Democrats opposed advancing the shell bill brought to the floor by Republican leadership as the vehicle for the funding package.",
+            "evidence": [
+              "Senate Democrats on Wednesday blocked a 'shell bill' that Senate Majority Leader John Thune brought to the floor.",
+              "The Senate voted 45 to 50 to defeat a cloture motion to advance the measure."
+            ],
+            "rebuttal": "Republicans argue that blocking the procedural vehicle brings the government closer to a shutdown just days before the deadline."
+          },
+          {
+            "claim": "A bipartisan continuing resolution provides the most practical path to keep agencies open.",
+            "why": "House lawmakers supported a temporary measure that maintains funding for essential services without being bogged down by larger legislative packages.",
+            "evidence": [
+              "The House voted 344-74 to fund the government through March 19.",
+              "The House measure fully funds military construction, veterans programs and some farm programs through Sept. 30."
+            ],
+            "rebuttal": "Some Senate Republicans expressed frustration with short-term fixes and criticized the legislative process as inadequate."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "A targeted stopgap bill is necessary to avert a shutdown before the Friday deadline.",
+            "why": "House leaders sought to pass their own short-term measure to avoid being forced into accepting an undesirable Senate agreement.",
+            "evidence": [
+              "The House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open.",
+              "House leaders acted to avoid being jammed by the Senate with two days until funding lapses."
+            ],
+            "rebuttal": "Senate Democrats did not take up the House's preferred approach and blocked procedural movement in their chamber."
+          },
+          {
+            "claim": "A comprehensive year-end package is needed to address defense and agricultural priorities alongside funding.",
+            "why": "Senate Republican leadership preferred combining appropriations with vital legislation rather than passing fragmented short-term extensions.",
+            "evidence": [
+              "The Senate has been pushing for a megabill that would lump government funding with the National Defense Authorization Act.",
+              "The proposed year-end package included bipartisan legislation like the Farm Bill and government funding."
+            ],
+            "rebuttal": "Opponents in the Senate refused to advance the shell bill, defeating the procedural vote 45 to 50."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-10-2-house-approves-measure-banning-stock-tra",
+      "date": "2026-12-10",
+      "topic": "Courts & Law",
+      "headline": "House Approves Measure Banning Stock Trading Across Government Branches",
+      "points": [
+        "The House passed legislation prohibiting members of Congress from purchasing stocks",
+        "The proposed trading ban extends to the president, vice president, and Supreme Court justices",
+        "Restrictions in the bill would also apply to the spouses of covered federal officials",
+        "The measure cleared the chamber with broad backing in the final weeks of the House Republican majority"
+      ],
+      "summary": "The House of Representatives voted to pass legislation that bans lawmakers and other high-ranking federal officials from purchasing stocks. The measure extends these financial restrictions across all three branches of government, applying to the president, vice president, Supreme Court justices, and officials' spouses. Lawmakers advanced the legislation following growing public scrutiny and calls to restrict insider trading in government. The bill passed during the final weeks of the current Republican-led House majority.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers supported the ban as a necessary response to public demands for stricter ethics rules and anti-corruption measures across government.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "House Republicans passed the Stop Insider Trading Act to prohibit stock purchases by federal officials and their spouses across the legislative, executive, and judicial branches.",
+          "src": [
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Federal lawmakers and senior officials have faced persistent public scrutiny regarding financial transactions conducted while in office. In response to calls for ethics reform, lawmakers drafted legislation expanding trading prohibitions beyond Congress to include executive and judicial leaders.",
+        "agree": [
+          "The House passed legislation to ban stock purchases by members of Congress.",
+          "The bill includes provisions covering the president, vice president, and Supreme Court justices."
+        ],
+        "caseD": [
+          {
+            "claim": "Prohibiting stock purchases by public officials is necessary to prevent corruption and conflict of interest.",
+            "why": "Supporters argue that public confidence in government institutions requires barring officials from trading stocks while holding office.",
+            "evidence": [
+              "The measure has drawn broad support amid a public rebuke of corruption.",
+              "Lawmakers have increasingly called for a ban like the one that passed the House."
+            ],
+            "rebuttal": "Skeptics note that passage in the House does not guarantee the bill will advance through the Senate or become law."
+          },
+          {
+            "claim": "Ethics standards regarding financial trading must apply equally to all branches of government.",
+            "why": "Advocates contend that judicial and executive leaders must be held to the same financial transparency standards as members of Congress.",
+            "evidence": [
+              "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.",
+              "The measure applies to Congress, the president and Supreme Court justices alike."
+            ],
+            "rebuttal": "Opponents question the practical enforcement and jurisdictional implications of regulating other branches."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Federal ethics legislation must include spouses to close potential trading loopholes.",
+            "why": "Lawmakers designed the Stop Insider Trading Act to prevent officials from circumventing trading bans through immediate family members.",
+            "evidence": [
+              "The House passed the Stop Insider Trading Act in a push to restrict all government officials, including their wives and spouses, from stock trading.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics argue that extending restrictions to spouses complicates implementation and compliance."
+          },
+          {
+            "claim": "Passing ethics reform delivers on legislative transparency commitments before the congressional session ends.",
+            "why": "Proponents prioritized passing the measure through the House before the conclusion of the current majority.",
+            "evidence": [
+              "The stock trading ban for all three government branches cleared the House in the final weeks of the GOP majority.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics contend that advancing the bill late in the term leaves its final enactment uncertain."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-10-3-supreme-court-considers-legality-of-thir",
+      "date": "2026-12-10",
+      "topic": "Immigration",
+      "headline": "Supreme Court Considers Legality of Third-Country Deportation Policy",
+      "points": [
+        "The Supreme Court heard oral arguments on the administration's third-country deportation policy",
+        "The policy allows the deportation of migrants to nations where they have no prior ties",
+        "The White House argued that judges should not intervene in executive removal destinations",
+        "Justices questioned government attorneys on assurances regarding migrant safety and human rights"
+      ],
+      "summary": "The Supreme Court heard oral arguments examining the legality of a Trump administration policy that deports migrants to third countries with which they have no prior connection. The White House asserted that the executive branch has the authority to select deportation destinations without judicial interference. During the hearing, justices pressed administration representatives on whether deportees are adequately protected against torture and abuse abroad. Immigrant advocates and deportees reported severe conditions, stating that individuals sent to third countries have been left in legal limbo without identification.",
+      "sides": {
+        "d": {
+          "take": "Critics and immigrant advocates contended that removing migrants to third countries exposes them to dangerous conditions, abuse, and a lack of legal standing.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        "r": {
+          "take": "The Trump administration maintained that the executive branch holds broad authority to determine deportation destinations without judicial oversight.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The Trump administration instituted a policy allowing the removal of foreign nationals to third countries rather than their countries of origin. Legal challenges brought the program before the Supreme Court for oral arguments regarding executive authority and international protections.",
+        "agree": [
+          "The Supreme Court held oral arguments on the legality of third-country deportations.",
+          "The policy involves deporting individuals to nations where they do not have prior ties."
+        ],
+        "caseD": [
+          {
+            "claim": "Deporting individuals to third countries exposes them to serious risks of mistreatment and persecution.",
+            "why": "Advocates argue that sending migrants to unfamiliar nations violates protections against refoulement and human rights abuses.",
+            "evidence": [
+              "Immigration advocates warn of torture and abuse under the policy.",
+              "Justices pushed the administration on assurances that deportees won't face torture or persecution."
+            ],
+            "rebuttal": "The administration argues that executive officials have the authority to manage deportations without judicial second-guessing."
+          },
+          {
+            "claim": "Third-country deportees are left stranded without basic legal status or identity documents.",
+            "why": "Critics point to reports of individuals facing severe hardship and statelessness after being transported to foreign countries.",
+            "evidence": [
+              "Cuban migrants sent to the Central African Republic reported being stranded without any identity documents.",
+              "Deportees stated they fear for their lives and feel pushed outside of society."
+            ],
+            "rebuttal": "The White House contends that the judiciary should not dictate or restrict deportation destinations."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The executive branch holds the constitutional authority to determine where to deport noncitizens.",
+            "why": "The administration argues that removal decisions are foreign policy and enforcement matters reserved for the executive.",
+            "evidence": [
+              "The White House says judges shouldn't have a role in where to send migrants.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Justices questioned whether the government must demonstrate adequate assurances against abuse before removing individuals."
+          },
+          {
+            "claim": "Third-country removals are a valid policy mechanism to enforce immigration laws.",
+            "why": "Proponents view third-country agreements as a necessary tool to carry out deportations when origin countries cannot or will not accept deportees.",
+            "evidence": [
+              "The administration defended the legality of its policy before the Supreme Court.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Opponents argue that sending migrants to third nations leads to severe human rights concerns and legal disputes."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-08-1-supreme-court-hears-arguments-on-arizona",
       "date": "2026-12-08",
