@@ -1,6 +1,302 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "stories": [
+    {
+      "id": "2026-12-11-1-house-passes-war-powers-resolution-direc",
+      "date": "2026-12-11",
+      "topic": "Foreign Policy",
+      "headline": "House Passes War Powers Resolution Directing Trump to End Military Action in Iran",
+      "points": [
+        "The House passed a war powers resolution directing President Trump to end military actions against Iran without congressional authorization.",
+        "The vote succeeded 213 to 208, backed by all voting Democrats and four Republicans.",
+        "Proponents argued Congress must assert its constitutional authority over an unpopular war after U.S. casualties in the region.",
+        "Opponents maintain that the commander-in-chief needs flexibility to respond to Iranian threats and defend national security."
+      ],
+      "summary": "The House of Representatives voted to pass a war powers resolution directing President Donald Trump to halt unauthorized military actions against Iran. The measure passed narrowly, 213 to 208, with nearly all Democrats and four Republicans voting in favor. The action reflects mounting congressional frustration over ongoing hostilities following strikes that resulted in American troop casualties. The debate centers on constitutional war powers and the extent of executive discretion during armed conflict.",
+      "sides": {
+        "d": {
+          "take": "Democrats argue that the ongoing war in Iran lacks congressional authorization and that lawmakers must assert their constitutional responsibility to stop unauthorized military strikes.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/10/house-votes-fourth-time-block-new-strikes-iran/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Most Republicans oppose the resolution, backing the administration's authority to direct military operations and maintain pressure against Iranian aggression.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/10/house-votes-fourth-time-block-new-strikes-iran/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/10/us-news/house-passes-war-powers-resolution-directing-trump-to-pull-out-of-iran/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Congress has repeatedly introduced and voted on resolutions invoking the War Powers Act concerning U.S. military operations against Iran. Tensions escalated following Iranian attacks that killed and wounded U.S. service members in the region, prompting renewed debate over executive authority.",
+        "agree": [
+          "The House held a formal vote directing the president to halt unauthorized military operations against Iran.",
+          "Four Republican lawmakers joined Democrats in voting for the resolution."
+        ],
+        "caseD": [
+          {
+            "claim": "The president cannot conduct ongoing military strikes without formal approval from Congress.",
+            "why": "The Constitution grants Congress the explicit authority to declare war and oversee sustained foreign military actions.",
+            "evidence": [
+              "The House voted 213 to 208 on the resolution, with all 209 voting Democrats supporting it.",
+              "Supporters noted this was the 22nd time lawmakers voted on a resolution directing an end to the war or requiring authorization."
+            ],
+            "rebuttal": "Republicans maintain that the commander-in-chief requires flexibility to respond decisively to national security threats without legislative micromanagement."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Limiting the president's military authority harms national security and defense readiness against Iran.",
+            "why": "Restricting executive action telegraphs hesitation to adversaries and impedes operations necessary to protect U.S. personnel.",
+            "evidence": [
+              "The vast majority of House Republicans voted against the resolution, maintaining 208 opposing votes.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats point out that previous strikes have already led to U.S. casualties and wounded service members without achieving clear strategic stability."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-11-2-congressional-committees-scrutinize-nvid",
+      "date": "2026-12-11",
+      "topic": "Technology",
+      "headline": "Congressional Committees Scrutinize Nvidia Following Allegations of Chip Diversion to China",
+      "points": [
+        "Nvidia CEO Jensen Huang appeared before the House Intelligence Committee in a classified hearing regarding national security risks.",
+        "Lawmakers expressed concern over the diversion and smuggling of advanced AI chips into China.",
+        "Huang announced plans to overhaul Nvidia's sales model and retain ownership of hardware supplied to regional cloud providers.",
+        "Members of Congress from both parties voiced dissatisfaction with the company's compliance and oversight."
+      ],
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning in a classified House Intelligence Committee hearing regarding company security practices and the diversion of advanced artificial intelligence chips to China. Following admissions of chip smuggling, Huang pledged to overhaul Nvidia's sales framework by retaining ownership and tracking of high-end AI systems. Despite Huang taking an apologetic posture, lawmakers described the situation as a serious counterintelligence risk. The controversy has exposed fissures among lawmakers over how strictly to regulate domestic tech giants operating in foreign markets.",
+      "sides": {
+        "d": {
+          "take": "Democrats emphasize serious counterintelligence risks and demand stringent regulatory oversight and accountability for tech firms.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans are divided, with some sharply criticizing corporate compliance failures as a national security risk while others balance backing major domestic firms against China concerns.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/beyond-occam-s-razor-why-the-trump-administration-is-backing-jensen-huang"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "U.S. export controls restrict the transfer of advanced semiconductor and artificial intelligence hardware to China to preserve technological advantages. Recent disclosures that Nvidia chips were smuggled abroad have triggered intense scrutiny from congressional intelligence committees.",
+        "agree": [
+          "Nvidia CEO Jensen Huang testified before the House Intelligence Committee in a closed-door classified session.",
+          "Nvidia chips were smuggled or diverted into China in violation of export concerns."
+        ],
+        "caseD": [
+          {
+            "claim": "Nvidia's security failures represent a major failure of corporate compliance and counterintelligence.",
+            "why": "Allowing cutting-edge artificial intelligence hardware to reach foreign adversaries directly threatens national defense.",
+            "evidence": [
+              "House Intelligence Committee members called the situation 'a counterintelligence catastrophe' after the hearing.",
+              "Multiple federal and state investigations have been launched as the national security scandal grows."
+            ],
+            "rebuttal": "Industry defenders argue over-regulating domestic tech leaders could harm American innovation and global competitiveness against foreign rivals."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Corporate leadership must be held strictly accountable for any negligence that assists foreign adversaries like China.",
+            "why": "Protecting national security requires ensuring American technology is not diverted to strategic competitors.",
+            "evidence": [
+              "Rep. Pat Fallon warned that the CEO's apparent naivety was stunning and that every American should be concerned.",
+              "Huang agreed to forfeit $189 million in shares and had his pay cut to $1 amid the growing fallout."
+            ],
+            "rebuttal": "Some administration allies caution against overly punitive measures that might cripple a leading domestic AI pioneer while confronting global threats."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-11-3-gadi-eisenkot-replaces-benjamin-netanyah",
+      "date": "2026-12-11",
+      "topic": "Foreign Policy",
+      "headline": "Gadi Eisenkot Replaces Benjamin Netanyahu as Prime Minister of Israel",
+      "points": [
+        "Former military chief of staff Gadi Eisenkot was sworn in as Israel's prime minister, ending Benjamin Netanyahu's tenure.",
+        "Eisenkot stated his new government represents a break from the policies of the previous administration.",
+        "President Trump announced he has invited Eisenkot to meet at the White House.",
+        "The leadership transition comes as U.S. and Israeli officials navigate regional security issues regarding Gaza and Iran."
+      ],
+      "summary": "Gadi Eisenkot was sworn in as Israel's prime minister on Thursday, concluding Benjamin Netanyahu's long tenure after contentious negotiations. In his opening remarks, Eisenkot signaled a change in direction for Israel's governance and international relations, particularly with Washington. President Trump confirmed he held a positive introductory call with Eisenkot and invited him to the White House to discuss shared regional priorities. The leadership transition presents new dynamics for U.S.-Israel coordination on regional defense, Gaza peace initiatives, and counter-Iran strategies.",
+      "sides": {
+        "d": {
+          "take": "Democratic-leaning observers view Netanyahu's departure as an opportunity to reset frayed diplomatic ties between Washington and Israel.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans and the Trump administration emphasize rapid coordination with the new prime minister to advance regional peace plans and confront Iran.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Benjamin Netanyahu served as Israel's longest-tenured prime minister, but his policies and wartime leadership faced growing scrutiny from international allies, including factions within the United States. Gadi Eisenkot, a former military chief of staff, formed a governing coalition to assume the premiership.",
+        "agree": [
+          "Gadi Eisenkot was sworn in as Israel's prime minister, replacing Benjamin Netanyahu.",
+          "President Trump extended an invitation to Eisenkot to visit the White House."
+        ],
+        "caseD": [
+          {
+            "claim": "Netanyahu's exit provides a chance to repair damaged relations and reduce tensions with Washington.",
+            "why": "Netanyahu's contentious interactions with U.S. officials had created significant political friction in the American capital.",
+            "evidence": [
+              "Reports noted that Netanyahu's long tenure had exhausted goodwill among many officials in Washington.",
+              "Eisenkot explicitly stated that 'the way of the new government is not the way of the previous government.'"
+            ],
+            "rebuttal": "Conservative analysts caution that the new governing coalition remains fragile and that fundamental security realities in the Middle East have not changed."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The United States must swiftly establish a strong working relationship with Eisenkot to maintain pressure on Iran.",
+            "why": "Continuity in the U.S.-Israel strategic alliance is vital for advancing Middle East peace initiatives and deterring common adversaries.",
+            "evidence": [
+              "President Trump described his introductory call with Eisenkot as 'great' and extended an immediate White House invitation.",
+              "The leaders share pressing interests in implementing Gaza peace proposals and expanding the Abraham Accords."
+            ],
+            "rebuttal": "Critics contend that focusing solely on military alignment without addressing underlying diplomatic grievances will not resolve regional instability."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-11-4-congress-faces-divided-strategies-to-ave",
+      "date": "2026-12-11",
+      "topic": "Economy",
+      "headline": "Congress Faces Divided Strategies to Avert Government Funding Deadline",
+      "points": [
+        "Lawmakers face a looming midnight deadline to pass a spending bill and avoid a federal shutdown.",
+        "Senate leaders scheduled a vote on a stopgap continuing resolution to fund agencies through March.",
+        "House Republican leaders faced internal resistance after procedural votes failed on key year-end bills.",
+        "Disagreements persist over broader funding packages covering defense, agriculture, and intelligence."
+      ],
+      "summary": "Congressional leaders are navigating sharp intra-party and bicameral divisions as they work to prevent a partial government shutdown ahead of a midnight deadline. While the Senate moved toward a vote on a temporary stopgap bill funding operations through March, the House encountered setbacks after conservative members blocked procedural votes on priority legislation. President Trump urged lawmakers to finish their legislative agenda before the lame-duck session concludes. Lawmakers expressed cautious optimism that a shutdown could be averted, though broader defense and spending bills remain stalled.",
+      "sides": {
+        "d": {
+          "take": "Senate Democrats resisted certain GOP-drafted funding proposals but backed efforts to pass a clean short-term resolution to keep government operations running.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/lawmakers-downplay-shutdown-fears-funding-fight-exposes-cracks-capitol-hill"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican leaders are balancing efforts to advance stopgap funding with pressure from conservative factions seeking spending concessions and the passage of defense priorities.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/10/trump-calls-urge-republicans-finish-his-congressional-agenda/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Congress must pass appropriations bills or continuing resolutions before existing funding expires to prevent federal agencies from suspending operations. Disagreements between the House and Senate, as well as fractures within the House majority, have complicated the passage of standard spending packages.",
+        "agree": [
+          "A midnight Friday deadline requires legislative action to avert a government shutdown.",
+          "The Senate scheduled a vote on a continuing resolution to fund the government through March."
+        ],
+        "caseD": [
+          {
+            "claim": "Congress must pass a stopgap funding measure to protect government services without controversial policy riders.",
+            "why": "Allowing government operations to lapse disrupts essential public programs and harms federal operations.",
+            "evidence": [
+              "Senate leaders scheduled a vote on a stopgap bill through March to remove the immediate shutdown threat.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "House conservatives argue stopgap extensions perpetuate excessive federal spending without addressing fiscal priorities."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Year-end funding must accommodate key legislative priorities, including the National Defense Authorization Act and federal reforms.",
+            "why": "Republicans should use their legislative leverage to pass conservative policies and defense measures before the current session ends.",
+            "evidence": [
+              "Speaker Mike Johnson's legislative push faced conservative revolts that halted procedural votes on defense and surveillance reauthorization.",
+              "President Trump urged lawmakers directly to finish passing his agenda before the lame-duck session concludes."
+            ],
+            "rebuttal": "Democrats argue that attaching contentious provisions risks a costly government shutdown when immediate bipartisan funding is required."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-10-1-house-and-senate-pursue-divergent-plans-",
       "date": "2026-12-10",
