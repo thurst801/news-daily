@@ -1,6 +1,266 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "stories": [
+    {
+      "id": "2026-12-12-1-congress-passes-stopgap-spending-bill-to",
+      "date": "2026-12-12",
+      "topic": "Economy",
+      "headline": "Congress Passes Stopgap Spending Bill to Avert Government Shutdown",
+      "points": [
+        "The Senate approved a stopgap funding bill extending government operations through March 19 hours before a midnight deadline.",
+        "The legislation funds most agencies at current levels without adding major policy riders like the farm bill or defense authorizations.",
+        "Some lawmakers in both parties objected to the temporary measure, including Democrats seeking restrictions on Iran conflict spending and Republicans criticizing bare-minimum stopgaps."
+      ],
+      "summary": "Congress approved a short-term spending measure to keep the federal government funded into March and avert an impending shutdown. The Senate voted 85-14 to pass the House-approved measure hours ahead of a midnight deadline, sending it to President Donald Trump's desk. The stopgap bill maintains existing funding levels for three months without including funding restrictions for operations involving Iran. Lawmakers from both parties raised concerns over the process, with leadership prioritizing averting agency closures over broader legislative riders.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers largely supported averting a shutdown, though several objected to the bill's lack of restrictions on funding for military conflict with Iran.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican leaders pushed the stopgap plan to keep agencies open until March, though some conservatives criticized the bare-minimum measure as an inadequate funding maneuver.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/high-school-prank-thats-plan-mcclintock-says-congress-rams-through-spending-bill"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Federal funding was scheduled to lapse at midnight, creating the risk of a partial government shutdown. Congressional leaders negotiated a short-term extension to maintain existing spending levels into March. The final vote in the Senate concluded an effort to advance the legislation through both chambers.",
+        "agree": [
+          "A midnight government shutdown needed to be addressed by congressional action.",
+          "The stopgap bill keeps most federal government funding at current levels until March 19."
+        ],
+        "caseD": [
+          {
+            "claim": "Short-term funding bills should place conditions or limits on foreign military engagements.",
+            "why": "Lawmakers sought to use the deadline leverage to prevent open-ended administration spending on war efforts with Iran.",
+            "evidence": [
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans argued that adding policy restrictions would complicate negotiations and increase the risk of a shutdown."
+          },
+          {
+            "claim": "A clean temporary funding extension is necessary to protect government services while broader negotiations continue.",
+            "why": "Allowing funding to lapse would disrupt public agencies and federal operations.",
+            "evidence": [
+              "The Senate passed the measure 85-14 ahead of the midnight deadline to maintain operations."
+            ],
+            "rebuttal": "Critics argue that repeated stopgap funding measures fail to address long-term budget priorities and governance responsibilities."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "A short-term funding extension through March prevents a disruptive government shutdown.",
+            "why": "Extending spending at existing levels gives lawmakers additional time to handle major budget priorities.",
+            "evidence": [
+              "The measure funds the government through March 19 after passing the House and advancing through an 85-14 Senate vote."
+            ],
+            "rebuttal": "Some Democrats expressed frustration that the extension lacked policy restrictions on military conflict."
+          },
+          {
+            "claim": "Attaching large legislative packages to emergency stopgap bills risks delaying essential funding.",
+            "why": "Leadership sought a streamlined bill rather than stalling over broader policy disputes like defense authorizations.",
+            "evidence": [
+              "Efforts by Senate leadership to attach priorities like the farm bill and National Defense Authorization Act were dropped to pass the bill."
+            ],
+            "rebuttal": "Opponents, including some conservative Republicans, criticized passing bare-minimum funding bills as an irresponsible legislative tactic."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-12-2-appeals-court-blocks-pentagon-from-disci",
+      "date": "2026-12-12",
+      "topic": "Courts & Law",
+      "headline": "Appeals Court Blocks Pentagon from Disciplining Senator Mark Kelly Over Video on Military Orders",
+      "points": [
+        "A federal appeals court ruled that the Pentagon cannot punish Democratic Senator Mark Kelly over a video addressing military personnel.",
+        "The video featured Kelly and other veteran lawmakers reminding service members they can resist orders they believe to be unlawful.",
+        "Pentagon and administration officials criticized the message as seditious behavior and vowed to appeal the decision to the Supreme Court."
+      ],
+      "summary": "A federal appeals court blocked the Department of Defense from disciplining Senator Mark Kelly, a retired Navy captain, over a video he made with fellow veterans in Congress. In the video, Kelly advised service members that they possess the legal right to disobey unlawful orders. President Trump and defense officials condemned the video, arguing that encouraging resistance to orders constitutes sedition. Following the appeals court ruling, defense officials pledged to take the legal challenge to the Supreme Court.",
+      "sides": {
+        "d": {
+          "take": "Democrats and Kelly maintain that reminding service members of their obligation to refuse unlawful orders is protected speech and consistent with military law.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans and administration officials view Kelly's statements as seditious conduct that undermines military discipline and chain of command.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/11/us-news/hegseth-vows-to-appeal-decision-blocking-pentagon-from-punishing-mark-kelly-over-illegal-orders-video-sedition-is-sedition/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Senator Mark Kelly and other congressional veterans recorded a video reminding service members of their legal right to decline unlawful orders. The Pentagon subsequently pursued disciplinary actions against Kelly, who is a retired military officer. Kelly challenged the disciplinary action in federal court, leading to an appeals court decision on the Pentagon's authority.",
+        "agree": [
+          "An appeals court ruled that the Pentagon cannot punish Senator Mark Kelly for the video.",
+          "The video reminded service members that they have the right to refuse orders they believe are unlawful."
+        ],
+        "caseD": [
+          {
+            "claim": "Service members have an established duty and legal right to decline unlawful orders.",
+            "why": "Military personnel are obligated to follow lawful commands rather than orders that violate the law or Constitution.",
+            "evidence": [
+              "An appeals court ruled against the Pentagon's authority to punish Kelly for reminding troops they can resist unlawful orders."
+            ],
+            "rebuttal": "Opponents argue that publicly urging troops to evaluate orders undermines military hierarchy and discipline."
+          },
+          {
+            "claim": "Disciplinary actions against veteran lawmakers for political speech constitute improper retaliation.",
+            "why": "Actions against Kelly were driven by political disagreement with his constitutional reminders to military personnel.",
+            "evidence": [
+              "Reporting noted the Pentagon's push followed public statements by President Trump characterizing the video as seditious."
+            ],
+            "rebuttal": "The administration contends that military personnel, even in retired status, remain subject to standards prohibiting seditious conduct."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Publicly encouraging service members to resist orders amounts to sedition and harms military order.",
+            "why": "Promoting resistance to commands disrupts the armed forces' command structure and readiness.",
+            "evidence": [
+              "Administration officials declared that 'sedition is sedition' and announced plans to appeal the ruling to the Supreme Court."
+            ],
+            "rebuttal": "Democrats contend that reminding troops not to carry out illegal commands is a bedrock principle of military ethics, not sedition."
+          },
+          {
+            "claim": "The Pentagon has legitimate authority to regulate and discipline military officers, including retirees, regarding conduct that affects good order.",
+            "why": "Military regulations ensure officers do not promote insubordination within the ranks.",
+            "evidence": [
+              "The Pentagon initiated formal disciplinary procedures against Kelly following the publication of the video."
+            ],
+            "rebuttal": "A federal appeals court concluded that the Pentagon acted outside its legal authority in seeking to discipline Kelly."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-12-3-lawmakers-scrutinize-export-controls-and",
+      "date": "2026-12-12",
+      "topic": "Technology",
+      "headline": "Lawmakers Scrutinize Export Controls and Security Concerns Involving Advanced AI Chips",
+      "points": [
+        "Congressional committees held hearings examining Nvidia and whether advanced artificial intelligence chips are reaching China.",
+        "Lawmakers voiced concern over security practices, export compliance, and potential gaps in chip restrictions.",
+        "Within the administration, officials are clashing over the enforcement of export controls and delays in blacklisting foreign firms."
+      ],
+      "summary": "Congressional lawmakers and federal officials are examining national security risks related to advanced AI chips and trade with China. Recent hearings featuring Nvidia CEO Jensen Huang prompted criticism from House Intelligence Committee members regarding company compliance and security practices. Disagreements have also surfaced inside the administration and Congress over delays in blacklisting foreign companies suspected of acquiring sensitive semiconductor technology. Meanwhile, bipartisan legislation aimed at safeguarding AI chips has encountered procedural delays in Congress.",
+      "sides": {
+        "d": {
+          "take": "Democrats raised sharp concerns about potential national security vulnerabilities and questioned whether private chipmakers are maintaining adequate compliance.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans pressed for tighter enforcement against technology transfers to China, with officials debating whether current export rules adequately prevent chips from reaching adversaries.",
+          "src": [
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/top-trump-adviser-scrutiny-17-month-delay-blacklisting-alleged-chinese-spy-firm"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/11/us-news/lutnick-calling-gop-senators-to-accuse-bessent-of-letting-china-get-ai-chips-report/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "United States export controls restrict the transfer of high-performance artificial intelligence semiconductors to strategic competitors, notably China. Lawmakers have held oversight hearings to examine how tech companies comply with these restrictions and protect proprietary technology. Tension has grown over whether federal regulatory agencies are acting swiftly enough to prevent illicit access.",
+        "agree": [
+          "Export controls exist to prevent sensitive advanced computing technology from being acquired by China.",
+          "Lawmakers in Congress have questioned Nvidia leadership regarding corporate security and export compliance."
+        ],
+        "caseD": [
+          {
+            "claim": "Lax compliance and unclear security protocols by tech firms create serious counterintelligence risks.",
+            "why": "Allowing advanced computing capabilities to leak abroad threatens national security and competitive advantages.",
+            "evidence": [
+              "House Intelligence Committee members labeled the situation a 'counterintelligence catastrophe' following testimony from Nvidia's CEO."
+            ],
+            "rebuttal": "Industry supporters argue that companies comply with existing legal frameworks and that overly broad scrutiny impedes commercial innovation."
+          },
+          {
+            "claim": "Dedicated congressional oversight is required to monitor tech firms and foreign economic competition.",
+            "why": "Continuous legislative pressure is needed to ensure corporations adhere to national security standards.",
+            "evidence": [
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics note that divided committee jurisdictions and legislative delays have slowed down bipartisan AI safeguards."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The federal government must rigorously enforce export restrictions and prevent bureaucratic delays in blacklisting foreign firms.",
+            "why": "Delays in penalizing entities linked to Chinese intelligence allow strategic adversaries to obtain critical AI capabilities.",
+            "evidence": [
+              "Scrutiny focused on a 17-month delay in blacklisting Megaspeed, an entity with alleged ties to Chinese espionage."
+            ],
+            "rebuttal": "Some officials argue that deliberate reviews are needed to evaluate the economic and diplomatic impacts before issuing broad export bans."
+          },
+          {
+            "claim": "Disagreements within the administration risk undermining the effective enforcement of semiconductor restrictions.",
+            "why": "Failing to present a unified front on export controls allows advanced chips to reach foreign competitors.",
+            "evidence": [
+              "Reporting indicated Commerce Secretary Howard Lutnick contacted Republican senators to raise concerns regarding Treasury handling of chip transfers."
+            ],
+            "rebuttal": "Supporters of existing regulatory processes maintain that interagency coordination ensures export policies remain balanced and legally sound."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-11-1-house-passes-war-powers-resolution-direc",
       "date": "2026-12-11",
