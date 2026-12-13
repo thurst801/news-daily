@@ -1,6 +1,273 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "stories": [
+    {
+      "id": "2026-12-13-1-congress-passes-stopgap-spending-bill-to",
+      "date": "2026-12-13",
+      "topic": "Economy",
+      "headline": "Congress Passes Stopgap Spending Bill to Avoid Government Shutdown",
+      "points": [
+        "The Senate passed a stopgap funding bill to fund the federal government through mid-March.",
+        "The measure averted an immediate federal shutdown hours ahead of a midnight deadline.",
+        "Some Democrats voiced frustration that the funding legislation did not include limits on the Iran war.",
+        "Lawmakers face another budget deadline early next year under divided government."
+      ],
+      "summary": "Congress passed a short-term spending bill to prevent a federal government shutdown, funding agencies through mid-March. The Senate approved the measure hours before the midnight deadline, and President Trump confirmed that government operations would remain open. The agreement sparked debate within the Democratic caucus, where some lawmakers criticized the package for omitting curbs on military operations in Iran. Lawmakers are scheduled to revisit the federal budget in the new year when incoming congressional majorities take office.",
+      "sides": {
+        "d": {
+          "take": "Some Democrats supported the stopgap measure to avoid disruptive government closures, while others argued the party missed an opportunity to leverage its position to restrict the Iran war.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/12/why-government-shutdowns-keep-happening"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans supported the temporary funding measure to maintain government functions and allow lawmakers to finish remaining legislative priorities before the end of the session.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Federal funding was scheduled to expire at midnight on Friday, raising the prospect of an immediate government shutdown. Lawmakers negotiated a stopgap spending extension that maintains current funding levels through mid-March. The resolution postpones broader negotiations over annual appropriations until the next Congress convenes.",
+        "agree": [
+          "The federal government narrowly avoided a shutdown by passing a stopgap funding bill before the deadline.",
+          "The temporary legislation funds the federal government through mid-March."
+        ],
+        "caseD": [
+          {
+            "claim": "Government funding legislation should include restrictions on military actions in Iran.",
+            "why": "Lawmakers seeking to exercise congressional war powers believe spending bills should prevent unauthorized military engagements.",
+            "evidence": [
+              "Coverage reported that some Democrats opposed the deal, describing it as a failure to capitalize on their recent midterm sweep.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans maintain that national defense and government operations should be funded without attaching disputed foreign policy conditions."
+          },
+          {
+            "claim": "Recurring stopgap spending bills create instability for public services.",
+            "why": "Repeated short-term extensions leave citizens facing constant uncertainty over whether key federal services will remain open.",
+            "evidence": [
+              "Reporting noted that chronic reliance on short-term funding leaves Americans fearing disruptions to federal services.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans view short-term extensions as necessary practical compromises to avert shutdowns while larger budgetary disagreements are resolved."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Passing the stopgap measure was necessary to prevent a shutdown.",
+            "why": "Preventing a lapse in appropriations ensures federal agencies continue operating without disruption to the public.",
+            "evidence": [
+              "President Trump stated that the government would remain funded and confirmed there would be no shutdown.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Opposing Democrats argue that approving the measure without key policy provisions surrendered significant legislative leverage."
+          },
+          {
+            "claim": "The extension allows the current Congress to conclude its work on other legislative priorities.",
+            "why": "Averting an immediate funding crisis gives lawmakers the necessary time to address remaining agenda items before the session ends.",
+            "evidence": [
+              "Coverage indicated that averting the shutdown allowed Republicans to focus on a series of final legislative priorities.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics contend that the stopgap agreement fails to resolve underlying fiscal disputes and merely kicks the confrontation to the next year."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-13-2-republicans-win-louisiana-house-runoff-e",
+      "date": "2026-12-13",
+      "topic": "Elections",
+      "headline": "Republicans Win Louisiana House Runoff Elections",
+      "points": [
+        "Republican candidates Gabe Firment and Blake Miguez won runoff elections in Louisiana.",
+        "Firment won the 5th Congressional District, while Miguez flipped the redrawn 6th Congressional District.",
+        "The runoffs concluded the remaining congressional races of the midterm election cycle.",
+        "Despite the GOP victories, Democrats maintain overall majority control of the incoming House."
+      ],
+      "summary": "Republicans won two House runoff elections in Louisiana on Saturday, bringing the midterm cycle to an end. State Representative Gabe Firment defeated Democrat Pat Moore in the 5th Congressional District, while State Senator Blake Miguez defeated Democrat Chauna Banks to flip the 6th Congressional District. Both districts are heavily conservative areas that supported Donald Trump by wide margins in the 2024 presidential election. The outcomes added two seats to the Republican minority, while Democrats retained their overall House majority.",
+      "sides": {
+        "d": {
+          "take": "Democrats sought to contest both seats to expand their newly won majority to 262 seats, but faced substantial historical and political headwinds in the districts.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans celebrated the runoff victories as important holds that boost the party's numbers and pad their minority posture in the incoming Congress.",
+          "src": [
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Louisiana held runoff elections on Saturday to finalize the last two undetermined seats of the midterm elections. One race sought a successor for the seat vacated by Julia Letlow, and the second followed redistricting that altered the district previously represented by Cleo Fields. Both districts had favored Donald Trump by over 30 points in the 2024 presidential election.",
+        "agree": [
+          "Gabe Firment and Blake Miguez won their respective Louisiana runoff races.",
+          "The Democratic Party won overall majority control of the House of Representatives in the midterms."
+        ],
+        "caseD": [
+          {
+            "claim": "Contesting the Louisiana districts was an effort to maximize the size of the Democratic majority.",
+            "why": "Democratic organizers aimed to expand their majority to 262 seats by competing across all available midterm races.",
+            "evidence": [
+              "Reporting noted that victories in the runoffs would have given Democrats their 261st and 262nd seats in Congress.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans argued the districts had established conservative voting histories that firmly favored Republican candidates."
+          },
+          {
+            "claim": "Redistricting altered the political landscape in the 6th Congressional District.",
+            "why": "Changes to district boundaries made the seat substantially more favorable to the Republican candidate.",
+            "evidence": [
+              "Coverage reported that Blake Miguez successfully flipped the 6th District after redistricting made it redder.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans argued their candidate ran a strong campaign focused on core values that resonated directly with local constituents."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The runoff victories reflect strong voter support for conservative representation.",
+            "why": "Voters in both districts turned out decisively to back Republican candidates in traditional party strongholds.",
+            "evidence": [
+              "Gabe Firment led the 5th District race with about 56 percent of the vote compared to 44 percent for Pat Moore.",
+              "Blake Miguez held about 55 percent of the vote compared to nearly 45 percent for Chauna Banks in the 6th District."
+            ],
+            "rebuttal": "Democrats noted the districts were heavily conservative by design and did not reflect broader national voting patterns."
+          },
+          {
+            "claim": "Winning both seats strengthens the Republican position heading into the new Congress.",
+            "why": "Adding the two Louisiana seats bolsters the Republican minority posture and provides momentum for future elections.",
+            "evidence": [
+              "Reports highlighted that the victories padded the party's House minority posture and provided a late boost.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats emphasized that the two victories did not change the national outcome, which resulted in a flipped House majority."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-13-3-fatal-nyc-assault-prompts-nationwide-ral",
+      "date": "2026-12-13",
+      "topic": "Courts & Law",
+      "headline": "Fatal NYC Assault Prompts Nationwide Rallies and Debate Over Criminal Justice",
+      "points": [
+        "The fatal attack on chef Liang Jie Cai by three minors sparked demonstrations in dozens of cities.",
+        "Protesters demanded accountability and improvements to community public safety.",
+        "Donald Trump and conservative figures called for changes to juvenile sentencing policies.",
+        "Democratic Representative Alexandria Ocasio-Cortez advocated for local police handling crime over National Guard deployments."
+      ],
+      "summary": "The fatal attack on 42-year-old chef Liang Jie Cai in New York City has sparked nationwide demonstrations and intensified debate over criminal justice. More than 100 rallies took place across at least 84 cities, with participants calling for justice and better public safety measures. President Donald Trump and Republican commentators criticized New York's juvenile sentencing laws, arguing that minors accused of serious violent crimes should face adult penalties. In response, Democratic lawmakers such as Representative Alexandria Ocasio-Cortez maintained that local law enforcement, rather than National Guard troops, should manage urban crime.",
+      "sides": {
+        "d": {
+          "take": "Democratic officials emphasized that municipal law enforcement should handle local crime rather than deploying the National Guard, while the victim's family called for unity alongside justice.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/aoc-pushes-back-trumps-national-guard-approach-wake-deadly-nyc-subway-attack-challenging-dynamic"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans, including Donald Trump, condemned juvenile sentencing laws as overly lenient and called for tougher penalties for violent youth offenders.",
+          "src": [
+            [
+              "HuffPost",
+              "https://www.huffpost.com/entry/jeanine-pirro-fox-news-rages-liang-jai-cai-subway-murder-suspect-tried-as-minor_n_6b1d7c2de4b09299d34a5a38"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/12/us-news/trump-posts-fiery-take-on-jacky-liangs-alleged-13-year-old-murderer-a-ticking-time-bomb/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Liang Jie Cai, a Chinese immigrant chef, died following an assault by three minors in New York City. The incident led to large public demonstrations organized across multiple states to demand accountability. The decision to charge the accused under juvenile statutes has renewed debate among federal, state, and local leaders regarding crime policies and sentencing laws.",
+        "agree": [
+          "Liang Jie Cai died following a fatal attack by three minors in New York City.",
+          "Demonstrations took place in over 80 cities demanding accountability and improved public safety."
+        ],
+        "caseD": [
+          {
+            "claim": "Urban crime should be handled by local police rather than military or National Guard personnel.",
+            "why": "Deploying the National Guard into municipal transit systems introduces complex operational dynamics that are better addressed by trained local law enforcement.",
+            "evidence": [
+              "Representative Alexandria Ocasio-Cortez stated that local police, not the National Guard, should handle New York City crime.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans argue that municipal leaders have failed to maintain safety, justifying stronger state or federal interventions."
+          },
+          {
+            "claim": "Public reactions to violent tragedies should emphasize unity and balanced safety measures.",
+            "why": "Community healing and meaningful public safety reforms require broad-based cooperation rather than divisive rhetoric.",
+            "evidence": [
+              "The family of Liang Jie Cai issued a public call for unity during nationwide rallies honoring him.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Conservatives contend that calls for unity do not address urgent demands for legal accountability and stiffer sentences."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Minors accused of violent homicides should not be shielded by lenient juvenile sentencing laws.",
+            "why": "Trying violent attackers as juveniles fails to deliver adequate justice to victims and creates ongoing safety risks for the public.",
+            "evidence": [
+              "President Trump warned that accused teen violent offenders are a 'ticking time bomb' and urged changes to child sentencing laws.",
+              "Coverage documented criticism over a child accused of murder being tried as a minor."
+            ],
+            "rebuttal": "Opponents of adult sentencing for minors argue that juvenile justice frameworks are specifically designed to address adolescent development and rehabilitation."
+          },
+          {
+            "claim": "City leaders need to strengthen policing and take decisive measures against rising transit crime.",
+            "why": "Failing to expand police resources or enforce laws firmly leaves residents and public transit passengers vulnerable.",
+            "evidence": [
+              "Reporting noted calls from city leaders demanding the hiring of 580 additional police officers following subway crime.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics dispute that hiring additional police officers is the most effective approach to reducing urban crime rates."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-12-1-congress-passes-stopgap-spending-bill-to",
       "date": "2026-12-12",
