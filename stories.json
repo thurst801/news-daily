@@ -1,6 +1,450 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "stories": [
+    {
+      "id": "2026-12-15-1-federal-judge-dismisses-classified-leak-",
+      "date": "2026-12-15",
+      "topic": "Courts & Law",
+      "headline": "Federal Judge Dismisses Classified Leak Case Against Former FBI Director James Comey",
+      "points": [
+        "A federal judge dismissed criminal charges against James Comey regarding alleged classified leaks.",
+        "The judge ruled that prosecutors waited too long to file charges under grand jury indictment rules.",
+        "This ruling marks the Department of Justice's third failed attempt to prosecute Comey.",
+        "President Donald Trump stated that the government intends to refile the case."
+      ],
+      "summary": "A federal judge has dismissed criminal charges against former FBI Director James Comey concerning allegations that he authorized the leak of classified information in 2016. The judge ruled that the government exceeded statutory time limits for filing the charges. This decision represents the third time the Department of Justice has unsuccessfully attempted to prosecute Comey, who has been a prominent critic of President Donald Trump. Following the ruling, President Trump indicated that the administration plans to refile the charges.",
+      "sides": {
+        "d": {
+          "take": "Democrats and critics argue the repeated prosecutions are politically motivated attempts to retaliate against a prominent critic of President Trump.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans and administration officials maintain that Comey breached laws regarding classified material and state that the charges will be refiled.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Legal analysts noted the dismissal was based on procedural timing rules regarding grand jury indictments rather than an evaluation of the substantive merits of the allegations.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Former FBI Director James Comey was dismissed by President Donald Trump in 2017 and subsequently became an outspoken public critic of the administration. The Department of Justice brought criminal charges accusing Comey of leaking classified national defense information to a journalist in October 2016. The recent dismissal represents the third separate legal attempt by the government to prosecute Comey over the matter.",
+        "agree": [
+          "A federal judge dismissed the criminal classified leak case against former FBI Director James Comey.",
+          "The dismissal was granted on procedural grounds regarding grand jury indictment time limits.",
+          "The case represents the third failed attempt by the Department of Justice to prosecute Comey."
+        ],
+        "caseD": [
+          {
+            "claim": "The repeated legal actions against Comey represent political prosecution of an administration critic.",
+            "why": "The Department of Justice has repeatedly brought charges against a prominent opponent despite previous failures.",
+            "evidence": [
+              "The Trump administration made three separate attempts to prosecute Comey.",
+              "Comey is recognized as one of the president's most outspoken critics."
+            ],
+            "rebuttal": "Conservatives argue that public officials must be held accountable for unauthorized disclosures of classified information regardless of their political standing."
+          },
+          {
+            "claim": "The government's case failed because prosecutors missed legal deadlines.",
+            "why": "Justice Department officials delayed filing charges beyond the allowable statutory time limits.",
+            "evidence": [
+              "Judge Trevor McFadden ruled that time limits applied to grand jury indictment filings.",
+              "The judge ruled prosecutors waited too long to bring charges over an alleged 2016 leak."
+            ],
+            "rebuttal": "President Trump stated that the government intends to refile the case to pursue the charges."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Comey improperly disclosed national defense information to media outlets.",
+            "why": "Government prosecutors allege Comey authorized leaks of classified material through co-conspirators in 2016.",
+            "evidence": [
+              "Charges accused Comey of authorizing a leak of classified information to a journalist.",
+              "The case stemmed from allegations that Comey shared national defense information with a reporter in October 2016."
+            ],
+            "rebuttal": "Critics maintain that the charges are unfounded and serve primarily as a mechanism for political retaliation."
+          },
+          {
+            "claim": "The administration is justified in continuing legal efforts to address classified leaks.",
+            "why": "Officials believe the alleged mishandling of classified material warrants full legal prosecution.",
+            "evidence": [
+              "The president indicated the criminal case against Comey will be refiled.",
+              "The dismissal occurred on procedural timing rules rather than an acquittal on the facts."
+            ],
+            "rebuttal": "Opponents argue that repeatedly refiling dismissed cases constitutes an abuse of executive power to target political foes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-15-2-supreme-court-declines-to-hear-challenge",
+      "date": "2026-12-15",
+      "topic": "Courts & Law",
+      "headline": "Supreme Court Declines to Hear Challenges to State Classroom Ten Commandments Mandates",
+      "points": [
+        "The Supreme Court declined to review state laws requiring public school classrooms to display the Ten Commandments.",
+        "The decision leaves mandatory display statutes in effect in Texas and Louisiana.",
+        "Critics argue the mandates violate First Amendment religious freedom protections.",
+        "Supporters maintain the displays reflect historical legal and moral foundations."
+      ],
+      "summary": "The Supreme Court declined to hear legal challenges against state laws in Texas and Louisiana that require public school classrooms to post the Ten Commandments. By opting not to review the cases, the high court allowed the statutes to remain in effect without issuing a formal constitutional ruling. The decision allows state-mandated classroom displays to stand, defying expectations that the court would re-examine prior legal precedent on church-state separation in schools.",
+      "sides": {
+        "d": {
+          "take": "Democrats and civil liberties groups argue that compelling religious displays in public schools violates constitutional guarantees of religious freedom and church-state separation.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans and conservative advocates support the laws, arguing the displays highlight fundamental historical texts relevant to American education.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Legal commentators note that by declining the cases, the court allowed state statutes to stand while avoiding a direct re-evaluation of 1980 Supreme Court precedent on school religious displays.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/15/nx-s1-6078269/ten-commandments-in-classrooms-why-scotus-declined-to-take-up-challenges"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Louisiana became the first state in decades to mandate Ten Commandments displays in public classrooms, followed by similar legislation in Texas requiring specific versions such as the King James Bible text. Opponents filed lawsuits arguing the laws violate the Establishment Clause of the First Amendment, citing a 1980 Supreme Court decision that struck down a similar Kentucky statute. The Supreme Court's refusal to hear the appeals leaves both state laws operational.",
+        "agree": [
+          "The Supreme Court declined to hear legal challenges against laws requiring Ten Commandments displays in Texas and Louisiana classrooms.",
+          "The court's decision allows the state laws to remain in effect.",
+          "The laws mandate that public school classrooms in those states display poster sets of the Ten Commandments."
+        ],
+        "caseD": [
+          {
+            "claim": "Mandatory classroom displays of religious texts violate student constitutional rights.",
+            "why": "Compelling public schools to display religious documents infringes on First Amendment protections separating church and state.",
+            "evidence": [
+              "Legal challenges claimed the posters violated religious freedom in public school classrooms.",
+              "The statutes signal a departure from a 1980 precedent that struck down a nearly identical Kentucky law."
+            ],
+            "rebuttal": "Proponents argue that displaying the Ten Commandments serves an educational and historical purpose rather than promoting state religion."
+          },
+          {
+            "claim": "Mandating specific scriptural versions imposes sectarian views on students.",
+            "why": "Statutes that require specific historical translations compel adherence to particular religious traditions.",
+            "evidence": [
+              "Texas law mandates that the Commandments displayed in classrooms must be the King James version.",
+              "The laws apply to all public school classrooms across the affected states."
+            ],
+            "rebuttal": "Supporters assert that the King James translation represents a historically significant text in American legal culture."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "State legislatures have the authority to display foundational moral and legal documents in schools.",
+            "why": "The Ten Commandments represent historically important principles that shaped American law and civic heritage.",
+            "evidence": [
+              "Texas and Louisiana enacted state laws requiring public school classrooms to post the Ten Commandments.",
+              "The Supreme Court declined to take up legal challenges attempting to strike down the state laws."
+            ],
+            "rebuttal": "Critics argue that using state authority to mandate religious displays in compulsory education settings coerces students."
+          },
+          {
+            "claim": "Federal courts should allow state legislation on educational displays to remain active.",
+            "why": "Declining judicial review respects state legislative policy decisions regarding school curriculum displays.",
+            "evidence": [
+              "The Supreme Court declined to hear arguments in two separate classroom display cases.",
+              "The court left the state laws alone in both Texas and Louisiana."
+            ],
+            "rebuttal": "Opponents maintain that federal courts have an obligation to strike down state laws that infringe upon constitutional rights."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-15-3-g20-summit-features-u-s-trade-agreements",
+      "date": "2026-12-15",
+      "topic": "Foreign Policy",
+      "headline": "G20 Summit Features U.S. Trade Agreements and Ukraine Ceasefire Announcements",
+      "points": [
+        "President Trump hosted the annual G20 summit at his golf resort in Florida.",
+        "The U.S. announced preliminary bilateral trade deals with India and Vietnam.",
+        "Russian President Vladimir Putin addressed the summit via video to defend Russia's actions in Ukraine.",
+        "President Trump announced a nine-day holiday ceasefire agreement between Russia and Ukraine."
+      ],
+      "summary": "President Donald Trump hosted world leaders in Florida for the annual Group of 20 summit, where the United States announced preliminary trade deals with India and Vietnam aimed at lowering tariffs. Russian President Vladimir Putin joined the meeting via video feed, maintaining his position on the war in Ukraine despite opposition from European leaders. During the summit, President Trump announced that Putin agreed to a nine-day holiday ceasefire with Ukraine spanning Christmas and New Year's.",
+      "sides": {
+        "d": {
+          "take": "Democrats and foreign policy critics raised concerns over visible divisions within the Western alliance and criticized the use of private presidential properties for international summits.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/14/g-20-opening-marked-by-disagreements-over-ukraine-russia/"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans praised the administration for securing trade agreements that lower export tariffs and for negotiating a temporary ceasefire in Ukraine.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
+            ]
+          ]
+        },
+        "m": {
+          "take": "International observers highlighted that while trade deals and a holiday ceasefire were established, substantial trade barriers remain and core geopolitical disagreements over Ukraine persist.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/14/g-20-opening-marked-by-disagreements-over-ukraine-russia/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/administration/6280287-g20-summit-trump-putin-ukraine-takeaways/"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "The G20 summit convenes leaders from major global economies to discuss economic policy, international security, and trade relationships. The current meeting took place at President Trump's South Florida properties amid ongoing trade negotiations and the war in Ukraine. Russian President Vladimir Putin delivered remarks remotely via video stream rather than attending in person.",
+        "agree": [
+          "The United States announced preliminary bilateral trade agreements with India and Vietnam during the G20 summit.",
+          "Russian President Vladimir Putin addressed the G20 summit remotely by video.",
+          "An agreement was announced for a nine-day holiday ceasefire in the Russia-Ukraine conflict."
+        ],
+        "caseD": [
+          {
+            "claim": "The administration's diplomatic strategy has highlighted fractures among Western allies.",
+            "why": "European leaders strongly condemned Russian military actions while the administration offered broader commentary on the conflict.",
+            "evidence": [
+              "European leaders denounced Russian President Vladimir Putin as Trump sought to blame both sides.",
+              "Divisions within the Western alliance were vividly on display during the summit gathering."
+            ],
+            "rebuttal": "Administration supporters state that maintaining open communication with all parties is essential for negotiating peace agreements."
+          },
+          {
+            "claim": "Hosting official international summits at private commercial venues creates conflicts of interest.",
+            "why": "Staging state dinners and diplomatic meetings at presidential resorts mixes public duties with commercial properties.",
+            "evidence": [
+              "The annual G20 summit was hosted at Trump National Doral Miami.",
+              "World leaders were gathered for a banquet dinner at the Mar-a-Lago resort."
+            ],
+            "rebuttal": "Proponents argue that private presidential facilities provide high-security environments well-suited for hosting foreign leaders."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Bilateral trade deals expand market access for key American industries.",
+            "why": "Agreements with India and Vietnam lower tariff barriers on U.S. exports while strengthening regional partnerships.",
+            "evidence": [
+              "Trade deals with Vietnam and India aim to lower tariffs on U.S. exports and boost agriculture, defense, and aerospace.",
+              "The preliminary agreements solidify economic ties with two of China's neighbor states."
+            ],
+            "rebuttal": "Critics note that significant tariff structures remain in place and argue bilateral deals fragment global trade networks."
+          },
+          {
+            "claim": "Diplomatic engagement secured a multi-day holiday pause in fighting.",
+            "why": "Direct negotiations produced a Nine-day ceasefire covering major religious and national holidays across the front lines.",
+            "evidence": [
+              "Putin agreed to extend a holiday ceasefire spanning Dec. 24-26 to cover nine days including Christmas and New Year's.",
+              "The agreement covers front lines, long-range strikes, and an upcoming major prisoner exchange."
+            ],
+            "rebuttal": "Skeptics contend that temporary holiday truces do not resolve core security issues and allow military forces to rearm."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-15-4-california-supreme-court-signals-rejecti",
+      "date": "2026-12-15",
+      "topic": "Courts & Law",
+      "headline": "California Supreme Court Signals Rejection of Governor Newsom's Death Row Commutations",
+      "points": [
+        "The California Supreme Court is set to reject a majority of Gov. Gavin Newsom's proposed death row commutations.",
+        "Newsom sought broad commutations to convert death sentences to life terms without parole.",
+        "State judicial review limits blanket commutations for individuals with prior felony convictions.",
+        "The decision restricts executive efforts to clear California's death row population."
+      ],
+      "summary": "The California Supreme Court appears poised to deny the majority of Governor Gavin Newsom's requested death penalty commutations. Newsom had aimed to commute hundreds of death row sentences to life imprisonment without parole as part of his effort to dismantle the state's death row system. However, state constitutional provisions require Supreme Court approval for commutations involving repeat felons, and the court indicated it will not approve broad blanket orders.",
+      "sides": {
+        "d": {
+          "take": "Supporters of Governor Newsom's initiative argue mass commutations provide a humane alternative to capital punishment aligned with the state's execution moratorium.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Conservatives and victim advocates support the court's review, arguing mass commutations bypass jury verdicts and statutory safeguards.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/14/us-news/cali-supremes-block-most-gavin-newsom-death-row-reprieves/"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Legal experts note that California law explicitly requires Supreme Court concurrence for executive clemency granted to individuals with multiple felony convictions.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/14/us-news/cali-supremes-block-most-gavin-newsom-death-row-reprieves/"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Governor Gavin Newsom implemented an executive moratorium on capital punishment in California in 2019 and subsequently sought to empty death row through sentence commutations. Under the California Constitution, the governor cannot grant clemency or commute sentences for individuals previously convicted of two or more felonies without the concurrence of four Supreme Court justices. The court's preliminary review rejected broad clemency filings for those multi-felony cases.",
+        "agree": [
+          "Governor Gavin Newsom requested mass commutations for California death row inmates.",
+          "The California Supreme Court indicated it will reject more than two-thirds of the requested commutations.",
+          "State legal standards require Supreme Court sign-off for commutations involving individuals convicted of multiple felonies."
+        ],
+        "caseD": [
+          {
+            "claim": "Commuting capital sentences is a necessary measure to reform the state's justice system.",
+            "why": "Broad commutations permanently ensure that capital punishment is replaced with life imprisonment without parole.",
+            "evidence": [
+              "Governor Newsom sought commutations to clear the state's death row.",
+              "The proposed commutations would alter sentences from capital punishment to life terms."
+            ],
+            "rebuttal": "Opponents contend that blanket commutations disregard jury determinations and statutory penalty guidelines."
+          },
+          {
+            "claim": "Executive clemency should be utilized broadly when capital punishment is halted.",
+            "why": "Mass commutations align state sentencing practices with the existing executive moratorium on executions.",
+            "evidence": [
+              "Newsom attempted a mass commutation covering hundreds of death row prisoners.",
+              "The governor sought to systematically clear death row through executive action."
+            ],
+            "rebuttal": "Critics stress that the state constitution intentionally restricts executive clemency powers regarding repeat offenders."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Blanket commutations undermine judicial verdicts and victim protections.",
+            "why": "Applying mass clemency ignores individual case facts, crime severity, and prior criminal history.",
+            "evidence": [
+              "The high court refused sign-off on mass commutations for prisoners with felony records outside capital crimes.",
+              "The court is set to reject over two-thirds of the proposed commutation orders."
+            ],
+            "rebuttal": "Reform advocates argue that halting capital punishment overall takes precedence over individual sentencing reviews."
+          },
+          {
+            "claim": "The executive branch must respect constitutional limits on clemency powers.",
+            "why": "The state constitution establishes judicial oversight to prevent unchecked executive modification of criminal sentences.",
+            "evidence": [
+              "California's Supreme Court did not sign off on the governor's blanket commutation plan.",
+              "State constitutional rules mandate judicial review for commutations involving multiple felony convictions."
+            ],
+            "rebuttal": "Supporters contend that executive clemency is fundamentally intended as a broad constitutional mechanism for mercy and reform."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-14-1-debate-over-artificial-intelligence-chip",
       "date": "2026-12-14",
