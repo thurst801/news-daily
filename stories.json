@@ -1,6 +1,285 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "stories": [
+    {
+      "id": "2026-12-17-1-house-overrides-presidential-veto-of-jef",
+      "date": "2026-12-17",
+      "topic": "Courts & Law",
+      "headline": "House Overrides Presidential Veto of Jeffrey Epstein Records Transparency Bill",
+      "points": [
+        "President Donald Trump issued a late-night veto against the Epstein Files Transparency Act II just before it became law.",
+        "The House of Representatives voted 415 to 5 to override the veto with overwhelming bipartisan support.",
+        "The legislation now heads to the Senate, where a two-thirds majority is required to enact the measure over executive objections."
+      ],
+      "summary": "According to reporting from NPR, BBC News, and Axios, President Donald Trump exercised an eleventh-hour veto against legislation mandating the release of additional Department of Justice records on Jeffrey Epstein. Trump stated that the legislation was unconstitutional, a waste of federal resources, and centered on past events. In response, lawmakers from both parties quickly organized an override vote on Thursday morning. The House voted 415 to 5 to overturn the veto, comfortably surpassing the required constitutional threshold. The measure now awaits consideration in the Senate.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers criticized the veto as an attempt to suppress transparency and overwhelmingly supported the override to release investigative records.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/17/what-lawmakers-are-saying-about-trumps-veto-epstein-files-bill/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "While President Trump argued the bill was an unconstitutional diversion of resources, the vast majority of congressional Republicans broke with him to support the override.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/17/trump-epstein-files-veto-republican-react-rage"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/17/us-news/house-sets-thursday-morning-vote-to-override-trump-veto-of-second-epstein-files-bill/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "In the final hours before the Epstein Files Transparency Act II was scheduled to take effect, President Trump issued a veto blocking the measure. The bill sought to require the Justice Department to release additional records concerning the deceased sex offender. Congressional leaders in both parties responded immediately by bringing the bill to the floor for an override vote.",
+        "agree": [
+          "President Trump vetoed the transparency legislation shortly before it was set to become law.",
+          "The House voted by a 415-5 margin to override the presidential veto.",
+          "Jeffrey Epstein was a convicted sex offender who faced federal charges."
+        ],
+        "caseD": [
+          {
+            "claim": "Victims and the general public deserve full disclosure of the Epstein investigative files.",
+            "why": "Democrats and transparency advocates argue that releasing all unredacted records is necessary to provide accountability and support survivors of abuse.",
+            "evidence": [
+              "Dani Bensky, a survivor of Jeffrey Epstein's abuse, spoke publicly against the presidential veto.",
+              "Reporting noted the earlier statutory framework lacked penalties for noncompliance or mechanisms to sue over mishandled files."
+            ],
+            "rebuttal": "President Trump asserted that re-examining the documents serves as an unproductive distraction from current national priorities."
+          },
+          {
+            "claim": "Congress must assert its constitutional authority to hold executive agencies accountable.",
+            "why": "Lawmakers maintain that strong bipartisan mandates should not be suppressed by unilateral executive actions.",
+            "evidence": [
+              "The House recorded a 415-5 bipartisan vote to overturn the presidential veto.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "A small faction of five House Republicans supported the president's veto during the roll call."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The transparency bill imposes improper constitutional and resource burdens on the Justice Department.",
+            "why": "President Trump and supportive officials argue that mandating extensive file releases wastes executive capacity on settled matters.",
+            "evidence": [
+              "President Trump issued a 1,553-word message calling the bill unconstitutional, unnecessary, and a waste of resources.",
+              "Five Republican House members voted against overriding the veto."
+            ],
+            "rebuttal": "An overwhelming majority of Republican and Democratic lawmakers rejected that reasoning, calling public access to the records paramount."
+          },
+          {
+            "claim": "Congressional representatives have a duty to demand public records regardless of administration pushback.",
+            "why": "Republican sponsors and supporters maintained that transparency regarding Epstein's activities is essential to government credibility.",
+            "evidence": [
+              "Representative Tim Burchett publicly voiced 'disgust' at the veto and affirmed his commitment to override it.",
+              "Representative Thomas Massie sponsored the legislation to force the Justice Department to release the files."
+            ],
+            "rebuttal": "The administration argued that pursuing the bill risked trapping federal agencies in prolonged legal disputes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-17-2-senate-committee-questions-commerce-secr",
+      "date": "2026-12-17",
+      "topic": "Technology",
+      "headline": "Senate Committee Questions Commerce Secretary Regarding Nvidia Chip Exports",
+      "points": [
+        "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding semiconductor export controls.",
+        "Senators pressed Lutnick on how advanced Nvidia artificial intelligence chips were diverted to China.",
+        "Lutnick defended his department's actions and claimed an indictment was imminent for an alleged operative, though the attorney general did not confirm it."
+      ],
+      "summary": "According to reporting from Axios, The Washington Post, and the New York Post, Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee to address export controls on semiconductors. Senators from both parties raised concerns over whether the Trump administration acted fast enough to prevent Nvidia artificial intelligence chips from reaching China. Lutnick vigorously defended his agency's performance, rejected accusations of delay, and stated that Treasury Secretary Scott Bessent was wrong to blame him. Lutnick also predicted that suspected Chinese operative Alice Huang would soon be indicted, though Attorney General Todd Blanche stated he had no knowledge of such an indictment.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers criticized administration oversight of chip exports, described the internal review as inadequate, and demanded formal briefings from justice and intelligence officials.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/17/democratic-lawmaker-demands-nvidia-briefing-attorney-general-fbi-director/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "While Republican senators questioned export control enforcement, Secretary Lutnick maintained that his department acted properly and pushed back against internal and congressional criticism.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/17/us-news/howard-lutnick-scott-bessent-wrong-to-blame-me-for-chinas-ai-chip-smuggling/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/17/us-news/jensen-huangs-chinese-mistress-reported-spy-to-be-indicted-very-soon-lutnick-claims-during-house-grilling/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The Senate Banking Committee convened hearings to evaluate the effectiveness of U.S. export controls on advanced artificial intelligence technology. The inquiry followed reports that semiconductor products made by American manufacturer Nvidia were illicitly acquired by entities in China. Lawmakers sought testimony on regulatory enforcement timelines and accountability within the executive branch.",
+        "agree": [
+          "Commerce Secretary Howard Lutnick testified before a Senate committee regarding chip exports.",
+          "Nvidia artificial intelligence chips were subject to smuggling or diversion into China.",
+          "Both Democratic and Republican senators questioned the Commerce Department's enforcement timeline."
+        ],
+        "caseD": [
+          {
+            "claim": "The administration demonstrated insufficient enforcement in stopping sensitive technology transfers.",
+            "why": "Democrats argue that procedural delays and poor oversight allowed strategic American computing technology to fall into foreign hands.",
+            "evidence": [
+              "Representative Jamie Raskin accused the administration of conducting a 'sham exoneration' regarding chip smuggling.",
+              "Former trade official Emily Kilcrease addressed Commerce's oversight of Nvidia AI chips that wound up in China."
+            ],
+            "rebuttal": "Secretary Lutnick testified that his agency never delayed action to restrict illegal chip diversion."
+          },
+          {
+            "claim": "Unverified claims regarding pending criminal indictments risk misleading the public and Congress.",
+            "why": "Democratic critics contend that cabinet officials must coordinate with law enforcement before discussing active prosecutions in public hearings.",
+            "evidence": [
+              "Attorney General Todd Blanche stated he had no knowledge of an imminent indictment for Alice Huang.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Lutnick stated during his testimony that he believed criminal charges would be filed very soon."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The Commerce Department enforced export controls vigorously within its legal authority.",
+            "why": "Secretary Lutnick contended that his agency followed proper regulatory procedures and that blame assigned to him by other officials is misplaced.",
+            "evidence": [
+              "Lutnick stated in Senate testimony that Treasury Secretary Scott Bessent was 'wrong' to blame him for chip diversion.",
+              "Lutnick maintained during testy Senate exchanges that his department acted without unnecessary delay."
+            ],
+            "rebuttal": "Lawmakers from both parties pointed to the actual flow of chips into China as evidence of enforcement failure."
+          },
+          {
+            "claim": "The administration is pursuing illicit networks and foreign operatives attempting to compromise American tech.",
+            "why": "Officials argue that rigorous pursuit and indictment of individuals involved in smuggling networks will protect national security.",
+            "evidence": [
+              "Lutnick announced during congressional testimony that suspected spy Alice Huang would face criminal charges.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics disputed the announcement, highlighting that the Department of Justice did not substantiate the timeline."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-17-3-kamala-harris-weighs-2028-presidential-c",
+      "date": "2026-12-17",
+      "topic": "Elections",
+      "headline": "Kamala Harris Weighs 2028 Presidential Campaign and Proposes Progressive Policies",
+      "points": [
+        "Former Vice President Kamala Harris confirmed she is actively considering a 2028 presidential campaign.",
+        "Harris called for policy initiatives including a $25 federal minimum wage and universal healthcare.",
+        "Republican officials and commentators argued her past electoral defeat and polling make a prospective bid unviable."
+      ],
+      "summary": "According to reporting from The New York Times, Fox News, and the New York Post, former Vice President Kamala Harris announced that she is actively considering another campaign for the presidency in 2028. Harris coupled her remarks with proposals for progressive domestic policies, specifically advocating for a $25 federal minimum wage and universal healthcare coverage. She also urged congressional Democrats to take an aggressive stance against political opponents. Republican observers and media outlets dismissed the announcement, pointing to her loss in the 2024 general election and current polling data.",
+      "sides": {
+        "d": {
+          "take": "Former Vice President Harris promoted progressive economic and healthcare proposals as central priorities for Democrats as she weighs a 2028 presidential bid.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans rejected Harris's prospective candidacy, pointing to her 2024 general election defeat and unfavorable poll ratings as evidence against her political viability.",
+          "src": [
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/kamala-harris-actively-mulling-2028-white-house-bid"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/17/us-news/kamala-harris-actively-thinking-about-third-presidential-run-in-2028/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Following the 2024 presidential election, discussions surrounding the future leadership of the Democratic Party have begun for the 2028 election cycle. Former Vice President Kamala Harris addressed her future plans in an interview where she detailed prospective platform ideas. The remarks drew immediate attention and divergent reactions across the political spectrum.",
+        "agree": [
+          "Former Vice President Kamala Harris stated she is actively considering a 2028 presidential bid.",
+          "Harris was defeated in the 2024 general election.",
+          "Harris publicly proposed a $25 federal minimum wage and universal healthcare."
+        ],
+        "caseD": [
+          {
+            "claim": "Adopting a $25 minimum wage and universal healthcare provides an essential economic vision.",
+            "why": "Harris argues that pursuing significant wage increases and comprehensive health coverage directly addresses the cost of living for working families.",
+            "evidence": [
+              "Harris called for establishing a federal $25 minimum wage.",
+              "Harris called for implementing universal health care coverage."
+            ],
+            "rebuttal": "Conservatives argue that such proposals impose unsustainable costs on employers and expand government overreach."
+          },
+          {
+            "claim": "Congressional Democrats need to adopt an assertive approach to counter their opposition.",
+            "why": "Party leaders believe that resisting Republican policies requires unified, energetic, and uncompromising legislative action.",
+            "evidence": [
+              "Harris urged Democrats in Congress to be 'ruthless' in their political approach.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics argue that combative rhetoric fails to address the political miscalculations that contributed to past electoral losses."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Harris's recent election defeat reflects a rejection of her candidacy by the broader electorate.",
+            "why": "Republicans argue that voters already rendered a verdict on her agenda in 2024 and that her public standing remains weak.",
+            "evidence": [
+              "Reports noted Harris lost the 2024 presidential election.",
+              "Coverage in the New York Post cited polling numbers to question her political standing."
+            ],
+            "rebuttal": "Supporters argue that Harris maintains high national name recognition and significant support within the party's base."
+          },
+          {
+            "claim": "Early maneuvering by Harris creates unnecessary competition among Democratic leaders.",
+            "why": "Critics suggest that an early focus on a third presidential run complicates efforts by other Democratic officials seeking national visibility.",
+            "evidence": [
+              "Reporting described her announcement as impacting other prospective contenders such as California Governor Gavin Newsom.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Supporters maintain that open debate and leadership choices are a normal and healthy component of national party politics."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-16-1-supreme-court-agrees-to-hear-appeal-of-t",
       "date": "2026-12-16",
