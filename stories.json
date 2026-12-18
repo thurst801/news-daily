@@ -1,6 +1,306 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "stories": [
+    {
+      "id": "2026-12-18-1-congress-passes-five-year-farm-bill-with",
+      "date": "2026-12-18",
+      "topic": "Economy",
+      "headline": "Congress Passes Five-Year Farm Bill with SNAP Delay and Agricultural Supports",
+      "points": [
+        "Congress passed a five-year, $1.4 trillion farm bill with broad bipartisan support, including an 88-9 vote in the Senate.",
+        "The legislation delays scheduled cuts and cost shifts to the Supplemental Nutrition Assistance Program (SNAP) for two years.",
+        "The bill raises price guarantees for farmers and legalizes E15 gasoline sales year-round, while relying on regulatory review rather than an outright ban on Chinese farmland purchases."
+      ],
+      "summary": "According to reporting by NPR, The New York Times, The Hill, and Fox News, Congress passed a comprehensive five-year farm package and sent it to President Trump's desk. The measure provides increased financial price guarantees for agricultural producers and permits year-round sales of E15 fuel to lower gas prices. It also delays federal cuts and state cost shifts to SNAP by two years, preventing an immediate reduction in food assistance. While lawmakers omitted an outright ban on Chinese purchases of American farmland, Republican leaders noted the legislation maintains regulatory oversight authority.",
+      "sides": {
+        "d": {
+          "take": "Democrats supported the agreement for postponing federal food assistance reductions and maintaining funding for low-income nutritional programs.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/18/us-news/senate-passes-farm-bill-delaying-trumps-snap-cost-shift-to-states-saving-new-york-2-3b/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans backed the package to provide stronger economic guarantees to agricultural producers and promote domestic energy through year-round E15 sales.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The $1.4 trillion Farm, Food and National Security Act of 2026 marks the first long-term farm reauthorization passed by Congress in nearly a decade. Lawmakers spent months negotiating compromises between agricultural subsidies, energy policy, and nutrition assistance programs. The bill resolves pending deadlines by extending farm programs and pushing back changes to federal food assistance rules.",
+        "agree": [
+          "The Senate approved the farm bill with an 88-9 bipartisan majority.",
+          "The legislation delays the implementation of planned cuts to SNAP by two years."
+        ],
+        "caseD": [
+          {
+            "claim": "Delaying SNAP cuts protects low-income families and state budgets from abrupt financial strain.",
+            "why": "Democrats argued that immediate cuts to food assistance would harm vulnerable households and impose heavy costs on state governments.",
+            "evidence": [
+              "The bill pauses food stamp reductions stemming from earlier tax legislation for two years, delaying implementation until 2030 (a10, a40).",
+              "The delay in shifting food stamp costs saves New York state an estimated $2.3 billion (a59)."
+            ],
+            "rebuttal": "Republicans previously enacted tax legislation that planned reductions in federal SNAP spending and shifted program costs to state governments (a10, a59)."
+          },
+          {
+            "claim": "The bill updates federal food benefits to give recipients practical purchasing options.",
+            "why": "Lawmakers sought to broaden SNAP flexibility so participants can purchase affordable, prepared meal options.",
+            "evidence": [
+              "Provisions in the bill allow SNAP recipients to use benefits to purchase hot rotisserie chickens (a1).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics have historically sought to restrict the categories of food eligible for purchase with federal assistance."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The legislation provides necessary economic certainty for farmers and encourages domestic fuel production.",
+            "why": "Republicans prioritized expanding baseline financial supports for the agricultural sector and lowering consumer energy costs.",
+            "evidence": [
+              "The bipartisan deal increases baseline price guarantees directly to American farmers (a10).",
+              "The legislation votes to make E15 fuel legal year-round, which aids the farm sector and could lower gasoline prices (a2)."
+            ],
+            "rebuttal": "Democrats demanded that increases in agricultural funding be paired with protections against cuts to federal nutrition programs (a10)."
+          },
+          {
+            "claim": "Regulatory review mechanisms are sufficient to protect domestic farmland without an outright statutory ban.",
+            "why": "Senate leadership argued that existing national security screening processes provide adequate authority over foreign purchases.",
+            "evidence": [
+              "Senate Majority Leader John Thune stated the package equips the administration with regulatory teeth through CFIUS oversight (a56).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Some lawmakers and national security advocates had demanded a total federal statutory ban on Chinese purchases of U.S. agricultural land (a56)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-2-congress-overrides-presidential-veto-of-",
+      "date": "2026-12-18",
+      "topic": "Courts & Law",
+      "headline": "Congress Overrides Presidential Veto of Jeffrey Epstein Files Transparency Legislation",
+      "points": [
+        "Both chambers of Congress voted by wide bipartisan margins to override President Trump's veto of the Epstein Files Transparency Act II.",
+        "The legislation mandates the federal government release additional investigative documents related to Jeffrey Epstein.",
+        "President Trump argued the release risked victim privacy and official security, but lawmakers from both parties insisted on transparency."
+      ],
+      "summary": "Reporting from NPR, BBC News, and Fox News details how Congress enacted the Epstein Files Transparency Act II by overriding President Trump's veto. The override vote was one of the most lopsided congressional actions in modern history, drawing heavy support from both parties. President Trump defended his veto by stating it protected victims' privacy and prevented legal attacks on officials, while asserting he had nothing to hide. Following the override, Jeffrey Epstein accusers filed lawsuits against Attorney General Todd Blanche over the handling of records.",
+      "sides": {
+        "d": {
+          "take": "Democrats demanded full compliance with transparency mandates and accused the Justice Department of withholding records.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/18/epstein-accusers-sue-blanche-doj-wake-congress-overriding-trump-veto/"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/18/epstein-documents-incoming-oversight-committee-chair-is-requesting/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Congressional Republicans largely voted to override the veto in favor of disclosure, while Trump maintained the veto was meant to safeguard privacy.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The Epstein Files Transparency Act II was drafted to compel the executive branch to make public its investigative records regarding convicted sex offender Jeffrey Epstein. After the bill cleared Congress, President Trump exercised his veto, triggering an immediate override vote. The enacted law requires federal agencies to produce previously withheld materials from the case.",
+        "agree": [
+          "Congress voted to override President Trump's veto of the Epstein transparency legislation.",
+          "The new law compels the federal government to release additional Epstein investigation documents."
+        ],
+        "caseD": [
+          {
+            "claim": "The Department of Justice must be held accountable for failing to release legally required documents.",
+            "why": "Democrats argued that executive branch officials have consistently resisted transparency requirements passed by lawmakers.",
+            "evidence": [
+              "Representative Robert Garcia wrote that the Justice Department repeatedly refused to comply with obligations to produce the files (a21).",
+              "Epstein accusers filed legal action against Attorney General Todd Blanche immediately following the veto override (a18)."
+            ],
+            "rebuttal": "The administration claimed that document disclosures required careful filtering to safeguard legal protections (a26)."
+          },
+          {
+            "claim": "Public disclosure is necessary to ensure justice for victims and full government accountability.",
+            "why": "Supporters maintained that the integrity of the justice system requires complete visibility into the Epstein investigation.",
+            "evidence": [
+              "Congress enacted the override with one of the most lopsided margins in 150 years (a46).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "President Trump asserted that unredacted releases would leave public officials vulnerable to unfounded legal attacks (a26)."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Government transparency regarding the Epstein files must take precedence over executive branch objections.",
+            "why": "A broad coalition of Republicans argued the public and victims have an absolute right to review the federal records.",
+            "evidence": [
+              "Representative Thomas Massie received praise from colleagues on both sides of the aisle for pushing the disclosure bill (a3).",
+              "Governor Ron DeSantis publicly backed the override, pointing out that Florida had previously released Palm Beach Epstein records (a52)."
+            ],
+            "rebuttal": "President Trump contended the veto was necessary to protect individuals and avoid legal risks (a26)."
+          },
+          {
+            "claim": "Uncontrolled document releases jeopardize the privacy rights of victims and expose officials to attacks.",
+            "why": "President Trump stated that his opposition was based on standard legal considerations rather than concealing misconduct.",
+            "evidence": [
+              "Trump stated publicly that he had 'nothing to hide' regarding the Epstein case (a26).",
+              "Trump argued the bill risked victims' privacy and opened officials to legal attacks (a26)."
+            ],
+            "rebuttal": "Lawmakers in both parties overwhelmingly rejected these arguments and enacted the law over the president's objections (a5, a46)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-3-commerce-secretary-testifies-before-cong",
+      "date": "2026-12-18",
+      "topic": "Technology",
+      "headline": "Commerce Secretary Testifies Before Congress Regarding Nvidia Export Controls",
+      "points": [
+        "Commerce Secretary Howard Lutnick faced intense questioning from senators regarding the illicit smuggling of Nvidia AI chips.",
+        "Senators raised concerns over potential conflicts of interest, executive infighting, and national security oversight.",
+        "Lutnick defended his actions by dismissing allegations as fake news and asserting that indictments were imminent, though the Justice Department distanced itself from his statements."
+      ],
+      "summary": "As reported by The New York Times, BBC News, and Axios, Commerce Secretary Howard Lutnick appeared before a Senate hearing to address the illegal diversion of advanced Nvidia artificial intelligence processors to China. Senators from both parties criticized the Commerce Department's enforcement efforts, with one Republican senator telling Lutnick he was hurting the country. Lutnick rejected blame, labeled reporting 'fake news,' and claimed an indictment of a suspected operative was near. Attorney General Todd Blanche later distanced the Department of Justice from Lutnick's statements regarding imminent charges.",
+      "sides": {
+        "d": {
+          "take": "Democrats highlighted administration infighting and conflicts of interest while demanding comprehensive congressional oversight into tech export enforcement.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/18/senate-seeks-more-cabinet-testimony-trump-nvidia-problem-grows/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican senators criticized Lutnick for lapses in national security, while Lutnick asserted he was actively enforcing regulations against smuggling.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The United States maintains export control regulations intended to stop strategic competitors like China from acquiring high-performance artificial intelligence semiconductors produced by American firms like Nvidia. The Senate convened hearings to scrutinize how these chips were smuggled past federal safeguards. The inquiry escalated into broader questions regarding executive administration operations and technology policy.",
+        "agree": [
+          "Commerce Secretary Howard Lutnick testified in a contentious Senate hearing concerning Nvidia chip smuggling.",
+          "Lawmakers from both parties questioned the Commerce Department's enforcement of advanced technology export controls."
+        ],
+        "caseD": [
+          {
+            "claim": "Administration conflicts of interest and internal discord hamper effective technology oversight.",
+            "why": "Democrats argued that executive disorganization is undermining the country's economic and technological security.",
+            "evidence": [
+              "Secretary Lutnick's testimony exposed inter-agency infighting and raised unresolved conflict-of-interest questions (a12).",
+              "Senate inquiries broadened to demand testimony from multiple other Cabinet departments (a24)."
+            ],
+            "rebuttal": "Secretary Lutnick asserted that lawmakers were relying on 'fake news' rather than accurate facts (a29)."
+          },
+          {
+            "claim": "The administration's public claims regarding legal enforcement lack coordination and credibility.",
+            "why": "Democratic lawmakers pointed to conflicting statements among top executive officials as evidence of mismanagement.",
+            "evidence": [
+              "Attorney General Todd Blanche distanced himself from Lutnick's claims about imminent criminal indictments (a48).",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Lutnick maintained that the Commerce Department was diligently pursuing suspects and expected prompt legal results (a48)."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The Commerce Department's enforcement failures on chip smuggling severely threaten national security.",
+            "why": "Republican lawmakers argued that permitting sensitive artificial intelligence technology to reach foreign rivals damages the United States.",
+            "evidence": [
+              "A Republican senator confronted Lutnick during the hearing, stating: 'You're hurting your country' (a29).",
+              "Senate Republicans repeatedly berated Secretary Lutnick over lapses in chip export enforcement (a46)."
+            ],
+            "rebuttal": "Secretary Lutnick firmly rejected calls to resign and denied that his department was at fault for smuggling activities (a29)."
+          },
+          {
+            "claim": "The Commerce Department is actively pursuing violators and criticisms are based on inaccurate media reports.",
+            "why": "Secretary Lutnick maintained that federal authorities have identified responsible actors and are taking decisive action.",
+            "evidence": [
+              "Lutnick testified that a suspected Chinese operative and her partner would be indicted 'very soon' (a48).",
+              "Lutnick stated senators were relying on 'fake news' during the hearing (a29)."
+            ],
+            "rebuttal": "The Justice Department stated it had no knowledge regarding the timeline of indictments mentioned by Lutnick (a48)."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-17-1-house-overrides-presidential-veto-of-jef",
       "date": "2026-12-17",
