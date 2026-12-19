@@ -1,6 +1,287 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "stories": [
+    {
+      "id": "2026-12-19-1-trump-administration-bypasses-congress-t",
+      "date": "2026-12-19",
+      "topic": "Foreign Policy",
+      "headline": "Trump Administration Bypasses Congress to Approve Arms Sales to Israel",
+      "points": [
+        "The State Department advanced between $6 billion and $7 billion in offensive weapons sales to Israel.",
+        "The administration bypassed standard congressional review periods just before the new legislative session.",
+        "Democratic lawmakers objected to the sales, citing concerns regarding Israel's military operations in Gaza."
+      ],
+      "summary": "The Trump administration moved to advance an arms package valued between $6 billion and $7 billion to Israel without waiting for standard congressional approval. State Department officials pushed the sale forward shortly before the convening of a new legislative session. Democratic lawmakers, including Senator Jeanne Shaheen, voiced strong opposition to the transfer of offensive weapons. Critics cited ongoing concerns regarding Israel's military operations in Gaza and argued Congress should have had time to intervene.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers criticized the executive branch for bypassing Congress and demanded that offensive weapons shipments be paused over military actions in Gaza.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Trump administration officials advanced and approved the arms package to fulfill military assistance priorities for Israel without legislative delays.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The executive branch exercised authority to fast-track major foreign military sales to Israel valued at over $6 billion. Democratic members of Congress sought to pause or condition the transfers due to ongoing conflict in the Middle East. The move bypassed congressional review windows right before the start of a new legislative session.",
+        "agree": [
+          "The Trump administration bypassed congressional approval to advance billions of dollars in offensive weapons to Israel.",
+          "Democratic lawmakers formally objected to the weapons transfers."
+        ],
+        "caseD": [
+          {
+            "claim": "Congress must have oversight over major offensive weapons sales.",
+            "why": "Lawmakers argue the executive branch should not circumvent the legislative role in evaluating foreign arms shipments.",
+            "evidence": [
+              "The State Department moved forward leaving Congress little time to intervene before the new session [a15].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "The administration argues the executive branch possesses authority to expedite arms packages to allies facing security threats."
+          },
+          {
+            "claim": "Offensive arms transfers should be paused due to humanitarian and military concerns.",
+            "why": "Democratic officials argue that sending offensive weapons overlooks the conduct of operations in Gaza.",
+            "evidence": [
+              "Sen. Jeanne Shaheen and other Democrats sought to pause sales over concerns about operations in Gaza and elsewhere [a18, a36].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "It is disputed whether withholding arms aids regional security, as supporters argue Israel requires uninterrupted defense assistance."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The United States must deliver approved military aid to Israel without delay.",
+            "why": "Administration officials view swift arms transfers as essential to maintaining defense commitments to a key ally.",
+            "evidence": [
+              "The administration approved $6 billion to $7 billion in military equipment for Israel [a15, a18].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Opponents argue that providing offensive equipment without congressional conditions ignores humanitarian concerns in Gaza."
+          },
+          {
+            "claim": "The executive branch is justified in bypassing procedural delays before the congressional transition.",
+            "why": "Officials sought to finalize the transaction before potential legislative impasses in the incoming Congress.",
+            "evidence": [
+              "The sales were pushed through before the new congressional session begins [a15].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democratic lawmakers maintain that bypassing review subverts constitutional checks and balances on foreign policy."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-19-2-congressional-committees-scrutinize-nvid",
+      "date": "2026-12-19",
+      "topic": "Technology",
+      "headline": "Congressional Committees Scrutinize Nvidia AI Chip Export Controls",
+      "points": [
+        "Commerce Secretary Howard Lutnick faced bipartisan questioning over how advanced Nvidia chips reached China.",
+        "Senate Banking Committee Chair Tim Scott asked multiple federal departments to preserve records tied to the probe.",
+        "The Commerce Department placed 47 foreign entities on an export blacklist following scrutiny of Singapore-based Megaspeed.",
+        "President Trump held a meeting to address internal cabinet disagreements over regulatory responsibility."
+      ],
+      "summary": "Congressional committees conducted inquiries into how restricted Nvidia artificial intelligence chips were allegedly smuggled to China. Commerce Secretary Howard Lutnick faced sharp questioning before the Senate Banking Committee regarding enforcement failures involving Singaporean firm Megaspeed. Following the hearings, the Commerce Department blacklisted 47 foreign entities to curtail illicit trade networks. Senate Banking Committee Chair Tim Scott requested record preservation across four federal agencies, while President Trump intervened to address internal disputes between cabinet secretaries.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers argued that lapses at the Commerce Department allowed sensitive artificial intelligence technology to reach foreign adversaries, creating serious national security risks.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican leaders demanded formal record preservation to investigate enforcement breakdowns, while the administration emphasized corrective blacklisting actions.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/18/us-news/trump-brokers-unity-meeting-between-lutnick-bessent-after-fiery-disagreements-over-nvidia-scandal/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Federal export rules prohibit the unauthorized transfer of cutting-edge artificial intelligence semiconductors to China. Investigations revealed that foreign intermediary firms like Megaspeed allegedly bypassed these controls to supply Nvidia chips. The disclosures prompted congressional hearings and interagency disagreements over which department bore responsibility.",
+        "agree": [
+          "Nvidia AI chips were improperly diverted to China through third-party foreign firms.",
+          "Commerce Secretary Howard Lutnick faced congressional questioning over export enforcement."
+        ],
+        "caseD": [
+          {
+            "claim": "Federal oversight failed to enforce export restrictions on strategic AI technology.",
+            "why": "Lawmakers argue regulators did not act aggressively enough to identify and shut down smuggling networks.",
+            "evidence": [
+              "Commerce Secretary Howard Lutnick faced grilling over why he failed to stop Megaspeed from smuggling chips to China [a48].",
+              "Coverage described widening consequences across political, business, and national security spheres [a4]."
+            ],
+            "rebuttal": "The administration points out that it subsequently blacklisted dozens of foreign entities to halt illicit supply chains."
+          },
+          {
+            "claim": "Export enforcement loopholes create significant national security vulnerabilities.",
+            "why": "Allowing high-end American AI hardware to reach strategic rivals diminishes technological advantages.",
+            "evidence": [
+              "Hearings and reports highlighted the national security fallout of diverted chips [a4, a48].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "It is disputed whether administrative enforcement alone can preemptively uncover every foreign shell company."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Executive departments must preserve records to identify where systemic failures occurred.",
+            "why": "Congressional oversight leaders argue that full accountability across the Justice, Treasury, and State departments is necessary.",
+            "evidence": [
+              "Senate Banking Committee Chair Tim Scott issued preservation letters to four cabinet departments [a33].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics argue that requesting document preservation is insufficient without broader legislative and structural reforms."
+          },
+          {
+            "claim": "The Commerce Department is actively moving to penalize illicit trade intermediaries.",
+            "why": "The administration maintains that blacklisting foreign firms directly attacks the intermediary networks used for smuggling.",
+            "evidence": [
+              "The Commerce Department placed sweeping export restrictions on 47 foreign entities [a48].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Lawmakers question why these export restrictions were not imposed before the chips were transferred to China."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-19-3-congress-overrides-presidential-veto-of-",
+      "date": "2026-12-19",
+      "topic": "Courts & Law",
+      "headline": "Congress Overrides Presidential Veto of Epstein Files Transparency Act",
+      "points": [
+        "Congress voted to override President Donald Trump's veto of the Epstein Files Transparency Act.",
+        "President Trump had opposed the legislation, accusing lawmakers of having the 'Epstein yips.'",
+        "Republican Representative Thomas Massie led the override effort with bipartisan backing."
+      ],
+      "summary": "Both chambers of Congress voted to override President Donald Trump's veto of the Epstein Files Transparency Act, enacting the measure into law. Trump had vetoed the bill after accusing lawmakers of acting out of fear and anxiety regarding the Jeffrey Epstein case. Kentucky Republican Representative Thomas Massie spearheaded the effort to release the files, winning praise from colleagues in both parties. The override marked a rare bipartisan rebuke of the executive branch's attempt to withhold records.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers voted to override the veto, supporting full transparency and praising bipartisan collaboration to disclose the files.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican lawmakers were divided between supporters of Thomas Massie who backed mandatory disclosure and President Trump who opposed the bill.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The Epstein Files Transparency Act was passed by Congress to compel the disclosure of government files related to the Jeffrey Epstein investigation. President Trump vetoed the measure, claiming lawmakers were succumbing to political pressure. Lawmakers across party lines subsequently organized a successful override vote.",
+        "agree": [
+          "President Trump vetoed the Epstein Files Transparency Act.",
+          "Congress successfully voted to override the presidential veto."
+        ],
+        "caseD": [
+          {
+            "claim": "The public has a right to full disclosure of files in the Jeffrey Epstein case.",
+            "why": "Democrats argue that releasing government documents is necessary to ensure accountability and rebuild public trust.",
+            "evidence": [
+              "Congress enacted the Epstein Files Transparency Act over a presidential veto [a2].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "President Trump contended that lawmakers were motivated by unwarranted panic rather than sound judgment."
+          },
+          {
+            "claim": "Bipartisan action is necessary to check executive attempts to block transparency.",
+            "why": "Lawmakers argue that congressional majorities must uphold oversight authority against presidential vetoes.",
+            "evidence": [
+              "Colleagues on both sides of the aisle praised the effort to override the veto [a7].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics argue that legislative disclosure efforts may be performative and fail to yield actionable findings."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Government transparency must be pursued even when it conflicts with executive branch preferences.",
+            "why": "Conservative lawmakers supporting the bill argue that Congress has an independent duty to release documents of high public interest.",
+            "evidence": [
+              "Rep. Thomas Massie led the push to release the files despite executive opposition [a7].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "President Trump argued that the congressional push was an overreaction driven by anxiety."
+          },
+          {
+            "claim": "The legislative push to force document releases was driven by political anxiety.",
+            "why": "President Trump argued that lawmakers were acting out of defensiveness rather than legitimate necessity.",
+            "evidence": [
+              "President Trump accused Congress of having the 'Epstein yips' when vetoing the bill [a2].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "It is disputed whether the bill was driven by panic, as a bipartisan two-thirds majority voted to enact the mandate."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-18-1-congress-passes-five-year-farm-bill-with",
       "date": "2026-12-18",
