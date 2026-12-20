@@ -1,6 +1,285 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "stories": [
+    {
+      "id": "2026-12-20-1-senate-adjourns-without-approving-annual",
+      "date": "2026-12-20",
+      "topic": "Foreign Policy",
+      "headline": "Senate Adjourns Without Approving Annual Defense Authorization Measure",
+      "points": [
+        "The Senate concluded the 119th Congress without advancing the $1.15 trillion National Defense Authorization Act.",
+        "The impasse threatens to interrupt a six-decade streak of annual bipartisan approval for defense policy legislation.",
+        "Republicans stated that Democratic opposition to the package delayed an expected 6% pay increase for service members.",
+        "Democrats noted that the Republican-led chamber concluded its session overnight amid broad legislative disagreements."
+      ],
+      "summary": "The Senate adjourned its legislative session early Sunday morning without advancing the annual $1.15 trillion National Defense Authorization Act. This legislative impasse threatens to end a streak of consecutive annual defense policy approvals that has lasted for more than six decades. Republican lawmakers stated that Democratic opposition blocked the measure and delayed a scheduled 6% pay increase for service members. General coverage noted that the Republican-led chamber concluded work after late-night action on other priority measures.",
+      "sides": {
+        "d": {
+          "take": "Democrats allowed the legislative session to conclude amid broader stalemates in the Republican-led chamber without advancing the $1.15 trillion Pentagon package.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/20/senate-punts-defense-bill-passes-college-sports-measure-it-wraps-up-work/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Senate Republicans contended that Democrats blocked the annual defense authorization, ending a 65-year streak and delaying a 6% pay increase for military personnel.",
+          "src": [
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The National Defense Authorization Act has been approved each year on a bipartisan basis for over 60 years to establish Pentagon policies and military spending authorizations. During the closing hours of the 119th Congress, senators worked overnight on multiple legislative priorities before adjourning. Disagreements over the $1.15 trillion defense package left the chamber unable to advance the measure prior to the final adjournment.",
+        "agree": [
+          "The Senate adjourned without passing the $1.15 trillion National Defense Authorization Act.",
+          "The impasse threatens an annual bipartisan defense bill passage streak lasting more than six decades."
+        ],
+        "caseD": [
+          {
+            "claim": "The Republican majority concluded the session without resolving disagreements to move the defense bill.",
+            "why": "Chamber leaders chose to adjourn the 119th Congress overnight while processing other measures rather than finalizing the defense package.",
+            "evidence": [
+              "The Republican-led chamber adjourned early Sunday morning without advancing the $1.15 trillion annual legislation for the Pentagon.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans argue that Democratic senators directly blocked floor action on the defense bill."
+          },
+          {
+            "claim": "Senate floor time was prioritized for other late-session priorities.",
+            "why": "Lawmakers focused on other final-hour measures, including college sports legislation, before bringing the session to a close.",
+            "evidence": [
+              "The Senate wrapped up work after approving a college sports overhaul while leaving the defense bill unpassed.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans contend the stall represents a historic setback for national defense and troop compensation."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Democratic opposition obstructed essential defense authorization legislation.",
+            "why": "Refusing to advance the National Defense Authorization Act halted a 65-year streak of annual defense cooperation.",
+            "evidence": [
+              "Senate Republicans reported that Democrats blocked the NDAA as the 119th Congress closed.",
+              "The impasse broke a 65-year streak of passing the annual defense legislation."
+            ],
+            "rebuttal": "Democrats argue the impasse occurred within a Republican-led chamber that concluded operations without reaching agreement."
+          },
+          {
+            "claim": "Failing to pass the authorization bill harms U.S. service members.",
+            "why": "The delay directly impacts a scheduled pay raise intended for military personnel.",
+            "evidence": [
+              "The failure to advance the measure delayed a 6% service member pay bump.",
+              "The blocked legislation involved $1.15 trillion in Pentagon authorizations."
+            ],
+            "rebuttal": "Opponents did not address the specific pay bump claim in the coverage reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-2-congress-votes-to-override-presidential-",
+      "date": "2026-12-20",
+      "topic": "Courts & Law",
+      "headline": "Congress Votes to Override Presidential Veto of Epstein Files Legislation",
+      "points": [
+        "The House and Senate voted with overwhelming bipartisan margins to override President Trump's veto of the Epstein Files Transparency Act II.",
+        "The vote tallies reached 415–5 in the House and 98–1 in the Senate to enact the disclosure measure.",
+        "House Speaker Mike Johnson stated his support reflected a desire to provide justice for victims while safeguarding House equities.",
+        "President Trump stated that the congressional override did not diminish his influence within the Republican Party."
+      ],
+      "summary": "Congress enacted the Epstein Files Transparency Act II by overwhelmingly overriding a veto from President Donald Trump. Lawmakers voted 415–5 in the House and 98–1 in the Senate to pass the disclosure bill into law over executive objections. House Speaker Mike Johnson defended his support for the override, stating that Congress must pursue justice for victims while respecting House equities. Despite the decisive bipartisan rebuke of his veto, President Trump asserted that his influence over the GOP remains unchanged.",
+      "sides": {
+        "d": {
+          "take": "Congressional Democrats joined the vast majority of Republicans to override the presidential veto and ensure public transparency regarding Jeffrey Epstein.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Most Republicans voted to override the veto to seek justice for victims, while President Trump stated the vote does not reduce his standing in the party.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress"
+            ]
+          ]
+        },
+        "m": {
+          "take": "House leadership described the vote as balancing the institutional equities of the House with the responsibility to seek justice for victims of crime.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Congress passed the Epstein Files Transparency Act II to compel the release of federal files related to convicted sex offender Jeffrey Epstein. President Trump vetoed the measure, arguing against its enactment. Both chambers subsequently held votes to override the presidential veto during the final days of the congressional session.",
+        "agree": [
+          "The House voted 415–5 and the Senate voted 98–1 to override President Trump's veto.",
+          "The legislation mandates the release of government files related to convicted sex offender Jeffrey Epstein."
+        ],
+        "caseD": [
+          {
+            "claim": "Public disclosure of the Epstein files is necessary for transparency and accountability.",
+            "why": "Large majorities determined that public access to the investigative materials must take precedence over executive objections.",
+            "evidence": [
+              "The House passed the override by a 415–5 margin.",
+              "The Senate approved the override by a 98–1 margin."
+            ],
+            "rebuttal": "The president opposed the bill and issued a veto, maintaining that the congressional override did not affect his standing."
+          },
+          {
+            "claim": "Bipartisan action is required to check executive efforts to withhold public records.",
+            "why": "Lawmakers across party lines united to reject the administration's decision to block the disclosure legislation.",
+            "evidence": [
+              "Lawmakers in both parties delivered a lopsided override against the president's veto.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "House Republicans framed their vote around institutional equities rather than an attempt to rebuke the administration."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Congress must act to deliver justice for victims of Jeffrey Epstein's crimes.",
+            "why": "Lawmakers hold an institutional obligation to address the underlying offenses while navigating sensitive materials.",
+            "evidence": [
+              "Speaker Mike Johnson stated, 'We have to have justice for the people who perpetrated those crimes'.",
+              "Johnson stated his vote was cast out of respect for 'the equities of the House'."
+            ],
+            "rebuttal": "Commentators noted that overriding the president's veto highlighted a visible break between congressional members and the president."
+          },
+          {
+            "claim": "Overriding the veto does not weaken the president's standing within the party.",
+            "why": "Divergence on a single legislative transparency measure does not indicate a broader loss of political leadership.",
+            "evidence": [
+              "President Trump stated he sees no change to his influence in the GOP despite the setback.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Disputed in reporting, where some observers characterized the overwhelming override as a warning sign for party unity."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-3-congress-approves-protect-college-sports",
+      "date": "2026-12-20",
+      "topic": "Other",
+      "headline": "Congress Approves Protect College Sports Act to Overhaul Athlete Rules",
+      "points": [
+        "The Senate passed the Protect College Sports Act in a 71–27 vote, sending the legislation to President Donald Trump.",
+        "The measure creates federal spending caps for university athletic departments across the country.",
+        "Collegiate athletes retain the ability to earn income from their name, image, and likeness under the new rules.",
+        "The legislation establishes federal guidelines for university recruiting and coach hiring practices."
+      ],
+      "summary": "Congress approved the Protect College Sports Act during late-night weekend sessions, enacting a significant federal overhaul of college athletics. The Senate voted 71–27 to pass the measure, sending it to President Donald Trump for his final approval. The legislation establishes spending caps for university programs while preserving student-athletes' ability to profit from their name, image, and likeness. Supporters indicated that the bill provides needed stability for university sports programs, coach employment, and recruiting.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers joined a bipartisan 71–27 Senate majority to send the regulatory overhaul of collegiate athletics and athlete pay to the president.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/20/college-sports-bill-clears-congress-reshaping-athlete-pay-rules/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans backed the measure to bring stability to college athletics, with President Trump expressing enthusiasm for the bill's passage.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "State-level legislation and court rulings over recent years transformed collegiate athletics by permitting athlete compensation for name, image, and likeness (NIL). In response, federal lawmakers sought to establish uniform national regulations to govern recruitment, compensation, and athletic department spending. In the closing hours of the 119th Congress, both chambers completed action on the bill to send it to the White House.",
+        "agree": [
+          "The Senate passed the Protect College Sports Act by a 71–27 vote.",
+          "The legislation introduces spending caps while permitting collegiate athletes to earn money from name, image, and likeness."
+        ],
+        "caseD": [
+          {
+            "claim": "Federal legislation provides needed consistency for collegiate athlete compensation.",
+            "why": "A standardized federal framework creates stability for universities and student-athletes navigating varying state rules.",
+            "evidence": [
+              "The Senate approved the measure 71–27 in late-night voting.",
+              "The bill formally allows athletes to profit from their name, image, and likeness."
+            ],
+            "rebuttal": "A minority of 27 senators voted against final passage of the bill."
+          },
+          {
+            "claim": "Reforms must protect student-athlete earning rights alongside institutional governance.",
+            "why": "The measure allows collegiate athletes to maintain commercial opportunities within regulated athletic departments.",
+            "evidence": [
+              "The legislation reshapes athlete pay rules and recruiting practices across universities.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics did not detail their specific objections in the coverage reviewed."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Federal spending caps are necessary to stabilize university athletic departments.",
+            "why": "Unchecked athletic expenditures and unregulated compensation models create financial instability across college sports.",
+            "evidence": [
+              "The bill establishes spending caps for university athletic programs.",
+              "Sen. Eric Schmitt reported that President Trump was excited about the legislation's passage."
+            ],
+            "rebuttal": "Opponents did not outline alternative financial proposals in the coverage reviewed."
+          },
+          {
+            "claim": "The bill provides national guardrails for coach hiring and athlete recruitment.",
+            "why": "Universities require clear legal guidelines to manage recruitment and personnel decisions consistently.",
+            "evidence": [
+              "The legislation reshapes how universities recruit athletes and hire or fire coaches.",
+              "The bill cleared both chambers and was sent to President Trump for his signature."
+            ],
+            "rebuttal": "Twenty-seven senators voted against the bill, indicating continuing disagreement with the regulatory framework."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-19-1-trump-administration-bypasses-congress-t",
       "date": "2026-12-19",
