@@ -1,6 +1,273 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "stories": [
+    {
+      "id": "2026-12-25-1-legislation-restricting-advanced-computi",
+      "date": "2026-12-25",
+      "topic": "Technology",
+      "headline": "Legislation Restricting Advanced Computing Chip Exports to China Moves Toward Enactment",
+      "points": [
+        "President Trump stated he will sign bipartisan legislation curbing China's access to advanced computing chips.",
+        "The legislation allows presidential discretion over specific chip sales, though critics and supporters debate the risk of a trade war.",
+        "Analysts report export controls could extend the U.S. artificial intelligence lead over China by nearly two months.",
+        "The policy comes as the United States and China agreed to a six-month extension of their trade truce."
+      ],
+      "summary": "President Donald Trump announced he plans to sign bipartisan legislation that restricts the export of advanced computing chips to China. Trump previously criticized the measure out of concern that it could provoke an international trade dispute, but noted the bill includes presidential discretion to decide which chips may be sold. An analysis reported by The New York Times indicates that stricter export rules could extend the American lead in artificial intelligence by nearly two months. The signing announcement coincided with a six-month extension of the trade truce between Washington and Beijing.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers supported the bipartisan legislation to protect technological competitiveness and prevent foreign rivals from acquiring cutting-edge artificial intelligence chips.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+            ]
+          ]
+        },
+        "r": {
+          "take": "President Trump and Republican supporters argued the bill risked provoking a trade war, but favored retaining executive discretion over chip sales to protect commercial flexibility.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Congress advanced bipartisan legislation to restrict exports of advanced computing chips to China following high-profile semiconductor controversies. The measure seeks to address national security concerns regarding artificial intelligence development. The debate occurs against the backdrop of ongoing bilateral negotiations and an extended trade truce between the U.S. and China.",
+        "agree": [
+          "Both sides acknowledge that the bill establishes restrictions on computing chip exports while providing presidential discretion over specific transactions.",
+          "Both sides recognize that artificial intelligence capabilities are a key area of strategic competition between the U.S. and China."
+        ],
+        "caseD": [
+          {
+            "claim": "Stricter export controls are necessary to preserve the technological advantage of the United States.",
+            "why": "Restricting access to high-end semiconductors slows foreign military and technological modernization in artificial intelligence.",
+            "evidence": [
+              "A New York Times analysis found that new export controls and anti-smuggling efforts could extend the U.S. lead by nearly two months [a5].",
+              "Bipartisan legislation was drafted to specifically limit foreign access to computing chips [a1]."
+            ],
+            "rebuttal": "Republicans contend that statutory bans may harm domestic tech firms and risk inciting retaliatory trade disputes."
+          },
+          {
+            "claim": "Stronger federal oversight is needed to prevent semiconductor firms from bypassing export standards.",
+            "why": "Recent industry actions demonstrated that existing guidelines were insufficient to prevent technological transfers.",
+            "evidence": [
+              "Tighter controls were introduced following an export scandal involving Nvidia [a5].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans maintain that rigid congressional rules can hamper commercial innovation and that the executive branch needs discretion."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Mandatory chip export bans could spark an economically damaging trade conflict.",
+            "why": "Aggressive unilateral curbs may provoke foreign economic retaliation against American industries.",
+            "evidence": [
+              "President Trump warned that the bipartisan chip legislation could lead to a trade war [a6].",
+              "Trump voiced sharp criticism of the bill prior to agreeing to sign it [a14]."
+            ],
+            "rebuttal": "Democrats argue that national security requirements in the AI race outweigh the disputed risks of trade friction."
+          },
+          {
+            "claim": "The presidency must retain executive discretion to manage export restrictions dynamically.",
+            "why": "Executive latitude allows the administration to adjust sales policies during ongoing trade negotiations without rigid statutory constraints.",
+            "evidence": [
+              "The bill includes provisions permitting presidential discretion to decide which chips to sell [a1].",
+              "The administration negotiated a six-month extension of the trade truce with China as export rules were considered [a27]."
+            ],
+            "rebuttal": "Democrats assert that broad executive discretion could weaken enforcement and create loopholes for advanced tech sales."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-2-u-s-evaluates-policy-toward-cuba-followi",
+      "date": "2026-12-25",
+      "topic": "Foreign Policy",
+      "headline": "U.S. Evaluates Policy Toward Cuba Following Tightened Sanctions and Heightened Tensions",
+      "points": [
+        "Bilateral tensions between Washington and Havana have increased amid ongoing economic sanctions.",
+        "President Trump publicly described Cuba as being in a weakened state following reports of military planning.",
+        "Foreign policy analysts and conservative commentators debated the necessity of congressional authorization for potential military actions.",
+        "Critics and legal observers raised questions about long-term planning and regional stability."
+      ],
+      "summary": "Relations between the United States and Cuba have reached elevated friction levels following successive sanctions and reported executive-branch planning. President Donald Trump remarked that Cuba is in a weakened condition amid discussions regarding potential administration measures. Media reports highlighted that economic penalties and administration rhetoric have intensified bilateral strain. Meanwhile, conservative commentators and policy observers have urged that any serious intervention require comprehensive post-conflict planning and formal congressional debate.",
+      "sides": {
+        "d": {
+          "take": "Democratic officials and critics caution that aggressive rhetoric and sanctions worsen humanitarian conditions and risk military miscalculations.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        "r": {
+          "take": "President Trump and administration allies highlight Cuba's economic vulnerability as justification for firm pressure, though some conservative voices urge legislative approval before military engagement.",
+          "src": [
+            [
+              "HuffPost",
+              "https://www.huffpost.com/entry/trump-says-cuba-in-weakened-state-amid-swirling-reports-of-military-operation_n_6b2df62de4b0a3316b862505"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/think-twice-about-cuba1"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The United States has maintained economic sanctions on Cuba for decades, with policy stances alternating between diplomatic engagement and stricter embargoes across different administrations. Recent reports indicated potential military planning within the Trump administration as regional tensions mounted. The situation has prompted discussions across the political spectrum regarding the constitutional role of Congress in foreign interventions.",
+        "agree": [
+          "Both sides acknowledge that Cuba is currently experiencing significant economic distress and weakened state capacity.",
+          "Both sides recognize that bilateral tensions have escalated significantly due to sanctions and public warnings."
+        ],
+        "caseD": [
+          {
+            "claim": "Escalating threats of military force and severe sanctions destabilize diplomatic relations in the hemisphere.",
+            "why": "Confrontational approaches increase the likelihood of regional crises without producing democratic reforms.",
+            "evidence": [
+              "Reporting indicates economic sanctions and military threats have pushed tensions with Cuba to new highs [a30].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans maintain that maximum pressure and projecting strength are necessary to counter adversary regimes."
+          },
+          {
+            "claim": "Unilateral executive maneuvers risk entangling the country without adequate oversight.",
+            "why": "Unchecked foreign policy escalation bypasses transparent public debate on the consequences of intervention.",
+            "evidence": [
+              "Supporters did not cite specific evidence in the coverage reviewed.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans assert that presidential flexibility is vital for responding quickly to geopolitical adversaries."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Sustained pressure has successfully exposed the fragility of the Cuban government.",
+            "why": "Strict economic policies limit the resources available to an adversarial regime.",
+            "evidence": [
+              "President Trump stated that Cuba is currently in a weakened state [a21].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats argue that broad economic pressure primarily harms civilian populations rather than regime elites."
+          },
+          {
+            "claim": "Any prospective regime change operation requires rigorous planning and formal legislative assent.",
+            "why": "Interventions undertaken without congressional approval or post-conflict planning risk prolonged and costly instability.",
+            "evidence": [
+              "National Review argued that Cuban regime change efforts require extensive post-invasion planning and an affirmative vote in Congress [a66].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats respond that the administration should focus on de-escalation and diplomacy rather than military contingency planning."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-3-district-of-columbia-sues-federal-commis",
+      "date": "2026-12-25",
+      "topic": "Courts & Law",
+      "headline": "District of Columbia Sues Federal Commission to Block Rapid Approval of Capital Renovation Projects",
+      "points": [
+        "The D.C. Attorney General filed a lawsuit to halt federal construction and renovation projects backed by President Trump.",
+        "The National Capital Planning Commission scheduled a New Year's Eve vote on three major capital initiatives.",
+        "Local leaders allege federal officials are unlawfully fast-tracking approvals before congressional majorities change.",
+        "The legal dispute highlights ongoing friction between federal authority and local governance in the nation's capital."
+      ],
+      "summary": "District of Columbia Attorney General Brian Schwalb filed a lawsuit to halt multiple federal construction and renovation projects directed by President Donald Trump. Local leaders claimed the National Capital Planning Commission is unlawfully rushing approval votes ahead of the upcoming transfer of congressional power. The commission had scheduled a formal vote on three major capital renovation efforts for New Year's Eve. The lawsuit represents a major legal challenge to the administration's initiatives to remodel federal infrastructure in Washington.",
+      "sides": {
+        "d": {
+          "take": "Democratic and local D.C. officials argue the federal planning commission is unlawfully bypassing statutory procedures to rush approvals before party control changes in Congress.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/24/why-dcs-top-lawyer-is-suing-stop-trumps-construction-projects/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican administration officials maintain that the federal government possesses the legal authority through the commission to advance capital renovation projects without obstruction.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/24/why-dcs-top-lawyer-is-suing-stop-trumps-construction-projects/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "President Trump made renovating and reshaping government buildings in the nation's capital a stated priority during his second term. The National Capital Planning Commission serves as the federal agency responsible for reviewing building and development plans in the capital region. The D.C. government has frequently clashed with federal authorities over jurisdiction, zoning, and executive oversight.",
+        "agree": [
+          "Both sides agree that the National Capital Planning Commission scheduled a New Year's Eve vote on three Trump-backed renovation projects.",
+          "Both sides acknowledge that the D.C. Attorney General filed litigation to halt the projects."
+        ],
+        "caseD": [
+          {
+            "claim": "The federal planning commission is unlawfully rushing approvals without following mandatory review standards.",
+            "why": "Accelerating regulatory timetables deprives the local community of required statutory procedures and environmental review.",
+            "evidence": [
+              "D.C. officials claimed the planning commission is unlawfully trying to fast-track approval [a33].",
+              "Attorney General Brian Schwalb initiated legal action to stop the construction projects [a18]."
+            ],
+            "rebuttal": "Republicans argue that the commission is operating within its standard statutory purview to manage federal property."
+          },
+          {
+            "claim": "The timing of the approval votes is politically coordinated to beat incoming legislative majorities.",
+            "why": "Proponents of the projects are seeking to finalize contracts before Republicans lose control of the House and Senate.",
+            "evidence": [
+              "Local leaders noted votes were scheduled right before Republicans lose majorities in the House and Senate [a33].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Republicans contend that infrastructure modernizations should proceed on administrative schedules without delays caused by partisan shifts."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The executive branch holds valid authority to update and renovate capital infrastructure.",
+            "why": "Modernizing federal buildings is an established federal responsibility overseen by designated federal commissions.",
+            "evidence": [
+              "The administration has actively advanced projects to remake the nation's capital [a18].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats maintain that federal authority does not exempt building projects from compliance with administrative law and local impact rules."
+          },
+          {
+            "claim": "The National Capital Planning Commission is entitled to hold scheduled votes on pending agency projects.",
+            "why": "Regulatory bodies have a responsibility to act on agency proposals without submitting to political lawsuits.",
+            "evidence": [
+              "The NCPC moved toward a scheduled vote on three specific renovation projects [a33].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats counter that holding expedited votes on the eve of a holiday indicates an effort to evade transparency and judicial oversight."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-24-1-house-democrats-prepare-legal-team-for-t",
       "date": "2026-12-24",
