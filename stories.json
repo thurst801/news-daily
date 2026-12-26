@@ -1,6 +1,243 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "stories": [
+    {
+      "id": "2026-12-26-1-u-s-increases-military-presence-and-pres",
+      "date": "2026-12-26",
+      "topic": "Foreign Policy",
+      "headline": "U.S. Increases Military Presence and Pressures Cuban Regime",
+      "points": [
+        "U.S. Navy warships were reported off the coast of Cuba amid heightened diplomatic standoffs.",
+        "U.S. officials described the Cuban government as unstable, isolated, and losing its footing.",
+        "Democratic leaders argue the administration is using foreign tensions to divert attention from domestic inflation.",
+        "The situation marks a significant escalation in U.S.-Cuba relations following recent sanctions."
+      ],
+      "summary": "Tensions between the United States and Cuba have escalated following reports of a U.S. Navy warship stationed near the island's coast. High-ranking U.S. officials, including UN Ambassador Mike Waltz, characterized Cuba's government as increasingly weak and isolated. Meanwhile, incoming Democratic lawmakers accused the administration of escalating foreign threats to distract voters from domestic cost-of-living concerns. The confrontation follows a series of sanctions and military warnings issued by the administration.",
+      "sides": {
+        "d": {
+          "take": "Democrats contend that escalating military tensions with Cuba is an intentional tactic to divert attention away from pressing domestic affordability concerns.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans and administration officials argue that Cuba's communist regime is shaky and isolated, justifying firm U.S. pressure and military readiness.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Neutral analysts emphasize that military deployments and severe economic sanctions have brought U.S.-Cuba relations to a dangerous peak.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Relations between Washington and Havana have strained significantly after economic sanctions and rhetoric surrounding potential military intervention intensified. Sighting a U.S. Navy vessel near Cuba's coast on Christmas Eve heightened regional security concerns. U.S. leadership maintains that internal pressures are mounting against the island's governing authorities.",
+        "agree": [
+          "U.S. naval assets were observed near the coast of Cuba.",
+          "Tensions and diplomatic friction between the U.S. and Cuba have reached historic highs."
+        ],
+        "caseD": [
+          {
+            "claim": "The administration is ramping up foreign disputes to distract from domestic economic issues.",
+            "why": "Democratic lawmakers believe military actions against Cuba are designed to draw public attention away from cost-of-living challenges.",
+            "evidence": [
+              "Sen.-elect Abdul El-Sayed stated rising Cuba tensions are 'a diversion' from U.S. affordability issues.",
+              "El-Sayed highlighted reported sightings of U.S. warships off the Cuban coast when making his critique."
+            ],
+            "rebuttal": "Republicans counter that the administration is addressing genuine national security threats posed by an unstable regional adversary."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The Cuban regime is unstable and diplomatically isolated.",
+            "why": "Administration officials contend that economic pressure has weakened the governing leadership, making military readiness necessary.",
+            "evidence": [
+              "U.S. Ambassador to the UN Mike Waltz stated the regime is 'losing its footing' and 'shaky.'",
+              "Waltz noted that Cuba is currently 'the most diplomatically isolated that it has ever been.'"
+            ],
+            "rebuttal": "Democrats argue that aggressive military signaling risks unnecessary conflict rather than resolving regional issues."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-2-republicans-debate-strategy-and-future-l",
+      "date": "2026-12-26",
+      "topic": "Elections",
+      "headline": "Republicans Debate Strategy and Future Leadership Following Midterm Losses",
+      "points": [
+        "Conservative leaders and strategists are evaluating the party's platform following recent midterm election defeats.",
+        "Some Republicans advocate a return to traditional small-government principles and fiscal conservatism.",
+        "Others champion populist economic measures, while observers note potential divisions among 2028 contenders.",
+        "Critics within the party point to tariffs and specific policy stances as reasons for voter rejection."
+      ],
+      "summary": "In the wake of midterm election losses, the Republican Party is engaged in an internal debate regarding its future direction ahead of the 2028 election cycle. Leaders within the party are offering contrasting visions, ranging from traditional small-government conservatism to Trump-era economic populism. Vice President JD Vance and state leaders like Arkansas Governor Sarah Huckabee Sanders are being watched closely as key figures in shaping the party's upcoming platform. Strategists warn that policy choices, including tariffs, were major factors in recent electoral setbacks.",
+      "sides": {
+        "d": {
+          "take": "Democrats view the post-midterm Republican debates as evidence that voters rejected the administration's populist economic agenda.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans are debating whether to return to core conservative principles or continue pursuing populist economic policies to rebuild their coalition.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Political analysts note that potential 2028 candidates face significant strategic challenges as they attempt to define their path forward.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Following disappointing midterm election results, figures within the Republican Party began debating the roadmap back to power. The discussion centers on whether the GOP should maintain its populist realignment or return to traditional conservative principles such as limited government and free market policies.",
+        "agree": [
+          "Recent midterm election results have prompted a strategic reevaluation within the Republican Party.",
+          "Multiple party leaders are articulating different visions for the GOP's platform heading into 2028."
+        ],
+        "caseD": [
+          {
+            "claim": "Voters rejected the administration's specific economic policies during the midterms.",
+            "why": "Coverage highlights that populist trade strategies failed to secure necessary voter support during the election cycle.",
+            "evidence": [
+              "Reporting highlights that old-school, small-government Republicans felt marginalized during the Trump era.",
+              "Articles describe Vice President Vance navigating structural political challenges as he prepares for 2028."
+            ],
+            "rebuttal": "Populist Republicans maintain that prioritizing American workers and domestic industry remains the party's most effective message."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The GOP must re-anchor itself in core conservative principles to win back voters.",
+            "why": "Party leaders argue that traditional economic approaches offer a proven roadmap to broad voter appeal.",
+            "evidence": [
+              "Arkansas Gov. Sarah Huckabee Sanders advocated for a return to 'conservative roots' ahead of 2028.",
+              "Conservative strategist Tim Anderson stated that tariffs and silence on key issues drove voters away during midterms."
+            ],
+            "rebuttal": "Critics contend that returning to traditional economic policies fails to address the concerns of working-class voters drawn to populism."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-3-congress-passes-legislation-restricting-",
+      "date": "2026-12-26",
+      "topic": "Foreign Policy",
+      "headline": "Congress Passes Legislation Restricting AI Microchip Exports to China",
+      "points": [
+        "Congress unanimously passed a bill tightening export controls on advanced artificial intelligence microchips.",
+        "President Trump stated he will sign the legislation while reserving executive discretion on chip sales.",
+        "Experts indicate the crackdown could extend the U.S. technological lead over China in artificial intelligence.",
+        "Congressional administrative offices face challenges keeping up with the rapid volume of AI-related bills."
+      ],
+      "summary": "Congress concluded its session by unanimously passing legislation restricting the export of advanced computing and artificial intelligence chips to China. President Trump signaled he will sign the measure while maintaining presidential authority to determine which specific products can be sold abroad. Experts suggest the tighter controls and efforts against smuggling could extend the United States' lead in the AI race by nearly two months. Additionally, congressional leaders noted that the sheer volume of AI legislation requires expanding internal staff.",
+      "sides": {
+        "d": {
+          "take": "Democrats support strict legislative controls to protect national security and emphasize the need to boost congressional oversight capacity on AI.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans favor curbing China's access to high-end tech while insisting on presidential discretion to manage commercial trade decisions.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Independent experts note that tighter U.S. chip export controls will buy crucial time for American technology leaders in the AI competition.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "The rapid growth of artificial intelligence has made high-end semiconductor chips a primary focus of U.S. foreign policy and national security. Concerns over technological transfers to China prompted lawmakers to draft bipartisan controls governing microchip exports.",
+        "agree": [
+          "Congress unanimously passed legislation curbing China's access to advanced computing chips.",
+          "Managing artificial intelligence technology requires updated federal policies and oversight."
+        ],
+        "caseD": [
+          {
+            "claim": "Legislative capacity must be expanded to keep pace with foreign policy and technological challenges.",
+            "why": "Democratic leaders argue Congress requires greater expertise and staff resources to properly regulate complex AI developments.",
+            "evidence": [
+              "Incoming House Administration Committee chair Joe Morelle stated Congress will dramatically increase hiring in the Office of Legislative Counsel to handle AI bills.",
+              "Articles note the unanimous passage of the export bill in the closing days of the 119th Congress."
+            ],
+            "rebuttal": "Republicans emphasize that executive discretion is essential to ensure regulatory flexibility without overburdening businesses."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The executive branch must maintain flexibility when applying export controls on foreign trade.",
+            "why": "Conservative leaders contend that total blanket bans could hurt domestic industries, making presidential discretion necessary.",
+            "evidence": [
+              "President Trump stated he will sign the bill but use presidential discretion as allowed to decide which chips to sell.",
+              "Reports confirm the legislation grants executive latitude regarding specific commercial sales."
+            ],
+            "rebuttal": "Democrats warn that broad presidential discretion could create loopholes that weaken national security protections."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-25-1-legislation-restricting-advanced-computi",
       "date": "2026-12-25",
