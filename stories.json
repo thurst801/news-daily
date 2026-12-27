@@ -1,6 +1,220 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "stories": [
+    {
+      "id": "2026-12-27-1-u-s-military-presence-near-cuba-ignites-",
+      "date": "2026-12-27",
+      "topic": "Foreign Policy",
+      "headline": "U.S. Military Presence Near Cuba Ignites Debate Over Potential Intervention",
+      "points": [
+        "U.S. naval vessels and military exercises near Cuba have elevated diplomatic tensions.",
+        "Administration officials characterize Cuba's government as unstable and deteriorating.",
+        "Democratic lawmakers argue any preemptive military strike on Cuba would be unconstitutional."
+      ],
+      "summary": "Tensions between the United States and Cuba have escalated following U.S. naval exercises off the Cuban coast and tightened economic sanctions. U.S. diplomatic officials describe Cuba's leadership as fragile and losing its footing. In response to growing speculation about potential U.S. military action, Democratic lawmakers have publicly voiced strong opposition. They contend that launching an unauthorized attack on Cuba would violate constitutional authority and international standards.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers oppose military action against Cuba, warning that a preemptive strike would be unconstitutional and unlawful.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/27/jeffries-joins-lawmakers-urging-trump-against-military-action-cuba/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Administration officials assert that Cuba's communist regime is shaky and falling apart, framing U.S. actions as necessary pressure.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Relations between Washington and Havana have strained amid increased U.S. military maneuvers in the Caribbean alongside severe sanctions. While administration officials point to economic and political instability in Cuba, lawmakers are debating the scope of executive authority regarding foreign interventions.",
+        "agree": [
+          "U.S. naval forces have conducted operations near the coast of Cuba.",
+          "Diplomatic and economic tensions between the U.S. and Cuba have reached high levels."
+        ],
+        "caseD": [
+          {
+            "claim": "Preemptive military action against Cuba would be illegal and unconstitutional.",
+            "why": "Cuba presents no immediate military threat to the United States, meaning offensive action without congressional authorization violates war powers.",
+            "evidence": [
+              "Rep. Robert Garcia claimed Cuba 'poses no immediate threat' to the United States.",
+              "House Democratic leadership stated 'a war of aggression is not the answer' and pledged not to support a preemptive attack."
+            ],
+            "rebuttal": "Administration officials argue that maintaining naval readiness and pressure provides necessary leverage against a hostile government."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The Cuban government is increasingly fragile, justifying strong U.S. military posture and pressure.",
+            "why": "Demonstrating military readiness capitalizes on the vulnerable state of Cuba's regime to push for change.",
+            "evidence": [
+              "UN Ambassador Mike Waltz publicly posted that Cuba's regime is 'shaky' and 'losing its footing.'",
+              "A U.S. Navy warship was positioned off Cuba's coast amid heightened attention."
+            ],
+            "rebuttal": "Critics argue that aggressive military posturing risks dragging the country into an unnecessary conflict."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-2-119th-congress-ends-as-retiring-leaders-",
+      "date": "2026-12-27",
+      "topic": "Courts & Law",
+      "headline": "119th Congress Ends as Retiring Leaders Leave Long-Term Impact on Federal Courts",
+      "points": [
+        "The 119th Congress concludes with major retirements, including Sen. Mitch McConnell.",
+        "McConnell's legislative legacy was heavily defined by reshaping the federal judiciary.",
+        "Democrats note future judicial nominees will face tough scrutiny under new Senate control."
+      ],
+      "summary": "As the 119th Congress comes to a close, high-profile retirements mark the end of an era in federal lawmaking. Among those departing is Republican Senator Mitch McConnell, whose tenure significantly reshaped the federal courts through conservative judicial appointments. While supporters view this judicial transformation as a return to constitutional principles, opponents emphasize that future appointments will face strong pushback under changing political majorities.",
+      "sides": {
+        "d": {
+          "take": "Democrats highlight that future judicial nominations will encounter significant hurdles under a Democratic Senate majority.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans praise Mitch McConnell's judicial legacy for installing judges dedicated to originalist constitutional principles.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/mitch-mcconnell-s-judicial-legacy"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Over recent presidential terms, congressional Republicans made the confirmation of conservative federal judges a top priority. The conclusion of the 119th Congress marks a turning point as key leaders step down and Senate control shifts.",
+        "agree": [
+          "Numerous young conservative judges were appointed to lifetime positions on federal courts.",
+          "The 119th Congress concludes the legislative careers of Sen. Mitch McConnell and Rep. Nancy Pelosi."
+        ],
+        "caseD": [
+          {
+            "claim": "The aggressive push to alter the judiciary will face a firewall under new leadership.",
+            "why": "A shift in Senate control gives Democrats the leverage to block nominees who do not meet bipartisan standards.",
+            "evidence": [
+              "Coverage notes President Trump's upcoming judicial nominations face major hurdles under a Democratic majority.",
+              "The young age of installed judges ensures a long-lasting impact despite changing Senate control."
+            ],
+            "rebuttal": "Republicans maintain that appointed judges strictly apply the law as written rather than pursuing political outcomes."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Reshaping the federal judiciary restored proper constitutional boundaries.",
+            "why": "Confirming originalist judges ensures federal courts interpret the Constitution according to its original text.",
+            "evidence": [
+              "Sen. Mitch McConnell was described as passionately committed to bringing courts back to their constitutional roots.",
+              "The 119th Congress marked the official close of McConnell's influential legislative career."
+            ],
+            "rebuttal": "Critics contend that the swift confirmation of ideological judges eroded public trust in judicial impartiality."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-3-both-parties-prepare-strategy-for-open-2",
+      "date": "2026-12-27",
+      "topic": "Elections",
+      "headline": "Both Parties Prepare Strategy for Open 2028 Presidential Primary Fields",
+      "points": [
+        "Political leaders are already maneuvering for the 2028 presidential nominations.",
+        "Republicans face an internal clash between economic populism and traditional conservative ideas.",
+        "Democrats are evaluating regional representation, including calls for Southern candidates."
+      ],
+      "summary": "Following the midterm elections, figures in both major political parties are beginning early preparation for the 2028 presidential race. Analysts expect wide-open primary fields for both nominations. Within the Republican Party, Vice President JD Vance's populist economic push is sparking debate with traditional small-government conservatives. Meanwhile, Democratic leaders are discussing geographical strategy, arguing that Southern candidates must play a prominent role in 2028.",
+      "sides": {
+        "d": {
+          "take": "Democrats emphasize the need for geographic diversity on the 2028 ticket, including representation from Southern states.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/27/warnock-makes-case-southerner-run-2028-is-it-him/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans are engaged in an ideological debate between populist policies and traditional small-government principles.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "With the 2026 midterms concluded, key figures in both parties are looking ahead to the next presidential cycle. Both organizations are seeking to refine their policy agendas and national coalitions ahead of competitive primary races.",
+        "agree": [
+          "The 2028 presidential nomination fields are expected to be unusually open for both parties.",
+          "Both parties are actively debating political strategy post-midterms."
+        ],
+        "caseD": [
+          {
+            "claim": "Including Southern leadership is essential for a competitive 2028 Democratic ticket.",
+            "why": "Expanding regional representation into the South helps rebuild a national electoral coalition capable of winning key states.",
+            "evidence": [
+              "Sen. Raphael Warnock stated it is hard to imagine a 2028 Democratic ticket without someone from the South on it.",
+              "Political analysts expect the 2028 nomination race to be the most wide open in more than a generation."
+            ],
+            "rebuttal": "Some party strategists argue that focusing primarily on policy platforms matters more than geographic origin."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The party must decide whether to embrace economic populism or traditional small-government values.",
+            "why": "The direction chosen for 2028 will determine the party's economic agenda and coalitional appeal.",
+            "evidence": [
+              "JD Vance is leading a populist push while small-government Republicans seek to wrest back influence before 2028.",
+              "Vance has shown slivers of daylight with Trump as strategic positioning begins ahead of 2028."
+            ],
+            "rebuttal": "Critics of economic populism argue that moving away from strict fiscal conservatism risks damaging core economic principles."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-26-1-u-s-increases-military-presence-and-pres",
       "date": "2026-12-26",
