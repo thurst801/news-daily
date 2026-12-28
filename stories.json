@@ -1,6 +1,317 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "stories": [
+    {
+      "id": "2026-12-28-1-u-s-conducts-precision-airstrikes-on-mil",
+      "date": "2026-12-28",
+      "topic": "Foreign Policy",
+      "headline": "U.S. Conducts Precision Airstrikes on Military Facilities in Cuba",
+      "points": [
+        "The Trump administration launched overnight airstrikes against Cuban naval and drone targets, citing national security threats.",
+        "Democratic lawmakers and several foreign governments condemned the military strikes as an unauthorized and dangerous escalation.",
+        "Republican officials and Cuban-American groups endorsed the operation as a justified action against an adversarial regime."
+      ],
+      "summary": "According to reporting across multiple outlets, the United States conducted overnight precision airstrikes targeting drone installations and port facilities in Cuba [a2, a11, a46, a50]. President Trump and administration officials stated that the operation was necessary to eliminate weapons that posed threats to American shipping lanes and national security [a42, a46, a54]. Democratic officials disputed the necessity of the operation, characterizing the attack as an unprovoked act of war launched without verified evidence [a14, a37]. In contrast, several prominent Republican lawmakers praised the action as a decisive measure to eliminate hostile infrastructure [a34, a40]. Foreign leaders, including key U.S. allies, expressed concern and widely condemned the strikes [a2, a43].",
+      "sides": {
+        "d": {
+          "take": "Democratic officials condemned the strikes as an unjustified act of war that lacked credible evidence of an imminent danger to the United States [a14, a37].",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/6304903-mamdani-condemns-trump-cuba-strike/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican officials commended the operation for disabling hostile drone capabilities and defending American maritime safety [a34, a54].",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Military and energy analysts observed that while the strikes were tactically limited to reduce casualties, claims regarding threats to energy corridors remain disputed [a11, a40, a42].",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Relations between Washington and Havana had deteriorated sharply prior to the attack due to strict U.S. energy restrictions and increased economic sanctions [a8]. Pentagon officials reported launching precision munitions from outside Cuban airspace during poor weather to minimize the risk to civilians [a11, a60]. The operation sparked overnight celebrations in Miami's Cuban-American neighborhoods while drawing swift condemnation from foreign governments [a2, a26, a39].",
+        "agree": [
+          "The United States military executed overnight precision strikes against targets located in Cuba [a2, a11].",
+          "The Pentagon used smaller munitions launched from aircraft operating outside Cuban airspace [a11, a60].",
+          "International leaders from nations including France, Mexico, Brazil, China, and Russia criticized the strikes [a2, a43]."
+        ],
+        "caseD": [
+          {
+            "claim": "The administration launched an unprovoked military strike without verifying an imminent national security threat.",
+            "why": "Democratic leaders argue that military force requires clear evidence of direct peril and adherence to international legal standards.",
+            "evidence": [
+              "New York City Mayor Zohran Mamdani condemned the bombing as an act of war and a clear violation of international law [a37].",
+              "Reporting indicated that an hourlong White House news conference provided little evidence to back up claims of an imminent threat [a14]."
+            ],
+            "rebuttal": "Republicans maintain that the Cuban government had converted Havana naval shipyards into an active arms depot threatening U.S. interests [a34, a54]."
+          },
+          {
+            "claim": "Claims regarding Cuban threats to American commercial shipping and energy corridors are unproven.",
+            "why": "Critics and energy specialists dispute White House assertions that Cuba possessed the operational capacity to disrupt Gulf Coast energy infrastructure.",
+            "evidence": [
+              "Energy analysts expressed skepticism over White House claims that Cuba posed realistic risks to domestic energy exports [a42].",
+              "Images released by U.S. officials showed small drones using commercial GPS equipment that observers described as relatively crude [a46]."
+            ],
+            "rebuttal": "Administration officials counter that Havana was amassing powerful weaponry capable of attacking American ships and aircraft [a46]."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The military operation effectively eliminated dangerous weaponry positioned near the American mainland.",
+            "why": "Republican lawmakers argue that allowing hostile drone facilities to operate ninety miles from the coast creates an unacceptable security risk.",
+            "evidence": [
+              "Sen. Ted Cruz stated that the Cuban government transformed Havana facilities into an arms depot holding dangerous equipment [a34].",
+              "President Trump praised the military for a flawless operation targeting dangerous adversary systems [a54]."
+            ],
+            "rebuttal": "Democrats assert that the administration provided little evidence of a genuine threat to justify unilateral military action [a14, a37]."
+          },
+          {
+            "claim": "The strike counters hostile foreign influence and intelligence operations in the Western Hemisphere.",
+            "why": "Supporters believe military pressure is necessary to disrupt ties between Havana and major geopolitical adversaries.",
+            "evidence": [
+              "President Trump noted that Cuba has served as an operational base for espionage and menacing activities by U.S. rivals [a43, a54].",
+              "Reporting documented that Cuba's drone development program received technical support from Iran and Russia [a46]."
+            ],
+            "rebuttal": "Democrats argue that initiating strikes risks provoking broader geopolitical instability without resolving core diplomatic problems [a36, a37]."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-2-congress-and-executive-branch-clash-over",
+      "date": "2026-12-28",
+      "topic": "Courts & Law",
+      "headline": "Congress and Executive Branch Clash Over War Powers and Advance Notification",
+      "points": [
+        "Democratic leaders pledged to introduce a war powers resolution to prevent further military action against Cuba.",
+        "Lawmakers asserted they were not given proper advance briefings and called for administration officials to testify under oath.",
+        "President Trump insisted Congress was informed and asserted his authority as commander in chief."
+      ],
+      "summary": "The airstrikes against Cuba triggered a sharp dispute between congressional leaders and the executive branch regarding constitutional war authorities [a1, a44]. Democratic officials announced plans to advance a war powers resolution prohibiting further hostilities against the island nation [a23, a36]. Incoming Senate Majority Leader Chuck Schumer and other lawmakers called for cabinet officials to testify under oath, stating that Congress received no substantive prior briefing [a27, a32]. President Trump stated that Congress was informed prior to the operation, though members of both parties raised concerns about executive limits [a40, a44]. The controversy renewed long-standing debates over the balance of power between the presidency and Congress during armed conflicts [a1, a63].",
+      "sides": {
+        "d": {
+          "take": "Democratic leaders argued that President Trump bypassed the Constitution by striking Cuba without prior congressional authorization or meaningful consultation [a23, a27, a36].",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "President Trump and executive defenders asserted that lawmakers were notified and that the president acted fully within his constitutional war powers [a1, a44].",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Some constitutional observers and conservative commentators noted that bypassing congressional debate on military actions creates serious legal and political risks [a40, a63].",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/trump-s-improvisational-cuba-policy"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "The U.S. Constitution assigns Congress the authority to declare war while designating the president as commander in chief of the military [a1]. Congress has historically debated whether to reassert statutory limits on presidents who conduct foreign military interventions without legislative approval [a1]. The strikes on Cuba took place just days before a newly elected Congress was scheduled to convene in Washington [a23, a52].",
+        "agree": [
+          "The Constitution designates Congress with the authority to declare war [a1].",
+          "The Trump administration launched the military operation before conducting full congressional briefings [a27, a32].",
+          "House Democratic leadership announced intentions to hold votes regarding war powers constraints [a23, a36]."
+        ],
+        "caseD": [
+          {
+            "claim": "The executive branch executed military strikes without required constitutional approval or proper notification.",
+            "why": "Democrats maintain that offensive military hostilities require advance authorization from the legislative branch under the Constitution.",
+            "evidence": [
+              "Speaker-designate Hakeem Jeffries announced that House Democrats will advance a war powers resolution prohibiting further military actions [a36].",
+              "Sen. Chuck Schumer stated that lawmakers received no prior briefing regarding the tactical plans or strategic rationale for the strike [a27]."
+            ],
+            "rebuttal": "President Trump maintained that Congress was informed beforehand and that lawmakers had been seeing the developments develop [a44]."
+          },
+          {
+            "claim": "Executive officials must face sworn congressional scrutiny and potential constitutional sanctions.",
+            "why": "Democratic lawmakers argue that bypassing Congress on significant war decisions warrants formal investigation and accountability.",
+            "evidence": [
+              "Sen. Chuck Schumer called for Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify under oath before Congress [a32].",
+              "Rep. Ro Khanna argued that incoming lawmakers should consider impeachment proceedings over unauthorized foreign military actions [a52]."
+            ],
+            "rebuttal": "Supporters argue that presidents retain inherent authority to take decisive military actions to protect national security without awaiting legislative debate [a40, a44]."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The administration satisfied notification responsibilities and operated within commander-in-chief powers.",
+            "why": "Supporters assert that the executive branch holds constitutional authority to direct targeted operations against foreign threats.",
+            "evidence": [
+              "President Trump publicly asserted that the administration told Congress about the planned military actions [a44].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats dispute that adequate notice occurred, pointing out that brief calls after the fact do not satisfy legal requirements [a27, a32]."
+          },
+          {
+            "claim": "Restricting executive flexibility during foreign military engagements compromises national defense.",
+            "why": "Proponents of executive authority argue that rapid commander-in-chief actions are essential to respond to emerging adversary capabilities.",
+            "evidence": [
+              "Republican senators including Ted Cruz and Tom Cotton voiced explicit backing for the strikes against Cuban military targets [a34].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics argue that national security policies that avoid meaningful congressional debate and oversight are fraught with peril [a63]."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-3-debate-emerges-over-long-term-u-s-object",
+      "date": "2026-12-28",
+      "topic": "Foreign Policy",
+      "headline": "Debate Emerges Over Long-Term U.S. Objectives and Potential Regime Change in Cuba",
+      "points": [
+        "President Trump called for the liberation of Cuba and described the strikes as the first phase of intervention.",
+        "Secretary of State Marco Rubio and exile leaders advocated for the collapse of the communist government.",
+        "Critics and international observers warned against pursuing open-ended intervention without an exit strategy."
+      ],
+      "summary": "Following the airstrikes on Havana, the Trump administration signaled that its long-term policy aims to end communist rule in Cuba [a41, a58]. President Trump described the initial attacks as phase one and stated that the United States is prepared to go all the way to liberate the island [a41, a58]. Secretary of State Marco Rubio declared that the Cuban people deserve a new regime after 68 years under communism [a61]. Conversely, Democratic lawmakers cautioned that calls for liberation resemble rhetoric used before previous costly foreign conflicts [a41, a52]. International leaders and regional allies also condemned the intervention, urging respect for national sovereignty [a2, a43].",
+      "sides": {
+        "d": {
+          "take": "Democratic officials warned that pursuing regime change threatens to entangle the United States in another costly and open-ended foreign conflict [a36, a41, a52].",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican officials and Cuban-American leaders advocated for ending the communist dictatorship and securing freedom for the Cuban population [a26, a58, a61, a69].",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/28/us-news/trump-warns-us-may-go-all-the-way-vows-cuba-will-be-free/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/28/us-news/cubans-must-be-able-to-choose-their-own-leaders-rubio-says-after-us-strikes/"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/twilight-of-the-cuban-regime"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Cuba has been governed by a communist regime for nearly seven decades, during which relations with the United States have remained contentious [a8, a61]. The recent strikes prompted celebrations outside Cafe Versailles in Miami among Cuban Americans hoping for political transition [a26, a39]. Meanwhile, international rivals including China and Russia pledged diplomatic backing for Havana and condemned American aggression [a43].",
+        "agree": [
+          "President Trump publicly framed the military strikes as an initial phase of broader intervention in Cuba [a41, a58].",
+          "Secretary of State Marco Rubio publicly stated support for ending Cuba's communist system [a61].",
+          "Crowds of Cuban Americans in Miami gathered to celebrate the prospect of the regime ending [a26, a39]."
+        ],
+        "caseD": [
+          {
+            "claim": "Committing to foreign regime change risks drawing the country into an open-ended military engagement.",
+            "why": "Democrats argue that expansive foreign interventions distract from pressing domestic challenges and lack viable transition plans.",
+            "evidence": [
+              "Reporting noted that Trump's calls to liberate the Cuban people echoed language used at the start of the conflict with Iran [a41].",
+              "Speaker-designate Hakeem Jeffries argued that foreign conflicts divert attention from domestic problems like the affordability crisis [a36]."
+            ],
+            "rebuttal": "Republicans contend that the Cuban regime is historically fragile and that decisive pressure could prompt its collapse [a68, a69]."
+          },
+          {
+            "claim": "Unilateral interventions to force political change undermine international partnerships and violate international law.",
+            "why": "Critics maintain that attempting to depose foreign governments alienates allies and provokes retaliatory geopolitical posturing.",
+            "evidence": [
+              "Traditional U.S. allies including France, Mexico, and Brazil publicly condemned the attack on Cuban soil [a2].",
+              "Governments in Moscow and Beijing denounced the strikes as violations of international norms and pledged assistance to Havana [a43]."
+            ],
+            "rebuttal": "Supporters believe that standing against dictatorship in the Americas is a moral imperative endorsed by regional democracy advocates [a48, a59]."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The communist government in Havana is brittle and the Cuban people deserve self-determination.",
+            "why": "Advocates argue that exerting maximum military and economic pressure presents a historic opportunity to end authoritarian rule.",
+            "evidence": [
+              "Secretary of State Marco Rubio stated that the Cuban people deserve a new regime after 68 years under communism [a61].",
+              "Exiled Venezuelan opposition leader María Corina Machado backed the strikes, framing Cuban freedom as an urgent moral imperative [a48]."
+            ],
+            "rebuttal": "Democrats argue that military force cannot legitimately or reliably impose democratic political outcomes abroad [a37, a43]."
+          },
+          {
+            "claim": "Decisive American intervention will permanently eliminate a hostile outpost in the Western Hemisphere.",
+            "why": "Proponents assert that allowing the regime to survive enables adversarial powers to maintain security footholds near U.S. borders.",
+            "evidence": [
+              "President Trump affirmed that the U.S. is prepared to go all the way and stated that Cuba will be free [a58].",
+              "Commentary in National Review argued that the regime's fragile state makes this an optimal moment to accelerate its collapse [a69]."
+            ],
+            "rebuttal": "Critics caution that the administration has left its ultimate objectives and exit strategy unclear, creating significant strategic risks [a14, a25]."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-27-1-u-s-military-presence-near-cuba-ignites-",
       "date": "2026-12-27",
