@@ -1,6 +1,282 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stories": [
+    {
+      "id": "2026-12-29-1-united-states-conducts-airstrikes-on-dro",
+      "date": "2026-12-29",
+      "topic": "Foreign Policy",
+      "headline": "United States Conducts Airstrikes on Drone and Missile Facilities in Cuba",
+      "points": [
+        "President Donald Trump ordered missile strikes on Cuban drone and weapons storage sites in Havana.",
+        "U.S. Ambassador Mike Waltz defended the operation at an emergency meeting of the United Nations Security Council.",
+        "The attack drew condemnation from international bodies and close allies, while Cuba denied threatening the U.S."
+      ],
+      "summary": "The United States launched missile strikes against drone and weapons facilities in Havana, Cuba, marking a significant escalation in regional tensions. The Trump administration defended the action as necessary to eliminate threats to the homeland, with U.S. Ambassador Mike Waltz stating the president fulfilled his constitutional duty. However, the action prompted an emergency meeting of the United Nations Security Council, where the UN Secretary-General and several allies questioned the legality of the strikes. Cuban officials denied that their drone program threatened the United States and held discussions with Russian leadership following the incident.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers expressed deep skepticism over the administration's stated threat justification and criticized the unilateral strikes for risking regional escalation without allied support.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican officials strongly backed the military strikes, praising the president for taking decisive action as commander in chief to protect American security and confront the Cuban regime.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The United States carried out missile strikes on Havana targeting what officials described as Cuban drone and missile stores. The military action followed decades of strained relations between Washington and Havana and marked the first direct U.S. missile strike on the island. Following the strikes, the United Nations Security Council convened an emergency meeting to address the legal and geopolitical implications.",
+        "agree": [
+          "The United States launched missile strikes against facilities in Havana.",
+          "The United Nations Security Council held an emergency session to address the strikes."
+        ],
+        "caseD": [
+          {
+            "claim": "The administration did not demonstrate an imminent threat that justified unilateral strikes.",
+            "why": "Critics argue that claims regarding Cuban drone capabilities are unverified and that military action risks destabilizing the region.",
+            "evidence": [
+              "Democratic lawmakers expressed deep skepticism over assertions that Cuba's drones threatened the U.S. homeland [a20].",
+              "An expert cited in news coverage indicated that Cuban drones appear unlikely to reach Florida [a49]."
+            ],
+            "rebuttal": "Republicans maintain that Cuban attack drones posed an active threat to U.S. forces and national security that required immediate defensive action."
+          },
+          {
+            "claim": "Unilateral military strikes damage diplomatic alliances and violate international norms.",
+            "why": "Striking without international consensus or United Nations authorization isolates the United States from key global partners.",
+            "evidence": [
+              "U.N. Secretary-General António Guterres condemned the strikes as a violation of international law at the Security Council [a52].",
+              "Traditional allies including Britain and France joined Russia and China in rejecting Washington's justification during the emergency meeting [a41]."
+            ],
+            "rebuttal": "Republicans argue that the president has a duty to protect American interests regardless of foreign approval or international council criticism."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The president has an obligation to neutralize hostile military infrastructure near U.S. borders.",
+            "why": "Supporters argue that allowing adversary drone and weapons stores to expand in the Caribbean creates unacceptable security risks.",
+            "evidence": [
+              "U.S. Ambassador Mike Waltz argued at the U.N. that President Trump did his duty as commander in chief to protect the country [a38].",
+              "Representative María Elvira Salazar stated that the president has an obligation to protect the country from Cuban weapons facilities [a40]."
+            ],
+            "rebuttal": "Democrats contend that the administration exaggerated the threat and bypassed necessary checks before resorting to force."
+          },
+          {
+            "claim": "Decisive military action protects the Western Hemisphere from hostile foreign networks.",
+            "why": "Supporters view the strikes as necessary to prevent hostile foreign regimes from utilizing Cuba as an operational hub.",
+            "evidence": [
+              "Pete Hegseth stated that U.S. strikes destroyed Cuban attack drones threatening the homeland [a56].",
+              "Security analysts warned that Cuba could serve as a launchpad for foreign adversary terror operations in the Western Hemisphere [a51]."
+            ],
+            "rebuttal": "Critics counter that strikes provoke further escalation and push Cuba into deeper alignment with foreign adversaries like Russia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-2-lawmakers-debate-war-powers-resolution-f",
+      "date": "2026-12-29",
+      "topic": "Courts & Law",
+      "headline": "Lawmakers Debate War Powers Resolution Following Airstrikes in Cuba",
+      "points": [
+        "Congressional Democrats announced plans to vote on a War Powers resolution following the strikes on Cuba.",
+        "Lawmakers debated whether the executive branch exceeded constitutional limits under Article II.",
+        "Republican defenders argued the president acted within inherent commander-in-chief authorities."
+      ],
+      "summary": "In the wake of military strikes against targets in Cuba, members of Congress initiated a major constitutional debate over presidential war powers. Democratic leaders, including incoming foreign affairs committee chairs, prepared a War Powers resolution and threatened military funding curbs to constrain further unauthorized hostilities. Conversely, Republican allies defended the president's unilateral authority under Article II of the Constitution to protect the country without prior legislative approval. The dispute has brought renewed attention to the institutional balance between executive military action and Congress's constitutional authority over armed conflict.",
+      "sides": {
+        "d": {
+          "take": "Democrats argue that the president bypassed Congress without constitutional authorization and must be constrained by a binding War Powers resolution.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans assert that the president possesses clear constitutional authority under Article II to order defensive strikes without congressional approval.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/trump-s-justification-for-cuba-strikes-is-a-throwback-to-jfk"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The War Powers Resolution was enacted to ensure congressional participation in decisions committing U.S. armed forces abroad. Following missile strikes in Havana, incoming Democratic committee leaders announced legislative measures to assert congressional oversight. Legal scholars and lawmakers have historically clashed over the boundaries between Article II executive powers and Congress's Article I war powers.",
+        "agree": [
+          "President Trump ordered the military strikes on Cuba without prior authorization from Congress.",
+          "Incoming congressional leaders plan to introduce a War Powers resolution addressing military action in Cuba."
+        ],
+        "caseD": [
+          {
+            "claim": "Congress holds constitutional war authority and must vote on offensive military actions.",
+            "why": "Lawmakers contend that unilateral strikes without congressional authorization undermine the constitutional system of checks and balances.",
+            "evidence": [
+              "Incoming House Foreign Affairs Chairman Gregory Meeks announced a War Powers resolution is expected to hit the House floor [a34].",
+              "Top Democrats indicated they were unsatisfied with the administration's rationale and threatened to curb military funding [a30]."
+            ],
+            "rebuttal": "Republicans argue that the War Powers Resolution unconstitutionally infringes on the commander in chief's authority to respond swiftly to threats."
+          },
+          {
+            "claim": "The public favors congressional limits on presidential military strikes.",
+            "why": "Lawmakers emphasize that public concern over foreign entanglements requires Congress to enforce legislative restraints.",
+            "evidence": [
+              "A survey reported that most polled Americans believe Congress should limit presidential ability to launch military strikes [a18].",
+              "House Democrats organized their response around War Powers measures to restrict further military escalation [a59]."
+            ],
+            "rebuttal": "Republicans counter that executive leadership requires rapid decisions that cannot wait for prolonged congressional debate when security is at stake."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "The president has inherent authority under Article II of the Constitution to direct defensive operations.",
+            "why": "Supporters maintain that the executive branch has the constitutional duty and power to protect the nation from foreign military threats.",
+            "evidence": [
+              "Defense officials and legal defenders cited Article II commander-in-chief powers to justify the Havana strikes [a56].",
+              "Commentators cited historical precedents such as John F. Kennedy's actions during the Cuban Missile Crisis to defend executive authority [a68]."
+            ],
+            "rebuttal": "Democrats argue that historical precedents do not excuse bypassing Congress when there is no immediate attack on the homeland."
+          },
+          {
+            "claim": "Imposing legislative constraints on the military harms national deterrence.",
+            "why": "Republicans argue that restricting commander-in-chief authority telegraphs hesitation to foreign adversaries.",
+            "evidence": [
+              "U.S. Ambassador Mike Waltz argued that the commander in chief acted properly to protect the nation and warned adversaries against retaliation [a38, a39].",
+              "The president warned Cuba against retaliation and cautioned against efforts to block military operations [a20]."
+            ],
+            "rebuttal": "Democrats contend that checks and balances strengthen national defense by ensuring national consensus before entering conflicts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-3-congress-plans-tech-ceo-hearings-as-deba",
+      "date": "2026-12-29",
+      "topic": "Technology",
+      "headline": "Congress Plans Tech CEO Hearings as Debate Over AI Rules and Chip Exports Grows",
+      "points": [
+        "House leaders scheduled a February hearing to question prominent artificial intelligence executives.",
+        "Lawmakers emphasized the need for enforceable rules to manage emerging technological risks.",
+        "Disputes surfaced regarding statutory limits on advanced AI semiconductor exports to China."
+      ],
+      "summary": "Congressional leaders announced plans to escalate oversight of the rapidly expanding artificial intelligence sector with high-profile committee hearings. Incoming House Energy and Commerce Committee leadership summoned chief executives from major AI firms to testify regarding the risks and societal impacts of their models. Simultaneously, federal policymakers faced disputes over trade controls governing the export of advanced AI microchips to foreign competitors like China. These initiatives reflect mounting pressure on lawmakers to balance technological innovation and international trade against national security and consumer privacy concerns.",
+      "sides": {
+        "d": {
+          "take": "Democrats emphasize the need for enforceable federal guardrails to address safety, security, and consumer risks stemming from rapidly advancing AI technology.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/29/us-news/elon-musk-mark-zuckerberg-among-ai-moguls-set-to-appear-before-congress/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans caution against overly rigid statutory export limits that could damage international diplomatic relations and trade flexibility.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/trump-xi-and-the-perils-of-head-of-state-diplomacy"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The rapid development of artificial intelligence technologies has sparked congressional interest in regulation, intellectual property, and data protection. In addition to domestic consumer risks, AI semiconductors have become a focal point of geopolitical competition between the United States and China. As a new congressional session begins, lawmakers on key committees are pursuing both regulatory guardrails and trade policy reviews.",
+        "agree": [
+          "Major technology chief executives have been called to testify before the House Energy and Commerce Committee in February.",
+          "Federal policy on exporting advanced artificial intelligence chips involves national security and economic considerations."
+        ],
+        "caseD": [
+          {
+            "claim": "Federal rules and enforceable guardrails are necessary to manage the risks posed by artificial intelligence.",
+            "why": "Lawmakers argue that unregulated AI deployment creates critical risks regarding privacy, system security, and public safety.",
+            "evidence": [
+              "Incoming Committee Chairman Frank Pallone announced hearings to question tech executives on the risks of rapidly developing technology [a43].",
+              "Representative Pallone stated that the American people want Congress to establish strong, enforceable guardrails for AI [a62]."
+            ],
+            "rebuttal": "Critics argue that excessive federal regulations may stifle technological innovation and handicap American industry relative to global rivals."
+          },
+          {
+            "claim": "Unchecked access and tracking tools by tech companies present severe consumer privacy and surveillance concerns.",
+            "why": "Scrutiny of AI platforms is essential because developers obtain broad access to user systems and data.",
+            "evidence": [
+              "Reports highlighted user cancellations over privacy and surveillance concerns tied to tracking tools in AI models [a48].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Industry defenders argue that tracking mechanisms are often necessary security measures to prevent models from being misused by bad actors."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Broad statutory limits on technology exports risk harming vital international relations and trade stability.",
+            "why": "Opponents of rigid export bans argue that blunt restrictions hinder executive diplomacy and trade negotiations with global partners.",
+            "evidence": [
+              "Donald Trump stated that tight statutory limits on AI chip exports would damage the U.S. relationship with China [a31].",
+              "Analysis noted that clashes over chip exports reveal friction between legislative export limits and diplomatic strategy [a66]."
+            ],
+            "rebuttal": "Proponents of export bans argue that strict chip export controls are essential to prevent adversaries from enhancing military AI capabilities."
+          },
+          {
+            "claim": "Presidents require flexibility in managing tech trade rather than overly prescriptive legislative mandates.",
+            "why": "Supporters of executive discretion maintain that head-of-state diplomacy allows better leverage than rigid congressional mandates.",
+            "evidence": [
+              "Reports noted that the president allowed an export bill to proceed without a signature to preserve diplomatic flexibility [a31].",
+              "Commentary described the debate between constitutional legislative restraints and executive head-of-state diplomacy [a66]."
+            ],
+            "rebuttal": "Critics maintain that Congress has a constitutional duty to regulate foreign commerce and enforce strict national security standards."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-28-1-u-s-conducts-precision-airstrikes-on-mil",
       "date": "2026-12-28",
