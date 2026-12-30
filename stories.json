@@ -1,6 +1,291 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "stories": [
+    {
+      "id": "2026-12-30-1-u-s-military-strikes-targets-in-cuba-fol",
+      "date": "2026-12-30",
+      "topic": "Foreign Policy",
+      "headline": "U.S. Military Strikes Targets in Cuba Following Drone Allegations",
+      "points": [
+        "President Trump ordered strikes on Cuban infrastructure, alleging facilities were used for drone development.",
+        "Cuban President Miguel Díaz-Canel condemned the strikes, asserting Cuba will not yield to foreign pressure.",
+        "Lawmakers debated executive military authority and the lack of prior congressional consultation.",
+        "Democratic leaders criticized internal democratic socialist statements that praised the Cuban government."
+      ],
+      "summary": "President Donald Trump ordered military strikes on Cuban facilities, including a shipyard in Havana, alleging they were associated with military drone development. The operation sparked sharp reactions globally, with Cuban officials strongly condemning the attack as aggression. In Washington, the strikes renewed debate over executive war powers and foreign policy strategy in Latin America. Additionally, public statements by democratic socialist groups celebrating the Cuban government triggered political infighting among Democrats.",
+      "sides": {
+        "d": {
+          "take": "Democrats largely criticized the military strikes executed without prior congressional approval, while moderate members condemned left-wing praise for Cuba's authoritarian government.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/30/us-news/moderate-dems-torres-suozzi-blast-dsa-for-glorifying-cuban-regime-after-trump-attack/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/30/us-news/house-dems-who-backed-bill-cutting-off-us-force-against-cuba-took-free-trips-to-havana/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans generally backed President Trump's aggressive posture against communist regimes, though some foreign policy commentators questioned the broader strategic goals.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/the-cuba-attack-s-opponents-are-as-unpersuasive-as-its-advocates"
+            ]
+          ]
+        },
+        "m": {
+          "take": "International observers and political analysts urged restraint and diplomatic focus on protecting Cuban civilians amidst election-year dynamics.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/30/us-news/pope-leo-xiv-again-clashes-with-trump-urges-peace-talks-after-us-strikes-on-cuba/"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Relations between the United States and Cuba have remained tense for decades over trade embargoes and ideological conflicts. President Trump directed targeted strikes on Cuban facilities, stating they housed attack drone technology. The administration formally notified Congress days after the operation took place.",
+        "agree": [
+          "The U.S. military conducted strikes against targets in Havana, Cuba.",
+          "President Trump formally submitted notification of the military action to Congress after the event."
+        ],
+        "caseD": [
+          {
+            "claim": "Unilateral military strikes without congressional approval undermine constitutional oversight.",
+            "why": "Bypassing Congress risks escalating regional conflicts without a clear long-term strategy or legal mandate.",
+            "evidence": [
+              "Sen. Mark Warner questioned the Trump administration's legal justification for striking Cuba.",
+              "Rep. Pramila Jayapal introduced legislation to block taxpayer funds from being used for military force against Cuba."
+            ],
+            "rebuttal": "Supporters argue that executive authority permits swift military action to neutralize national security threats near American borders."
+          },
+          {
+            "claim": "Expressing solidarity with the Cuban regime harms Democratic messaging and democratic values.",
+            "why": "Defending an authoritarian government with a poor human rights record alienates voters and undermines commitment to liberty.",
+            "evidence": [
+              "Rep. Ritchie Torres and Rep. Tom Suozzi criticized the Democratic Socialists of America for praising the Cuban regime.",
+              "A Democratic congressman called the group's stance 'absurdly naive' following public statements in support of Havana."
+            ],
+            "rebuttal": "Far-left groups contend that opposing foreign military intervention requires resisting U.S. coercion against sovereign nations."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Military force is required to dismantle adversary infrastructure in the Western Hemisphere.",
+            "why": "Allowing hostile states to develop military drone capabilities near the U.S. border creates severe security risks.",
+            "evidence": [
+              "President Trump pledged to drive communism out of the hemisphere during a meeting with regional allies.",
+              "Administration officials cited intelligence indicating signal facilities and drone infrastructure operating in Cuba."
+            ],
+            "rebuttal": "Critics contend that military strikes escalate tensions without resolving core political and economic issues in Cuba."
+          },
+          {
+            "claim": "Foreign military interventions must be carefully balanced against primary national security interests.",
+            "why": "Unnecessary military entanglements can distract from primary global adversaries and deplete strategic resources.",
+            "evidence": [
+              "Nikki Haley described the Cuba strikes as unnecessary, urging focus on sanctioning Russia and confronting China.",
+              "Vice President Vance stayed silent on the operation to emphasize anti-interventionist credentials."
+            ],
+            "rebuttal": "Proponents argue that decisive force deters adversaries and demonstrates resolve against anti-American alliances."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-30-2-president-trump-vetoes-bipartisan-permit",
+      "date": "2026-12-30",
+      "topic": "Environment",
+      "headline": "President Trump Vetoes Bipartisan Permitting and Water Infrastructure Measures",
+      "points": [
+        "President Trump vetoed three legislative bills, including bipartisan permitting reform tweaks and a Colorado water project.",
+        "Former Rep. Lauren Boebert criticized the veto of the water pipeline as a betrayal of Western voters.",
+        "Democratic lawmakers indicated plans to reintroduce environmental and infrastructure protections in the next Congress."
+      ],
+      "summary": "President Donald Trump issued vetoes against three legislative items passed by Congress, including a bipartisan follow-up to energy permitting reform and a water pipeline project for Colorado. The decision faced pushback from bipartisan coalitions that had spent months negotiating the packages. Critics argued the vetoes stall important regional infrastructure and agricultural protections, while administration supporters framed the actions as standard executive review.",
+      "sides": {
+        "d": {
+          "take": "Democrats denounced the vetoes for halting essential protections for farmers and sacred Native American sites while pledging to re-pass the legislation.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/30/trump-vetoes-bill-give-indian-tribes-more-leeway-review-projects/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Some Republicans expressed disappointment over blocked local water infrastructure, while administration allies defended the rejection of broad regulatory packages.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/policy/energy-environment/6308978-boebert-trump-veto-colorado-water-pipeline/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Bipartisan groups in Congress drafted reform measures intended to accelerate energy project permitting while adding protections for cultural sites and agricultural land. Additionally, targeted regional bills sought federal support for local resource needs, such as clean water delivery in rural areas. President Trump exercised his constitutional authority to reject three of these passed bills.",
+        "agree": [
+          "President Trump vetoed three pieces of legislation, including permitting reform additions and a Colorado water pipeline bill.",
+          "The vetoed bills had previously achieved bipartisan passage in Congress."
+        ],
+        "caseD": [
+          {
+            "claim": "Vetoing permitting reform follow-ups harms agricultural communities and cultural preservation.",
+            "why": "The rejected legislation contained negotiated safeguards necessary to protect vulnerable lands while upgrading energy grids.",
+            "evidence": [
+              "The vetoed bill would have bolstered federal protections for Native American sacred sites and farmers.",
+              "Democratic leaders announced plans to reintroduce the same permitting legislation in the upcoming session."
+            ],
+            "rebuttal": "Opponents of the bill contend that added statutory restrictions needlessly complicate federal project approvals."
+          },
+          {
+            "claim": "Executive rejection of consensus legislation stalls necessary environmental and utility planning.",
+            "why": "Bipartisan compromises are difficult to achieve and blocking them creates regulatory uncertainty.",
+            "evidence": [
+              "Supporters did not cite specific evidence in the coverage reviewed.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Defenders argue the president must review congressional spending and oversight bills independently."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Blocking local water infrastructure projects harms rural communities and heartland constituents.",
+            "why": "Failing to approve critical pipeline projects leaves drought-prone regions without predictable water supplies.",
+            "evidence": [
+              "Former Rep. Lauren Boebert described the water bill veto as a betrayal that explains election losses in heartland states.",
+              "The measure aimed to complete a pipeline delivering water to communities in southeastern Colorado."
+            ],
+            "rebuttal": "Administration officials assert that federal spending must be prioritized and aligned with broader executive fiscal goals."
+          },
+          {
+            "claim": "The executive branch must reject legislative packages that overreach or fail to meet presidential standards.",
+            "why": "Exercising the veto prevents flawed bipartisan compromises from imposing undesirable regulations.",
+            "evidence": [
+              "President Trump formally returned three vetoed measures to Congress, including environmental permitting changes.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Critics maintain that rejecting bipartisan consensus degrades trust and halts essential regional development."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-30-3-president-trump-enacts-healthcare-price-",
+      "date": "2026-12-30",
+      "topic": "Healthcare",
+      "headline": "President Trump Enacts Healthcare Price Transparency Requirements",
+      "points": [
+        "President Trump signed the Health Care Extenders and Improvement Act into law.",
+        "The legislation mandates price transparency across healthcare providers and extends funding for core public health programs.",
+        "Debates continue over reductions in safety net benefits and adjustments to Medicare Advantage plans."
+      ],
+      "summary": "President Donald Trump signed the Health Care Extenders and Improvement Act, enacting new transparency requirements for healthcare prices. The law also extends federal funding for Medicare, Medicaid, and various public health initiatives through 2027. While supporters celebrated price visibility as a win for patients, lawmakers and analysts continue to debate broader trends in government safety net participation and Medicare plan structures.",
+      "sides": {
+        "d": {
+          "take": "Democrats welcomed funding extensions but pointed out that millions of lower-income Americans have lost safety net benefits under recent administration policies.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans championed mandatory price disclosures as a free-market solution, though some voiced concern over policy changes affecting Medicare Advantage.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/"
+            ],
+            [
+              "National Review",
+              "https://www.nationalreview.com/article/trump-cuts-to-medicare-advantage-violate-campaign-promise-to-seniors"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "Healthcare affordability and program funding are recurring legislative issues in Washington. Congress passed the Health Care Extenders and Improvement Act to prevent lapse in federal funding for critical health programs while addressing consumer pricing clarity. President Trump signed the bill into law alongside ongoing executive policy revisions.",
+        "agree": [
+          "President Trump signed the Health Care Extenders and Improvement Act.",
+          "The new law continues federal funding for Medicare, Medicaid, and public health programs through 2027."
+        ],
+        "caseD": [
+          {
+            "claim": "Broader federal policies have reduced access to essential health and nutrition programs.",
+            "why": "Administrative rules and policy shifts have resulted in fewer low-income individuals receiving Medicaid and food assistance.",
+            "evidence": [
+              "Millions fewer people received federal food benefits or Medicaid compared to the prior year.",
+              "Reversing safety net declines requires bipartisan consensus that current administration policies oppose."
+            ],
+            "rebuttal": "Republicans contend that decreases in benefit enrollment reflect improved economic self-sufficiency rather than harmful cuts."
+          },
+          {
+            "claim": "Price transparency alone cannot replace robust public healthcare investments.",
+            "why": "Showing prices does not make care affordable for families lacking adequate insurance coverage or income.",
+            "evidence": [
+              "Supporters did not cite specific evidence in the coverage reviewed.",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Free-market proponents argue that upfront price competition forces providers to lower inflated medical costs."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Mandatory price transparency empowers patients and fosters market competition.",
+            "why": "Requiring clear cost disclosures prevents unexpected medical bills and allows consumers to compare care options.",
+            "evidence": [
+              "The enacted legislation mandates greater transparency in healthcare pricing nationwide.",
+              "The law successfully secures multi-year funding extensions for Medicare and Medicaid programs through 2027."
+            ],
+            "rebuttal": "Critics assert that healthcare choice is often limited during emergencies, minimizing the practical impact of price disclosures."
+          },
+          {
+            "claim": "Policy adjustments affecting Medicare Advantage break commitments to senior citizens.",
+            "why": "Cutting or restructuring payments to popular privatized Medicare options risks reducing benefits and raising costs for seniors.",
+            "evidence": [
+              "Policy analysts warned that Medicare Advantage cuts violate promises made to elderly voters.",
+              "Funding changes encourage seniors to transition back to traditional Medicare programs."
+            ],
+            "rebuttal": "Program defenders argue that payment revisions correct overpayments to private insurers to preserve traditional Medicare solvency."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-29-1-united-states-conducts-airstrikes-on-dro",
       "date": "2026-12-29",
