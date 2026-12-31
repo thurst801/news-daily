@@ -1,6 +1,252 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
+    {
+      "id": "2026-12-31-1-u-s-conducts-military-strikes-in-cuba-as",
+      "date": "2026-12-31",
+      "topic": "Foreign Policy",
+      "headline": "U.S. Conducts Military Strikes in Cuba as Administration Outlines Regional Strategy",
+      "points": [
+        "President Trump notified Congress of limited military strikes targeting a facility in Havana.",
+        "Democratic lawmakers questioned the administration's legal justification and foreign policy goals.",
+        "Cuban exiles and regional opposition leaders supported the move, while Havana residents expressed uncertainty."
+      ],
+      "summary": "President Trump formally notified Congress that the U.S. carried out military strikes against a facility in Havana, describing the action as a limited operation to defend American interests. Venezuelan opposition leaders and Cuban exiles expressed hope that U.S. pressure would help weaken the communist government in Cuba. Meanwhile, Democratic lawmakers and foreign policy commentators expressed concern about escalating regional conflict without a clear long-term strategy. Residents in Havana questioned whether the strikes would bring meaningful improvements to their daily lives.",
+      "sides": {
+        "d": {
+          "take": "Democrats criticized the strikes, questioning the legal rationale and warning that military action risks returning U.S.-Cuba relations to 1960s-era conflict.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba"
+            ],
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans supported the military action as a decisive measure to counter communist control in the Western Hemisphere and protect national security.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/cuban-exile-florida-recalls-life-without-milk-phones-communism-steals-freedoms"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/31/world-news/venezuelan-opposition-leader-maria-corina-machado-hails-trumps-push-to-free-cuba-from-communism/"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Cuban residents and international analysts noted uncertainty about whether military strikes will improve living conditions or achieve long-term stability.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "The United States launched military strikes against a shipyard facility in the Port of Havana, marking a significant escalation in U.S. foreign policy toward the island nation. President Trump formally notified Congress, stating U.S. forces remain prepared to protect American facilities in the region.",
+        "agree": [
+          "The U.S. military conducted air strikes against a target in Havana, Cuba.",
+          "President Trump officially notified Congress regarding the military operation."
+        ],
+        "caseD": [
+          {
+            "claim": "The administration has failed to provide a clear legal justification or strategy for striking Cuba.",
+            "why": "Unilateral military strikes increase regional instability without delivering a plan for diplomatic resolution.",
+            "evidence": [
+              "Sen. Mark Warner questioned the incoming Trump administration's justification for launching strikes on Cuba.",
+              "Historians noted the strikes move U.S.-Cuba relations back to the military conflict era of the early 1960s."
+            ],
+            "rebuttal": "Republicans argue that strong military posture is necessary to dismantle aggressive authoritarian regimes in the hemisphere."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Direct military pressure is necessary to confront authoritarian regimes and support regional democracy.",
+            "why": "Decisive action against Cuba sends a deterrent signal to communist leadership and supports freedom in Latin America.",
+            "evidence": [
+              "Trump vowed to drive communism out of the hemisphere during a meeting with regional allies.",
+              "Venezuelan opposition leader María Corina Machado voiced support for the effort to free Cuba from communist control."
+            ],
+            "rebuttal": "Democrats contend that military strikes without international consensus risk damaging U.S. diplomatic standing and regional security."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31-2-president-trump-signs-law-banning-chines",
+      "date": "2026-12-31",
+      "topic": "Economy",
+      "headline": "President Trump Signs Law Banning Chinese Vehicles From U.S. Market Until 2042",
+      "points": [
+        "A newly signed federal law bans Chinese-manufactured cars from the U.S. market for 15 years.",
+        "Lawmakers cited national security concerns and protection for American auto manufacturing jobs.",
+        "Industry analysts note the measure significantly alters global automotive trade dynamics."
+      ],
+      "summary": "President Trump signed legislation prohibiting Chinese auto manufacturers from selling vehicles in the United States until at least 2042. The broad ban expands beyond previous tariffs and regulatory limits to lock China, the world's largest auto exporter, out of the domestic market. Supporters emphasize the need to safeguard American industrial jobs and defend against digital security threats posed by foreign vehicle software. Critics and industry observers note that the policy limits consumer access to lower-cost electric vehicle options.",
+      "sides": {
+        "d": {
+          "take": "Democrats supported expanding auto market restrictions to close trade loopholes and protect domestic clean energy manufacturing.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans backed the long-term prohibition to safeguard American auto workers and prevent Chinese state-subsidized companies from taking market share.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/31/business/trump-signs-bill-banning-chinese-vehicles-from-us-for-at-least-15-years/"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Market analysts emphasize that while the ban protects domestic vehicle producers, it limits consumer access to competitive Chinese EV technologies.",
+          "src": [
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "China has rapidly expanded its auto industry to become the world's leading exporter of vehicles, particularly electric cars. While previous U.S. administrations relied on tariffs and supply chain rules to manage competition, Congress passed a complete 15-year market exclusion.",
+        "agree": [
+          "President Trump signed legislation banning Chinese vehicles from the U.S. market until at least 2042.",
+          "China is currently the world's largest exporter of motor vehicles."
+        ],
+        "caseD": [
+          {
+            "claim": "Federal policy must enact comprehensive measures to protect domestic auto workers from unfair global competition.",
+            "why": "Existing tariffs were insufficient to prevent heavily subsidized foreign automakers from expanding globally.",
+            "evidence": [
+              "The new law goes beyond Biden-era regulations and tariffs to establish a comprehensive 15-year ban.",
+              "Lawmakers aimed to prevent Chinese automakers from bypassing existing market barriers."
+            ],
+            "rebuttal": "Opponents argue that complete import bans isolate the domestic market and increase costs for consumers."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Excluding Chinese vehicles is a necessary step to protect national security and economic independence.",
+            "why": "State-subsidized foreign manufacturing threatens American manufacturing jobs and poses data security risks.",
+            "evidence": [
+              "Congress passed the restriction citing concerns over national security and domestic job protection.",
+              "The law explicitly locks Chinese automakers out of the U.S. market through at least 2042."
+            ],
+            "rebuttal": "Critics argue that blocking international vehicle imports reduces competitive pressure to lower electric vehicle prices for consumers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31-3-u-s-seizes-iranian-digital-assets-as-whi",
+      "date": "2026-12-31",
+      "topic": "Foreign Policy",
+      "headline": "U.S. Seizes Iranian Digital Assets as White House Evaluates Military Options",
+      "points": [
+        "U.S. Central Command seized nearly $475 million in Iranian cryptocurrency linked to state-sponsored activities.",
+        "Administration officials met to evaluate potential strategic military options regarding Iran.",
+        "Some conservative commentators raised concerns over potential new foreign military engagements."
+      ],
+      "summary": "U.S. Central Command announced the seizure of almost $475 million in Iranian cryptocurrency assets, directing the funds to American service members and terror victims following a federal court ruling. Simultaneously, top White House national security officials met to evaluate potential military strike options against Iran, though President Trump stated no final determination has been made. High-level discussions included joint strategy coordination with Israeli security officials. Meanwhile, prominent conservative commentators voiced skepticism about opening new military fronts in the region.",
+      "sides": {
+        "d": {
+          "take": "Democrats advocated for diplomatic caution, emphasizing that any potential military strikes require thorough congressional oversight and clear justifications.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republicans praised aggressive financial enforcement against Iran, while debating among themselves the strategic wisdom of new military strikes.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2026/12/31/us-news/us-seizes-475m-of-irans-crypto-and-is-sending-it-straight-to-american-victims-of-terror-state/"
+            ]
+          ]
+        },
+        "m": {
+          "take": "Military officials emphasized financial asset seizures to disrupt terror funding, while national security leaders noted decisions on military action remain open.",
+          "src": [
+            [
+              "The Hill",
+              "https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+            ]
+          ]
+        }
+      },
+      "deep": {
+        "background": "Tensions between the United States and Iran continue to involve both financial sanctions enforcement and military maneuvering. U.S. Central Command intercepted hundreds of millions in digital assets linked to Iranian networks following class-action litigation in federal court.",
+        "agree": [
+          "President Trump and his national security team met to review strategic options regarding Iran.",
+          "U.S. Central Command seized nearly $475 million in Iranian cryptocurrency assets."
+        ],
+        "caseD": [
+          {
+            "claim": "Military escalation carries significant risks of widening Middle East conflicts without clear strategic outcomes.",
+            "why": "Initiating major military strikes without defined post-strike plans endangers American forces and regional stability.",
+            "evidence": [
+              "Administration officials met to review options while regional forces were placed on high alert.",
+              "President Trump publicly stated that no final decision on launching strikes had been reached."
+            ],
+            "rebuttal": "Proponents assert that maintaining credible military force is necessary to deter foreign hostility."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Financial asset seizures and strong military deterrence are essential to neutralize state-sponsored threats.",
+            "why": "Stripping illicit financial resources from hostile regimes directly weakens their ability to fund regional proxies.",
+            "evidence": [
+              "Centcom seized $475 million in Iranian cryptocurrency to redistribute to American victims of terrorism.",
+              "Administration officials held joint national security meetings with Israeli officials to discuss strategy."
+            ],
+            "rebuttal": "Skeptics within the conservative movement warn that military strikes risk entangling the U.S. in unnecessary foreign conflicts."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-30-1-u-s-military-strikes-targets-in-cuba-fol",
       "date": "2026-12-30",
