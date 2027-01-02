@@ -1,6 +1,302 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "stories": [
+    {
+      "id": "2027-01-02-1-united-states-and-israel-launch-large-sc",
+      "date": "2027-01-02",
+      "topic": "Foreign Policy",
+      "headline": "United States and Israel Launch Large-Scale Strikes Against Iranian Targets",
+      "points": [
+        "U.S. and Israeli forces conducted coordinated military strikes across Iran using nearly 1,000 munitions in the opening waves.",
+        "President Trump stated the strikes targeted Iranian leadership and terror infrastructure, announcing that Supreme Leader Mojtaba Khamenei was killed.",
+        "Congressional Democrats announced plans to introduce binding legislation to halt military action and warned of potential funding confrontations."
+      ],
+      "summary": "According to reporting from NPR, The Hill, and Axios, President Donald Trump announced the resumption of major military operations against Iran, deploying nearly 1,000 munitions along with cyber and space strikes in the initial assault. Administration officials stated the offensive was prompted by intelligence regarding Iranian chemical weapons development and assassination plots targeting U.S. officials. Trump reported that Iranian Supreme Leader Mojtaba Khamenei and high-ranking generals were killed, though U.S. and Israeli intelligence assessments noted varying degrees of confirmation regarding Khamenei's death. Incoming Democratic congressional leaders strongly condemned the renewed strikes as an unauthorized war, pledging to introduce legislation to halt hostilities as analysts warned of rising gasoline prices.",
+      "sides": {
+        "d": {
+          "take": "Democratic officials stated they oppose the escalation of the conflict and promised swift legislative action to end military operations against Iran.",
+          "src": [
+            [
+              "Axios",
+              "https://www.axios.com/2027/01/02/trump-iran-democrats-congress-impeach-shutdown"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2027/01/02/trump-iran-war-press-conference-democrats"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes"
+            ]
+          ]
+        },
+        "r": {
+          "take": "President Trump and Republican officials defended the strikes as necessary for total victory against Iranian threats, arguing that domestic opposition aids Tehran.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+            ],
+            [
+              "The Hill",
+              "https://thehill.com/policy/defense/6312967-trump-defends-iran-war-press-conference-takeaways/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2027/01/02/trump-iran-democrats-congress-impeach-shutdown"
+            ],
+            [
+              "Fox News",
+              "https://www.foxnews.com/politics/trump-accuses-dems-giving-iran-single-greatest-weapon-massive-new-strikes"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2027/01/02/us-news/trump-asks-democrats-to-unite-and-support-iran-attacks-you-are-their-best-weapon/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The strikes mark a major escalation following months of unsuccessful negotiations between the United States and Iran. The military campaign resumed roughly 36 hours before a newly elected Democratic majority assumed control of the U.S. House of Representatives.",
+        "agree": [
+          "Both sides acknowledge that the U.S. military deployed large-scale airstrikes, cyber strikes, and munitions against Iran.",
+          "Both sides recognize that the conflict has prompted severe disagreements between the White House and incoming congressional leaders over war authority."
+        ],
+        "caseD": [
+          {
+            "claim": "The military campaign is an unapproved escalation with no clear strategic objective.",
+            "why": "Democrats argue that continuing the conflict places heavy financial burdens on the country and risks American lives without a viable plan for lasting peace.",
+            "evidence": [
+              "Axios reported that ten months into the conflict, operations have cost tens of billions of dollars and thousands are dead [a39].",
+              "Axios cited fuel market intelligence showing that renewed fighting is projected to increase domestic gasoline prices [a42]."
+            ],
+            "rebuttal": "Republicans argue that halting strikes before achieving total victory invites further aggression from the Iranian regime."
+          },
+          {
+            "claim": "Congress must assert its constitutional authority to stop unauthorized military conflicts.",
+            "why": "Lawmakers contend the administration launched major combat operations without congressional consultation or approval.",
+            "evidence": [
+              "Fox News reported that incoming Democratic leader Hakeem Jeffries promised binding legislation to end the war [a54].",
+              "Axios reported that Democrats have raised threats of impeachment and government funding shutdowns over the renewed strikes [a43]."
+            ],
+            "rebuttal": "President Trump contended that commander-in-chief authorities permit rapid defensive actions and argued that Democratic pushback serves as Tehran's 'best weapon' [a46], [a49]."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Renewed strikes were urgently required to disrupt active Iranian terror and weapons programs.",
+            "why": "Administration officials maintain that intelligence revealed imminent threats from Iranian security services that demanded preemptive action.",
+            "evidence": [
+              "Fox News reported that declassified intelligence detailed Iranian terror plots and accelerated assassination plans targeting U.S. officials [a50], [a60].",
+              "Fox News reported that officials cited intelligence regarding Iran's chemical weapons push and orders to weaponize agents [a53]."
+            ],
+            "rebuttal": "Democrats view the administration's stated intelligence justifications with skepticism and dispute that bombing will resolve underlying security concerns."
+          },
+          {
+            "claim": "Extensive strikes successfully crippled Iranian command infrastructure and leadership.",
+            "why": "Republican officials argue that removing top leaders and knocking out military communications degrades the regime's capacity to threaten others.",
+            "evidence": [
+              "President Trump and Israeli officials reported that Supreme Leader Mojtaba Khamenei and numerous generals were targeted and killed [a33], [a40].",
+              "General Dan Caine reported that opening waves of space and cyber strikes degraded Iranian communications and hit near 1,000 targets [a44], [a45]."
+            ],
+            "rebuttal": "Critics note that claims regarding Khamenei's death remain subject to dispute and argue that the administration has shifted its definitions of victory [a39], [a61]."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-02-2-united-states-conducts-military-strikes-",
+      "date": "2027-01-02",
+      "topic": "Foreign Policy",
+      "headline": "United States Conducts Military Strikes on Cuba Following Drone Intelligence Reports",
+      "points": [
+        "The Trump administration carried out military strikes on Cuba after months of ratcheting diplomatic and economic pressure.",
+        "U.S. intelligence agencies advised Congress that Cuban efforts to build attack drones presented a potential threat to American security.",
+        "Congressional Democrats expressed skepticism regarding the intelligence and announced plans to challenge the policy through legislation."
+      ],
+      "summary": "According to reporting from NPR and The New York Times, President Donald Trump authorized military strikes against targets in Cuba following sustained economic and diplomatic pressure on Havana. In a communication to Congress, U.S. intelligence agencies reported that Cuba has expanded the development of attack drones that could pose a threat to the United States. President Trump maintained that all options remain on the table regarding the Cuban government and suggested leadership changes could occur. Congressional Democrats questioned the validity of the administration's claims and announced intentions to introduce legislation reviewing executive actions on Cuba. Cuban officials, including Raúl Castro, stated the island would withstand outside pressures.",
+      "sides": {
+        "d": {
+          "take": "Democratic lawmakers expressed skepticism toward the administration's intelligence assessments on Cuban drone capabilities and pledged legislative oversight.",
+          "src": [
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2027/01/02/us-news/house-democrats-take-aim-at-trump-with-immediate-bill-blitz-on-tariffs-cuba-and-iran-in-new-congress/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "President Trump and administration officials defended military actions as necessary to counter security threats and maintained that all options remain available against the Cuban government.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html"
+            ],
+            [
+              "BBC News",
+              "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The military action follows several years of economic measures and diplomatic pressure directed by the Trump administration against the Cuban government. The strikes coincide with heightened U.S. military involvement in multiple international conflicts as the administration enters its second term.",
+        "agree": [
+          "Both sides acknowledge that the U.S. military executed strikes in Cuba.",
+          "Both sides agree that U.S. intelligence agencies sent a formal notice to Congress asserting that Cuba is developing attack drones."
+        ],
+        "caseD": [
+          {
+            "claim": "The administration's intelligence rationale for conducting military strikes on Cuba is questionable.",
+            "why": "Democratic lawmakers question whether Cuban drone development represents an active threat justifying direct military intervention.",
+            "evidence": [
+              "The New York Times reported that Democrats in Congress are skeptical of intelligence agency claims regarding Cuban drone development [a13].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Intelligence agencies and the administration maintain that the drone capabilities pose genuine dangers to American security."
+          },
+          {
+            "claim": "Unilateral military strikes expand foreign conflict and require congressional scrutiny.",
+            "why": "Opponents argue that engaging in military action against Cuba contradicts commitments to avoid foreign interventions and needs legislative constraints.",
+            "evidence": [
+              "NPR reported that the administration's actions mark a significant projection of foreign military power despite promises to stop foreign adventures [a5].",
+              "The New York Post reported that incoming House Democrats are planning an immediate legislative blitz targeting actions on Cuba [a56]."
+            ],
+            "rebuttal": "Administration officials assert that the president must retain flexibility and use military pressure to protect national interests in the Western Hemisphere."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "Cuban development of attack drones constitutes an emerging national security danger.",
+            "why": "Officials believe hostile capabilities near American territory require preemptive measures to protect national borders.",
+            "evidence": [
+              "The New York Times reported that U.S. intelligence agencies sent a letter warning Congress of Cuba's expanding attack drone development [a13].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Skeptics argue the intelligence assessments lack public verification and do not demonstrate an imminent threat."
+          },
+          {
+            "claim": "Decisive military and economic pressure is necessary to compel political change in Cuba.",
+            "why": "Proponents argue that firmness is needed to address ongoing security concerns and state hostility.",
+            "evidence": [
+              "BBC News reported that President Trump stated all options remain on the table and suggested the Castro family would leave Cuba [a28].",
+              "NPR reported that the strikes followed years of ratcheting administration pressure on the Cuban economy and government [a4]."
+            ],
+            "rebuttal": "Critics argue that aggressive military actions violate international norms and risk destabilizing regional diplomacy without producing democratic reforms."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-02-3-incoming-house-democratic-majority-prepa",
+      "date": "2027-01-02",
+      "topic": "Other",
+      "headline": "Incoming House Democratic Majority Prepares Policy Agenda and Trump Administration Oversight",
+      "points": [
+        "Democrats taking control of the House of Representatives plan an immediate legislative push addressing tariffs, foreign strikes, and living costs.",
+        "House Democratic leadership organized an oversight strategy to examine administration policies while avoiding duplicative inquiries.",
+        "House Republicans entering the minority plan to center their messaging on inflation and criticize Democratic oversight as partisan."
+      ],
+      "summary": "According to reporting from The Washington Post and The New York Times, incoming congressional Democrats are preparing to assume control of the House of Representatives with a 260-seat majority. Party leaders announced an ambitious opening agenda focused on household affordability legislation and coordinated oversight of the Trump administration's foreign strikes and trade tariffs. Democratic leaders stated they have structured investigative committees to avoid duplicative efforts that could distract from domestic policy priorities. Meanwhile, incoming Republican minority leaders John Thune and Jim Jordan plan to coordinate opposition by focusing on consumer prices and blaming Democratic policies for the rising cost of living.",
+      "sides": {
+        "d": {
+          "take": "Democratic leaders stated they intend to use their majority to investigate executive branch actions and pass legislation addressing household costs and tariffs.",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs"
+            ],
+            [
+              "The New York Times",
+              "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2027/01/02/democrats-are-taking-control-congress-heres-what-they-plan-tackle-first/"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2027/01/01/how-democrats-are-strategizing-make-most-investigating-trump/"
+            ],
+            [
+              "New York Post",
+              "https://nypost.com/2027/01/02/us-news/house-democrats-take-aim-at-trump-with-immediate-bill-blitz-on-tariffs-cuba-and-iran-in-new-congress/"
+            ]
+          ]
+        },
+        "r": {
+          "take": "Republican leaders stated they will navigate the minority by focusing on high living costs and arguing that Democratic policies harm consumers.",
+          "src": [
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2027/01/02/they-enter-minority-house-republicans-try-out-new-messaging-strategy/"
+            ],
+            [
+              "The Washington Post",
+              "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/"
+            ]
+          ]
+        },
+        "m": null
+      },
+      "deep": {
+        "background": "The incoming Congress marks a major shift in federal power following the midterm elections, establishing a Democratic majority in the House alongside the Trump presidency. This dynamic sets the stage for institutional debates over government spending, executive oversight, and trade policy.",
+        "agree": [
+          "Both sides acknowledge that Democrats hold a commanding majority of 260 seats in the incoming House of Representatives.",
+          "Both sides agree that the affordability crisis and high living costs are primary concerns for American families."
+        ],
+        "caseD": [
+          {
+            "claim": "Congress must exercise rigorous oversight of executive actions and foreign military interventions.",
+            "why": "Democratic leaders argue that the administration's actions regarding tariffs and unilateral overseas strikes require checks and balances.",
+            "evidence": [
+              "The Washington Post reported that party leaders established a strategy to divide up investigations of the administration to prevent duplication [a20].",
+              "The New York Times reported that key Democratic leaders are preparing to lead major investigations alongside policy efforts [a8]."
+            ],
+            "rebuttal": "Republicans contend that planned investigations are politically motivated maneuvers intended to hinder the president's agenda."
+          },
+          {
+            "claim": "Immediate legislative intervention is required to lower household costs and counter tariff impacts.",
+            "why": "Democrats maintain that economic relief should be prioritized through targeted affordability bills and reviews of trade tariffs.",
+            "evidence": [
+              "NPR reported that the incoming Congress plans to tackle the affordability crisis facing millions of American families alongside trade tariffs [a3].",
+              "The New York Post reported that House Democrats will introduce an immediate bill blitz addressing administration tariffs and foreign actions [a56]."
+            ],
+            "rebuttal": "Republicans argue that Democratic regulatory and economic proposals will increase government spending and exacerbate inflation."
+          }
+        ],
+        "caseR": [
+          {
+            "claim": "High consumer costs are the central issue facing voters, and Democratic policies are to blame.",
+            "why": "Republican lawmakers argue that highlighting kitchen-table expenses presents the most effective challenge to the new majority.",
+            "evidence": [
+              "The Washington Post reported that House Republicans entering the minority plan to argue costs are too high and blame Democrats [a19].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats argue that their legislative agenda directly targets corporate price gouging and opposes administration tariffs that drive up prices."
+          },
+          {
+            "claim": "A unified Republican minority can effectively counter overreach by congressional Democrats.",
+            "why": "GOP leadership contends that coordinated strategy across both chambers will prevent Democratic inquiries from dominating national policy.",
+            "evidence": [
+              "The Washington Post reported that incoming GOP leaders John Thune and Jim Jordan are working toward shared goals to navigate the Democratic majority [a21].",
+              "Supporters did not cite specific evidence in the coverage reviewed."
+            ],
+            "rebuttal": "Democrats maintain that their majority gives them a direct mandate from voters to conduct oversight and enact legislative changes."
+          }
+        ]
+      }
+    },
     {
       "id": "2027-01-01-1-u-s-intelligence-releases-assessment-of-",
       "date": "2027-01-01",
